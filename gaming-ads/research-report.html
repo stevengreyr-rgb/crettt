@@ -1,0 +1,390 @@
+<title>SevenCrush Gaming Ad Playbook</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single reading column (max 980px) with wide tables in their own scrollers; product colour codes Switch 2 = coral, Portal = indigo */
+:root{
+  --bg:#F4F6F9; --surface:#FFFFFF; --ink:#141A24; --muted:#5A6577; --line:#DCE1E9;
+  --switch:#E2553D; --portal:#4B57D6; --ok:#1E8E5A; --warn:#B26A00; --stop:#C2362B;
+  --chip:#EBEEF4;
+  --f-display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --f-body:"IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0F131A; --surface:#171C25; --ink:#E7EBF2; --muted:#9AA5B6; --line:#2A3240;
+  --switch:#FF7A62; --portal:#8C95FF; --ok:#46C487; --warn:#E2A23B; --stop:#F06A5E; --chip:#212836; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0F131A; --surface:#171C25; --ink:#E7EBF2; --muted:#9AA5B6; --line:#2A3240;
+  --switch:#FF7A62; --portal:#8C95FF; --ok:#46C487; --warn:#E2A23B; --stop:#F06A5E; --chip:#212836; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 80px}
+.wrap{max-width:980px;margin:0 auto;display:flex;flex-direction:column;gap:56px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.1}
+h1{font-size:clamp(34px,6vw,56px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(24px,3.4vw,32px);font-weight:700;letter-spacing:-.01em}
+h3{font-size:19px;font-weight:700}
+p{margin:0;max-width:68ch}
+a{color:var(--portal);text-underline-offset:2px;word-break:break-word}
+section{display:flex;flex-direction:column;gap:18px}
+.eyebrow{font:500 12px/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:17px;color:var(--muted)}
+.phase{display:flex;flex-wrap:wrap;gap:8px}
+.phase span{font:500 12px/1 var(--f-mono);padding:7px 10px;border-radius:999px;background:var(--chip);color:var(--muted)}
+.phase span.done{background:var(--ink);color:var(--bg)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.fact b{font-family:var(--f-display);font-size:26px;font-variant-numeric:tabular-nums}
+.fact .k{font:500 12px/1.3 var(--f-mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.tag{display:inline-block;font:500 11px/1 var(--f-mono);padding:5px 8px;border-radius:6px;letter-spacing:.04em;white-space:nowrap}
+.t-ok{background:color-mix(in srgb,var(--ok) 16%,transparent);color:var(--ok)}
+.t-warn{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
+.t-stop{background:color-mix(in srgb,var(--stop) 16%,transparent);color:var(--stop)}
+.t-sw{background:color-mix(in srgb,var(--switch) 16%,transparent);color:var(--switch)}
+.t-po{background:color-mix(in srgb,var(--portal) 16%,transparent);color:var(--portal)}
+.t-both{background:var(--chip);color:var(--ink)}
+.note{border-left:3px solid var(--warn);padding:4px 0 4px 14px;color:var(--ink)}
+.note.stop{border-color:var(--stop)}
+ul.clean{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;max-width:72ch}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:820px;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font:500 11px/1.2 var(--f-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:var(--chip);position:sticky;top:0}
+td.n{font-family:var(--f-mono);color:var(--muted);font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+.ref{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;grid-template-columns:52px 1fr;gap:14px}
+.ref .rank{font:800 34px/1 var(--f-display);color:var(--muted);font-variant-numeric:tabular-nums}
+.ref .body{display:flex;flex-direction:column;gap:10px;min-width:0}
+.ref .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:4px 14px;font-size:14px}
+.kv dt{font:500 11.5px/1.6 var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.kv dd{margin:0;min-width:0}
+.ev{background:var(--chip);border-radius:8px;padding:10px 12px;font-size:13.5px}
+.concepts{display:flex;flex-direction:column;gap:22px}
+.concept{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;grid-template-columns:200px 1fr;gap:22px}
+.concept .board{display:flex;flex-direction:column;gap:8px;align-items:center}
+.concept svg{width:100%;max-width:200px;height:auto;display:block}
+.concept .cap{font:400 11px/1.4 var(--f-mono);color:var(--muted);text-align:center}
+.concept .body{display:flex;flex-direction:column;gap:12px;min-width:0}
+.hook{font-family:var(--f-display);font-size:24px;font-weight:700;line-height:1.15}
+.alt{color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+pre{margin:0;overflow-x:auto;background:var(--chip);border-radius:8px;padding:12px;font:13px/1.5 var(--f-mono)}
+.decide{display:flex;flex-direction:column;gap:10px;counter-reset:q}
+.decide li{list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.decide{padding:0;margin:0}
+footer{color:var(--muted);font-size:13px}
+@media (max-width:720px){
+  .concept{grid-template-columns:1fr}
+  .concept .board{flex-direction:row;align-items:flex-start}
+  .concept svg{max-width:130px}
+  .kv{grid-template-columns:1fr}
+  .grid2{grid-template-columns:1fr}
+  .ref{grid-template-columns:1fr}
+}
+</style>
+
+<div class="wrap">
+
+<header style="display:flex;flex-direction:column;gap:16px">
+  <div class="eyebrow">SevenCrush · Gaming creatives · Research &amp; storyboards · 21 Nov 2026</div>
+  <h1>Nintendo Switch 2 &amp; PlayStation Portal ad playbook</h1>
+  <p class="lede">What the biggest gaming advertisers are running, why it works, and ten storyboarded 9:16 concepts built on SevenCrush's real offer and real product photos. Production starts only after you approve the concepts and answer the four questions at the end.</p>
+  <div class="phase">
+    <span class="done">1 · Research</span><span class="done">2 · Top 15 refs</span><span class="done">3 · 10 angles</span><span class="done">4 · Storyboards</span><span>5 · Produce (needs approval)</span><span>6 · MP4 export</span><span class="done">7 · Test plan</span>
+  </div>
+</header>
+
+<section id="offer">
+  <div class="eyebrow">Read from your Shopify store today</div>
+  <h2>What the ads are allowed to say</h2>
+  <p>I checked prices, stock and discounts in the store before writing a single headline. Two of the offers in the brief can't be used right now.</p>
+  <div class="facts">
+    <div class="fact"><span class="k">Nintendo Switch 2 · Black Friday</span><b>$349.99</b><span>$499.99 list, 30% automatic discount. <span class="tag t-ok">Verified</span></span></div>
+    <div class="fact"><span class="k">PS5 Portal · Black Friday</span><b>$139.30</b><span>$199.00 list, 30% automatic discount. <span class="tag t-ok">Verified</span></span></div>
+    <div class="fact"><span class="k">Sale ends</span><b>Nov 28</b><span>11:59 PM ET (discount "Black Friday · 30% off (no audio)"). <span class="tag t-ok">Verified</span></span></div>
+    <div class="fact"><span class="k">Stock on hand</span><b>19 · 22</b><span>Switch 2 variant · Portal. Inventory is tracked, overselling is off.</span></div>
+  </div>
+  <p class="note stop"><b>Not usable:</b> "Up to 50% OFF" (no active 50% discount covers either console; the console + earbuds 50% bundle has expired) and "Only 5 left" (stock is 19 and 22). None of the concepts use them. If either becomes true, the copy can be swapped in one line.</p>
+  <ul class="clean">
+    <li><b>After Nov 28</b> the price line comes off every creative unless you start a new sale. Christmas concepts are written to work with or without a price.</li>
+    <li><b>"Play Duo · 15% off 2 consoles"</b> is also active. I left it out of the ads because I can't confirm how it combines with the 30% sale at checkout.</li>
+    <li><b>Reference price risk:</b> the store's regular Switch 2 price ($499.99) is above Nintendo's US MSRP for the console alone ($449.99). Leading with the final price ($349.99) is safer than leading with "30% off".</li>
+    <li><b>Portal needs a PS5.</b> Every Portal creative carries a small "Requires PS5 + Wi-Fi" line. It cuts refunds and is required to avoid a misleading ad.</li>
+  </ul>
+</section>
+
+<section id="photos">
+  <div class="eyebrow">Product assets</div>
+  <h2>The photos the ads will use</h2>
+  <p>I downloaded the 11 product images on your two listings. The hardware is never redrawn: each image is cut out and placed into a separately made scene, with only lighting, shadow and an overall colour grade added.</p>
+  <ul class="clean">
+    <li><b>Switch 2 (6 images, 1254 px):</b> grip + dock hero, handheld front, tabletop mode with Joy-Con off, Joy-Con macro, dock macro, and one marked "studio background edited from product reference".</li>
+    <li><b>Portal (5 images, 1024 px):</b> front, three-quarter, low angle, left and right control macros. Two have rough crop edges at the top; I'll crop them out, not paint over them.</li>
+  </ul>
+  <p class="note"><b>Please confirm:</b> the Switch 2 images look like studio renders, and the dock in them carries a large printed "2 Nintendo Switch" mark. If these aren't accurate pictures of the units you ship, send me real photos (any phone shot on a plain background works) and I'll build from those instead.</p>
+  <p>Each photo has a fixed camera angle, so every scene is built to match the angle of the photo it uses. That is why no concept is shot straight from above: none of your photos is a top-down view.</p>
+</section>
+
+<section id="method">
+  <div class="eyebrow">Phase 1 · How the research was done</div>
+  <h2>Sources and evidence levels</h2>
+  <p>None of these advertisers publish ROAS, CPA, CTR or revenue for individual ads, and none is claimed here. Each reference is rated by the evidence that does exist.</p>
+  <div class="grid2">
+    <div class="box"><h3>Evidence levels</h3>
+      <ul class="clean">
+        <li><span class="tag t-ok">A</span> Measured reach or spend: ad-library views plus a third-party spend estimate, or sales data tied to the product.</li>
+        <li><span class="tag t-warn">B</span> Sustained or repeated paid placement (the brand kept paying for it), or press-documented organic views.</li>
+        <li><span class="tag t-both">C</span> Creative and strategic quality only; reception covered by press.</li>
+      </ul>
+    </div>
+    <div class="box"><h3>What blocked deeper data</h3>
+      <ul class="clean">
+        <li>AdWhispr ad-library calls: monthly free quota used up, resets Dec 1.</li>
+        <li>TikTok Creative Center and Meta Ad Library refuse automated browsers from this server (HTTP 403). iSpot also refused.</li>
+        <li>So view counts come from AdSee AI's YouTube ad tracking, and sales figures from Circana via trade press. TikTok Top Ads can be added once you open Creative Center yourself or the AdWhispr quota resets.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="top15">
+  <div class="eyebrow">Phase 2 · Ranked by evidence, creative quality and fit</div>
+  <h2>The 15 strongest references</h2>
+  <div id="refs" style="display:flex;flex-direction:column;gap:14px"></div>
+</section>
+
+<section id="more">
+  <div class="eyebrow">References 16–32</div>
+  <h2>The rest of the reference set</h2>
+  <div class="scroll"><table id="moreTable"><thead><tr><th>#</th><th>Reference</th><th>Platform</th><th>Hook / structure</th><th>Evidence</th><th>Use for SevenCrush</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="patterns">
+  <div class="eyebrow">What the winners have in common</div>
+  <h2>Six patterns worth copying</h2>
+  <ul class="clean">
+    <li><b>The first line is a person talking, not a product claim.</b> Nintendo's two most-viewed holiday ads open on dialogue ("Okay, little bro, I see you"). For a static ad, the headline plays that role: write it in a voice someone would say aloud.</li>
+    <li><b>They sell who you play with.</b> Brothers, family, sisters, a partner on the couch. The console is the reason people end up in the same room or on the same call.</li>
+    <li><b>Price ads are simple and short.</b> The Dutch 5-second bundle spot and the Target circular use one sequence: product, bundle, price, saving. No lifestyle, no story.</li>
+    <li><b>The Portal sells one situation.</b> Sony's own page and buyer reviews use the same sentence: someone else has the TV, and you keep playing.</li>
+    <li><b>Nostalgia works through the buyer.</b> The Paul Rudd spot and the ModRetro coverage speak to the adult who remembers, and who now buys for a kid or for themselves.</li>
+    <li><b>Feelings beat specs, except for gamers.</b> The only ad leading with a spec (120 fps) targets young men who already play. Everyone else gets a moment.</li>
+  </ul>
+</section>
+
+<section id="angles">
+  <div class="eyebrow">Phases 3 and 4 · Ten angles, storyboarded</div>
+  <h2>Ten concepts for approval</h2>
+  <p>Each concept has its own psychological trigger, scene, camera angle and typeface. The diagram shows the 1080 × 1920 frame: the dashed box is the area clear of TikTok's buttons and caption, and every word sits inside it.</p>
+  <div class="concepts" id="concepts"></div>
+</section>
+
+<section id="production">
+  <div class="eyebrow">Phases 5 and 6 · How production will run</div>
+  <h2>Production and export plan</h2>
+  <div class="grid2">
+    <div class="box"><h3>Images (after approval)</h3>
+      <ul class="clean">
+        <li>Generate each scene as an empty background plate at the camera angle of its product photo. No product in the generation, so the AI never redraws the hardware.</li>
+        <li>Composite the cut-out product photo locally, add a contact shadow and matching light, then set the type locally with the chosen fonts.</li>
+        <li>Higgsfield balance: 22.19 credits. I'll quote the plate cost before spending.</li>
+      </ul>
+    </div>
+    <div class="box"><h3>Static 10-second MP4s</h3>
+      <p>Rendered here with FFmpeg: no paid video credits, no motion, no audio track.</p>
+<pre>ffmpeg -loop 1 -framerate 30 -i C01.png -t 10 \
+  -vf "scale=1080:1920:flags=lanczos,format=yuv420p" \
+  -c:v libx264 -tune stillimage -crf 16 \
+  -an -movflags +faststart C01.mp4</pre>
+    </div>
+  </div>
+</section>
+
+<section id="testing">
+  <div class="eyebrow">Phase 7 · Test plan (hypotheses, no account data connected)</div>
+  <h2>How to launch and read the test</h2>
+  <p>No TikTok or Meta ad account is connected, so the thresholds below are starting hypotheses to replace with your own numbers after the first week.</p>
+  <div class="scroll"><table><thead><tr><th>Launch first</th><th>Audience</th><th>Hook A vs Hook B</th><th>Why it goes first</th></tr></thead><tbody>
+    <tr><td><b>C05</b> Black Friday price</td><td>Broad 18–44, US. Run Switch and Portal as two ads.</td><td>"$349.99" vs "30% off ends Friday"</td><td>The deal only lasts until Nov 28. Price ads are the fastest read on purchase intent.</td></tr>
+    <tr><td><b>C06</b> Portal for PS5 owners</td><td>Interests: PlayStation, PS5, console gaming</td><td>"…You don't have to." vs "Play your PS5 from bed."</td><td>Sharpest product–audience fit in the set. Everyone who sees it can use the product.</td></tr>
+    <tr><td><b>C01</b> Christmas morning</td><td>Parents 28–54, interests: toys, family, holiday shopping</td><td>"Christmas morning, solved." vs "The gift they'll still play in March."</td><td>Largest gift-buying audience. Works before and after the sale ends.</td></tr>
+    <tr><td><b>C02</b> Couples</td><td>18–40, interests: gifts, relationships, gaming</td><td>"Your show on the TV…" vs "The gift that ends the remote fight."</td><td>Mirrors the gift-reaction genre that goes viral every December.</td></tr>
+    <tr><td><b>C10</b> Cold best-seller</td><td>Broad, no interests</td><td>"America's best-selling console this year." vs "Everyone's asking for this one."</td><td>Checks whether a social-proof fact can open a cold audience.</td></tr>
+  </tbody></table></div>
+  <div class="grid2">
+    <div class="box"><h3>Structure</h3>
+      <ul class="clean">
+        <li>One campaign per product, Sales objective with the purchase event. One ad group per angle, so audiences don't overlap.</li>
+        <li>Hook A and Hook B are separate ads on the same image. Only the headline changes, so the result tells you which words won.</li>
+        <li>Minimum $20/day per ad group (TikTok's floor). Leave each ad untouched for 3 days or about 3,000 impressions before judging.</li>
+      </ul>
+    </div>
+    <div class="box"><h3>Promising, pause, scale</h3>
+      <ul class="clean">
+        <li><span class="tag t-ok">Promising</span> CTR above the account average, add-to-cart from clicks above 8%, first purchase within 1.5× your target CPA.</li>
+        <li><span class="tag t-stop">Pause</span> Spend reaches 2× target CPA with no purchase, or CTR stays under 0.5% after 3,000 impressions.</li>
+        <li><span class="tag t-ok">Scale</span> CPA under target for 3 days in a row: raise budget 20–30% every 48 hours, and copy the ad into the next angle's audience.</li>
+        <li><span class="tag t-warn">Fatigue</span> Frequency above 3 in 7 days, or CTR down 30% from its first 3 days. Swap in the B hook first, then a new scene with the same angle.</li>
+      </ul>
+    </div>
+  </div>
+  <p>Calendar: C05 runs until Nov 28 and then comes off. From Nov 29, C01, C02, C04, C07 and C08 take over for Christmas, with C07 going live only once your last-order date for Christmas delivery is set.</p>
+</section>
+
+<section id="decisions">
+  <div class="eyebrow">Needed before Phase 5</div>
+  <h2>Four answers to start production</h2>
+  <ol class="decide">
+    <li><b>Approve the concepts.</b> All ten, or name the ones to cut or change.</li>
+    <li><b>Confirm the Switch 2 photos</b> match the units you ship, or send real photos.</li>
+    <li><b>Christmas delivery:</b> the last order date that still arrives by Dec 24. Without it, C07 and any "arrives by Christmas" line stay out.</li>
+    <li><b>Spend Higgsfield credits on scene plates?</b> If not, I can build the scenes locally, with a plainer, studio-style look.</li>
+  </ol>
+</section>
+
+<footer>Prices, stock and discounts read from the SevenCrush Shopify Admin on 21 Nov 2026. View counts and spend ranges are AdSee AI estimates as published, not platform-reported figures. Product names are used to identify genuine products; no brand logos are added to the creatives beyond what is printed on the hardware.</footer>
+</div>
+
+<script>
+const REFS = [
+ {t:"Nintendo Switch 2 — \"Brothers\"", url:"https://www.adsee.ai/blog/nintendo_best_ad_examples", brand:"Nintendo of America · Switch 2 + Mario Kart World", plat:"YouTube ads, 15 s vertical", ev:"A", evtxt:"75.1M views; estimated spend $1.50M–$3.75M (AdSee AI, high confidence). Uploaded 4 Nov 2025.",
+  vis:"Split life: younger brother races on the family couch, older brother races from a college dorm; both faces float in GameChat windows over the race.", hook:"\"Okay, little bro, I see you.\"", emo:"Missing someone who moved away; staying close", who:"Families with a kid away at college; siblings", prob:"Distance between people who used to play side by side", offer:"None; brand spot", cta:"Product end card", why:"Opens on a voice and a relationship, not a feature. The product proves its value by closing a gap viewers already feel in December.", adapt:"C04 family concept and the sibling line in C01's B hook. In a static, show one console between two worlds, two warm interiors."},
+ {t:"\"Friends, Fun, and Exciting Surprises with Mario Kart World\"", url:"https://www.adsee.ai/blog/nintendo_best_ad_examples", brand:"Nintendo of America · Mario Kart World", plat:"YouTube ads, 15 s", ev:"A", evtxt:"57.5M views; estimated spend $1.15M–$2.88M (AdSee AI). Uploaded 5 Nov 2025.",
+  vis:"A girl shouts reactions on a GameChat call; a friend answers \"You can drive a semi-truck?!\"", hook:"\"Whoa. I'm driving up the wall!\"", emo:"Kid delight, surprise, showing off to friends", who:"Kids 8–14 (through their parents)", prob:"Wanting what friends are playing", offer:"None", cta:"End card", why:"Hook is a kid's exclamation, so the joy carries without context. It answers the parent's real question: will they love it?", adapt:"C01 Christmas morning; the headline borrows the spoken, excited voice."},
+ {t:"Dutch Mario Kart World bundle bumper", url:"https://www.adsee.ai/blog/nintendo_best_ad_examples", brand:"Nintendo Netherlands · Switch 2 MKW bundle", plat:"YouTube bumper, 5 s", ev:"A", evtxt:"545.6K views; estimated spend $10.9K–$27.3K (AdSee AI, low confidence). Offer stated as valid until 11 January.",
+  vis:"Mario drives toward camera, then the screen fills left to right: character, console with bundle, then the price.", hook:"Mario driving at camera (no spoken line)", emo:"Deal certainty", who:"In-market buyers who already know the product", prob:"\"Is this a good price?\"", offer:"€509.99, \"save €59.98\", 12-month online membership included", cta:"Price + offer end date", why:"Five seconds, one decision: product, bundle, price, saving, deadline. Nothing for the eye to wander to.", adapt:"C05 Black Friday: product, price, end date, nothing else."},
+ {t:"Target Black Friday 2026 ad (live now)", url:"https://www.siliconera.com/target-black-friday-2026-ad-highlights-switch-2-and-ps5-game-sales/", brand:"Target · Switch 2 Mario Kart World bundle", plat:"Retail circular, web and social", ev:"B", evtxt:"Current national retail promotion: bundle $499.99, down from $549.99, sales from 22 Nov 2026.",
+  vis:"Grid of hero product cut-outs, each with a big sale price and a small struck-through price.", hook:"The price itself", emo:"Fear of missing the yearly low", who:"Black Friday deal hunters", prob:"Timing the purchase", offer:"$50 off the bundle", cta:"Dated sale window", why:"Shoppers compare against this ad this week. Your $349.99 is the number they'll check against it.", adapt:"C05. Never quote Target's price in your ad; just make sure your own number is the biggest thing on screen."},
+ {t:"PlayStation Portal: \"someone else is watching the TV\"", url:"https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/", brand:"Sony Interactive · PS Portal", plat:"Official product page; buyer reviews on Best Buy", ev:"A", evtxt:"Circana: Portal was the top US accessory by dollar sales for 2024, and 7% of US PS5 owners had one by end of 2025 (via TechRadar, VGChartz).",
+  vis:"Lifestyle shots of play away from the TV while another person uses it.", hook:"\"…someone else in your household could be watching a show or a movie on the TV\" (Sony page copy)", emo:"Relief; no more fighting over the TV", who:"PS5 owners who share a living room", prob:"One TV, two people", offer:"None", cta:"Buy", why:"Best Buy reviews repeat it almost word for word (\"so when my girlfriend wanted to watch TV I could still play my PS5\"). Buyer language and brand language agree, which is rare.", adapt:"C02 couples and C06 PS5 owners. Use the buyer's wording, not the spec sheet."},
+ {t:"PS Portal × Finn Wolfhard × Astro Bot", url:"https://pushsquare.com/news/2025/02/this-ps-portal-commercial-is-one-of-the-cutest-things-youll-see-today", brand:"Sony · PS Portal", plat:"Video, 45 s (YouTube source)", ev:"C", evtxt:"Press called it \"one of the cutest\" PlayStation ads; it ran while the Portal was the best-selling US accessory. No view count published.",
+  vis:"Astro Bot finds its way to the player in every room, carrying PlayStation characters.", hook:"Not published; the article's line is \"Play finds a way\"", emo:"Playfulness; play follows you", who:"Young adult PS5 players", prob:"Being stuck at the TV", offer:"None", cta:"End card", why:"Shows the one thing the Portal does through movement between rooms, with no tech explanation.", adapt:"C06 bedroom scene: the PS5 is implied off-frame, play has followed you to bed."},
+ {t:"Switch 2 — \"Power Up Your Holidays\"", url:"https://www.adsee.ai/blog/nintendo_best_ad_examples", brand:"Nintendo of America · Switch 2", plat:"YouTube ads", ev:"A", evtxt:"16.4M views (AdSee AI). Ran from about mid-Oct 2025.",
+  vis:"A young man plays an action game on a big TV; on-screen claim of up to 120 frames per second.", hook:"Not published", emo:"Mastery, power, upgrade", who:"Male gamers 18–34", prob:"\"Is it powerful enough for real games?\"", offer:"None", cta:"End card", why:"The only top ad that leads with a spec, and it aims that spec at the one audience that cares about specs.", adapt:"C03 portable gamers: one hard fact, cool lighting, nothing cute."},
+ {t:"Switch 2 — \"Now You're Playing Together\" (Paul Rudd)", url:"https://www.gematsu.com/2025/04/switch-2-now-youre-playing-together-commercial-featuring-paul-rudd", brand:"Nintendo of America · Switch 2 launch", plat:"TV + YouTube, 90 s", ev:"B", evtxt:"Remake of Rudd's 1991 SNES ad; covered by Gematsu, Game Informer, TechSpot, BGR, VGC and others.",
+  vis:"Rudd walks into a living room in the same outfit as 1991 and plays Mario Kart online with friends over GameChat.", hook:"The 1991 shot recreated, 34 years later", emo:"Nostalgia; \"I was there\"", who:"Adults 30–50 who grew up on Nintendo", prob:"Feeling too old for games", offer:"None", cta:"Launch date", why:"Speaks to the adult with the credit card through their own childhood, then shows the new product doing it better.", adapt:"C08 nostalgia: an old-room setting with the new console, plus a date stamp from a 90s camera."},
+ {t:"Switch 2 — \"Family Time\" (Nov 2026)", url:"https://gonintendo.com/contents/67310-switch-2-family-time-commercial-highlights-mario-kart-world-and-nintendo-switch", brand:"Nintendo of America · Switch 2", plat:"TV / online holiday spot", ev:"B", evtxt:"Paid holiday spot airing now (published 16 Nov 2026). No reach figures yet.",
+  vis:"Family play across Mario Kart World and Nintendo Switch Sports Resort.", hook:"Not published", emo:"Togetherness at the holidays", who:"Parents", prob:"Finding something the whole family does together", offer:"None", cta:"End card", why:"Nintendo's own Christmas message this month. Your ads ride the same wave instead of fighting it.", adapt:"C04 family night."},
+ {t:"Nintendo UK — the one-minute \"wholesome\" Switch 2 ad", url:"https://www.nintendolife.com/news/2026/10/nintendos-new-switch-2-ad-is-as-wholesome-as-they-come", brand:"Nintendo UK · Switch 2", plat:"Video, about 60 s", ev:"C", evtxt:"Nintendo Life (26 Oct 2026) said it \"brings an actual tear to your eye\"; readers described it as touching.",
+  vis:"A break-up and a lonely first term at university, then comfort found through family and games (Ocarina of Time, Tomodachi Life, GameShare).", hook:"Not published", emo:"Homesickness, comfort, being looked after", who:"Parents of young adults; young adults", prob:"Loneliness", offer:"None", cta:"End card", why:"Pure emotion with almost no product talk, and it earned praise instead of skips.", adapt:"Source of C01's B hook and the quiet tone of C06."},
+ {t:"Nintendo UK holiday ads with RAYE", url:"https://www.nintendolife.com/news/2025/11/nintendo-uks-holiday-switch-2-ads-are-another-raye-of-sunshine", brand:"Nintendo UK · Switch 2", plat:"TV + social", ev:"B", evtxt:"RAYE's second year fronting Nintendo UK ads (first in Oct 2024). Renewing a talent deal is a sign the first run performed.",
+  vis:"RAYE plays with her real sisters and friends: Mario Kart World over GameChat + Camera, Donkey Kong Bananza, Mario Party Jamboree.", hook:"Her own single as the soundtrack", emo:"Joy, sisterhood, being included", who:"Women 18–34; groups of friends", prob:"Gaming feeling like a solo, male hobby", offer:"None", cta:"End card", why:"Widens who sees themselves playing, which matters for gift buyers who don't game.", adapt:"C02 couples. Keep the cast and copy gender-neutral."},
+ {t:"PS5 Christmas gift reactions (organic TikTok)", url:"https://www.gistreel.com/this-is-priceless-reactions-as-lady-gets-her-boyfriend-a-ps-5-for-christmas/", brand:"Creators · PS5 as a partner gift", plat:"TikTok organic", ev:"B", evtxt:"@tt.jenks_ Christmas PS5 gift reported at \"millions of views\" (Gistreel); a separate grown-man PS5 reaction reported at 55M views (Briefly).",
+  vis:"Phone-shot, handheld; the box reveal, then the partner's over-the-top reaction.", hook:"\"I got my boyfriend a PS5 for Christmas\"", emo:"Being the gift-giver who wins Christmas", who:"Women 18–34 buying for a partner", prob:"\"What do I get someone who has everything?\"", offer:"None", cta:"None (organic)", why:"Each December this genre spreads because the buyer is the hero, not the product.", adapt:"C02: the headline is written for the buyer, not the player. Don't fake a reaction or a review."},
+ {t:"Nintendo Australia — \"Rediscover Your Sense of Adventure\"", url:"https://www.videogameschronicle.com/news/nintendo-australias-latest-zelda-tears-of-the-kingdom-ad-is-making-players-cry", brand:"Nintendo Australia · Switch + Zelda TOTK", plat:"TV + YouTube, 2 min", ev:"C", evtxt:"VGC: \"making players cry\"; still cited in 2026 comments as the benchmark Nintendo ad.",
+  vis:"A tired businessman on the bus home comes alive playing Switch in his seat.", hook:"A grey, silent commute", emo:"Escape from a dull routine", who:"Working adults 25–45", prob:"Dead time, burnout", offer:"None", cta:"End card", why:"Turns portability into a feeling (getting yourself back) instead of a spec.", adapt:"C03 commute concept."},
+ {t:"Nintendo Switch — \"Holidays: Sneak Peek\"", url:"https://www.ispot.tv/ad/qz6U/nintendo-switch-holidays-sneak-peek", brand:"Nintendo of America · Switch", plat:"TV", ev:"B", evtxt:"Listed on iSpot as a paid national TV holiday spot.",
+  vis:"A boy wakes on Christmas Eve and tries to open presents early; Mario characters appear.", hook:"A kid sneaking to the tree", emo:"Anticipation, the night before Christmas", who:"Parents of kids 6–12", prob:"Picking the gift that makes the morning", offer:"None", cta:"End card", why:"Sells the morning, which is what parents are really buying.", adapt:"C01: gift box under the tree, dawn light, the reveal about to happen."},
+ {t:"ModRetro Chromatic (viral nostalgia handheld)", url:"https://www.theshortcut.com/p/modretros-viral-modern-og-game-boy-is-back-in-stock-with-new-features-and-games", brand:"ModRetro · Chromatic", plat:"Organic social + press", ev:"B", evtxt:"Described as \"viral\" and repeatedly sold out (The Shortcut); reviews frame it as a love letter to 90s kids.",
+  vis:"Clean product shots in old-school colours next to a cartridge.", hook:"\"Your Game Boy, rebuilt\"", emo:"Childhood memory", who:"Men 28–45", prob:"Missing the games you grew up with", offer:"Restocks", cta:"Buy", why:"Proves adults pay a premium to feel 12 again; the product is modern, the feeling is old.", adapt:"C08: a modern console with a 90s photo treatment, no retro logos."}
+];
+const MORE = [
+ ["Pokémon Legends: Z-A ad (Nintendo)","YouTube ads","A Pokémon appears in a boy's real world","A · 37.5M views, est. $750K–$1.87M (AdSee)","Fantasy entering a real room: support for realistic home scenes"],
+ ["Mario Tennis Fever 6 s bumper","YouTube bumper","One gameplay beat + logo","A · 13.1M views (AdSee)","Proof that a tiny message can carry: keep statics to one line"],
+ ["\"Discover What's New\" vertical, 30 s","YouTube ads","Feature walk-through","A · 10.4M views (AdSee)","Vertical gets paid reach too; 9:16 is right"],
+ ["\"Play Together\" wave, 15 s","YouTube ads","Shared play","A · 10.5M views (AdSee)","Supports the together angle across C02 and C04"],
+ ["Nintendo LATAM family spot (Pokopia)","TV + social","Family builds a soccer pitch together","C · TechRadar MX, Merca2.0","Multi-generation scene for C04"],
+ ["Kenan Thompson daddy-daughter day","TV, Dec 2023","A dad's day with his daughters","C · nintendo.com","Parent–child bonding for C01"],
+ ["Leo Burnett \"magical holiday\" (2023)","TV + social","Kids meet Mario items in daily life","C · agency case page","Wonder at Christmas for C01"],
+ ["Pikmin 4 Christmas Day ad (2024)","TV","Family plays on Christmas Day","C · fan reception (ComicBook)","Christmas living-room setting for C04"],
+ ["Meijer Black Friday 2026 ad","Retail circular","Switch 2 bundle $499.99","B · live retail promotion","Price benchmark for C05"],
+ ["Best Buy holiday yellow-tag campaign","TV, NFL games, social","The price tag is the hero","B · Adweek, Retail Dive","Price as a graphic object in C05"],
+ ["Walmart \"WhoKnewVille\" + Grinch Switch 2 spot","TV, 90 s","Rhyming Christmas story","B · Retail Dive, Nintenderos","Christmas story framing; avoid any licensed characters"],
+ ["Kid finds Switch in backyard treasure hunt","YouTube organic","Clue-hunt reveal","B · 20M+ views (Press Start, 2017)","The reveal moment for C01"],
+ ["Grandmother cries over Switch at Christmas","Organic","Elder reaction","B · LevelUp coverage","Cross-generation gift for C04"],
+ ["Boy builds cardboard Switch 2 after missing preorder","Organic","Homemade console","B · LevelUp coverage","Desire signal for C10 cold ads"],
+ ["Xbox \"This is an Xbox\"","TV + social","Every screen is an Xbox","C · mixed press reception","Comparison framing for C09; avoid its confusion"],
+ ["TechRadar \"5 reasons the Portal is a better buy than Switch 2\"","Editorial","Head-to-head list","C · comparison search demand","Fact table for C09"],
+ ["Nintendo Switch 2 Holiday Experience (mall demos)","Events, 25 Nov–23 Dec 2026","Try before you buy","B · Nintendo announcement","Timing: demand peaks while demos run"]
+];
+const CONCEPTS = [
+ {id:"C01", name:"Christmas morning, solved", prod:"sw", aud:"Parents buying for kids 6–14", photo:"Switch 2 tabletop mode, Joy-Con off (high three-quarter)", hook:"Christmas morning, solved.", alt:"The gift they'll still be playing in March.", sup:"Nintendo Switch 2. $349.99 through Nov 28.", trig:"Relief: the parent's hardest gift is done", ref:"Brothers · Sneak Peek · MKW Surprises",
+  scene:"Living-room floor beside the tree at dawn. Torn kraft paper and a loose red ribbon around the console; cool blue window light from the left, warm tree-light bokeh behind; a child's pyjama sleeve just entering frame, out of focus.", cam:"High three-quarter, about 30° down, 50 mm look, shallow focus", type:"Soft lowercase display serif, warm white", layout:{prod:[0.14,0.42,0.72,0.3], text:"top", bg:["#1B2540","#C9874A"]}},
+ {id:"C02", name:"Your show, their game", prod:"po", aud:"Partners buying for a PS5 player", photo:"Portal three-quarter view", hook:"Your show on the TV. Their game in their hands.", alt:"The gift that ends the remote fight.", sup:"PlayStation Portal. $139.30 through Nov 28. Requires PS5 + Wi-Fi.", trig:"Harmony; being the thoughtful gift-giver", ref:"Sony page copy · gift-reaction TikToks · RAYE",
+  scene:"Sofa arm with a chunky knit throw and two mugs; a TV glow far behind, fully blurred so no show is identifiable. Evening lamp light, warm against the cool TV spill.", cam:"Eye level, three-quarter, 35 mm look, product in the foreground third", type:"Tall condensed grotesque, all caps, two weights", layout:{prod:[0.1,0.52,0.8,0.24], text:"top", bg:["#2A2238","#E0A46A"]}},
+ {id:"C03", name:"Commute save point", prod:"sw", aud:"Adult gamers 18–34 who travel or commute", photo:"Switch 2 handheld, front view", hook:"Your commute has a save point now.", alt:"Docked at home. Unplugged everywhere else.", sup:"Nintendo Switch 2 · $349.99 through Nov 28", trig:"Escape; reclaiming dead time", ref:"Rediscover Your Sense of Adventure · Power Up Your Holidays",
+  scene:"Night train tray table by the window; city lights streak past outside; a paper ticket and earbuds case beside the console. Cool cyan light with one warm reading light from above.", cam:"Straight-on, eye level with the screen, 85 mm look, window reflections behind", type:"Monospaced type in the style of a station departure board", layout:{prod:[0.1,0.46,0.8,0.26], text:"top", bg:["#0B1A2A","#3FA7C4"]}},
+ {id:"C04", name:"Family game night", prod:"sw", aud:"Families with kids; multi-generation households", photo:"Switch 2 grip + dock hero (eye-level three-quarter)", hook:"Phones down. Joy-Con up.", alt:"The new family game night starts here.", sup:"Nintendo Switch 2 — $349.99 through Nov 28", trig:"Belonging; the family in one room again", ref:"Family Time · Brothers · LATAM family spot",
+  scene:"Wooden TV console in a lamp-lit living room; stacked board games, a popcorn bowl and a folded blanket; soft bounce light, cosy and lived-in. Console is the brightest object.", cam:"Eye level, wide, 28 mm look, product centre-low", type:"Rounded heavy sans, friendly, sentence case", layout:{prod:[0.16,0.5,0.68,0.26], text:"top", bg:["#3A2418","#F0B66B"]}},
+ {id:"C05", name:"Black Friday price", prod:"both", aud:"Deal hunters, broad", photo:"Switch 2 studio front; Portal front (two separate ads)", hook:"$349.99", alt:"30% off. Ends Friday.", sup:"Nintendo Switch 2 · Black Friday · ends Nov 28, 11:59 PM ET", trig:"Urgency and deal certainty", ref:"Dutch bundle bumper · Target circular · Best Buy tag",
+  scene:"Raw concrete plinth on pure black; one hard overhead flash with a crisp shadow. Nothing else in frame. Portal version uses an indigo floor wash instead of coral.", cam:"Straight-on product hero, eye level with the plinth", type:"Ultra-heavy grotesque numerals, tabular, tight tracking", layout:{prod:[0.14,0.5,0.72,0.26], text:"price", bg:["#0A0A0B","#E2553D"]}},
+ {id:"C06", name:"PS5 from bed", prod:"po", aud:"People who already own a PS5", photo:"Portal low angle", hook:"Your PS5 stays in the living room. You don't have to.", alt:"Play your PS5 from bed.", sup:"PlayStation Portal · $139.30 through Nov 28 · uses your PS5 over home Wi-Fi", trig:"Comfort; freedom without buying a new console", ref:"Sony page copy · Wolfhard × Astro Bot",
+  scene:"Bed at night, rumpled white duvet, warm bedside lamp, the Portal screen the brightest thing in the room. Hallway glow suggests the living room, no PS5 shown.", cam:"Low angle at mattress level, 35 mm look, matches the photo", type:"Thin geometric sans, lowercase, generous spacing", layout:{prod:[0.08,0.56,0.84,0.22], text:"top", bg:["#14182C","#D9A25E"]}},
+ {id:"C07", name:"Last-minute fix", prod:"po", aud:"Last-minute holiday shoppers", photo:"Portal front view", hook:"Forgot someone? Fixed.", alt:"One gift. Zero guesswork.", sup:"PlayStation Portal · order by [your cutoff] for Christmas delivery · Requires PS5", trig:"Relief from deadline stress", ref:"Price circulars · gift-guide searches",
+  scene:"Wrapping table: kraft paper half-folded around the Portal, tape, scissors, a blank tag. Daylight from a window, neutral and clean.", cam:"Straight-on at table height, 50 mm look", type:"Embossed label-maker tape for the headline, plain sans below", layout:{prod:[0.1,0.48,0.8,0.24], text:"label", bg:["#B98E5E","#F3E7D3"]}},
+ {id:"C08", name:"Your first console", prod:"sw", aud:"Adults 30–50 who grew up gaming", photo:"Joy-Con macro (low diagonal)", hook:"Remember your first console? This is theirs.", alt:"Same Christmas feeling. New controller.", sup:"Nintendo Switch 2", trig:"Nostalgia; passing it on", ref:"Paul Rudd 1991 remake · ModRetro",
+  scene:"Patterned 90s carpet, an unbranded boxy TV glowing behind, wrapping paper with a 90s print. Direct on-camera flash, slight film grain, orange date stamp \"12 25\" in the corner.", cam:"Low diagonal at carpet level, flash-lit snapshot", type:"Typewriter face plus a dot-matrix date stamp", layout:{prod:[0.2,0.42,0.6,0.34], text:"bottom", bg:["#3B2A4A","#E8A33C"]}},
+ {id:"C09", name:"Which one is the right gift?", prod:"both", aud:"People comparing gaming gifts", photo:"Switch 2 front + Portal front, side by side", hook:"Which one is the right gift?", alt:"Two great gifts. One question: do they own a PS5?", sup:"Switch 2: plays anywhere on its own. Portal: streams their PS5 over Wi-Fi.", trig:"Clarity; avoiding the wrong gift", ref:"TechRadar comparison · Xbox (what to avoid)",
+  scene:"Two equal plinths on a split backdrop, coral on the left and indigo on the right, matched soft-box light. Labels sit under each product like a museum card.", cam:"Straight-on, symmetrical, eye level", type:"High-contrast editorial serif with small-caps labels", layout:{prod:"split", text:"top", bg:["#E2553D","#4B57D6"]}},
+ {id:"C10", name:"The best-seller", prod:"sw", aud:"Cold audiences, broad", photo:"Switch 2 dock + grip macro (close three-quarter)", hook:"America's best-selling console this year.*", alt:"Everyone's asking for this one.", sup:"Nintendo Switch 2. *Circana, U.S. unit and dollar sales, 2026 year to date.", trig:"Social proof", ref:"Circana sales data · cardboard Switch 2 story",
+  scene:"Café table by a big window at golden hour, a coffee cup steaming beside the console, low sun raking across the table. Everyday, desirable, not a studio.", cam:"Close three-quarter, 85 mm look, very shallow focus", type:"Wide extended grotesque, tight caps, with a small footnote", layout:{prod:[0.06,0.44,0.88,0.32], text:"top", bg:["#5A3A1E","#F2C27A"]}}
+];
+const esc = s => String(s).replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const evTag = e => `<span class="tag ${e==="A"?"t-ok":e==="B"?"t-warn":"t-both"}">Evidence ${e}</span>`;
+document.getElementById("refs").innerHTML = REFS.map((r,i)=>`
+ <article class="ref"><div class="rank">${String(i+1).padStart(2,"0")}</div><div class="body">
+  <div class="meta">${evTag(r.ev)}<span class="tag t-both">${esc(r.plat)}</span></div>
+  <h3>${esc(r.t)}</h3>
+  <div class="ev"><b>Evidence:</b> ${esc(r.evtxt)} <a href="${r.url}" target="_blank" rel="noopener">Source</a></div>
+  <dl class="kv">
+   <dt>Brand · product</dt><dd>${esc(r.brand)}</dd>
+   <dt>Visual</dt><dd>${esc(r.vis)}</dd>
+   <dt>Opening hook</dt><dd>${esc(r.hook)}</dd>
+   <dt>Emotion</dt><dd>${esc(r.emo)}</dd>
+   <dt>Target</dt><dd>${esc(r.who)}</dd>
+   <dt>Problem</dt><dd>${esc(r.prob)}</dd>
+   <dt>Offer</dt><dd>${esc(r.offer)}</dd>
+   <dt>Call to action</dt><dd>${esc(r.cta)}</dd>
+   <dt>Why it converts</dt><dd>${esc(r.why)}</dd>
+   <dt>For SevenCrush</dt><dd>${esc(r.adapt)}</dd>
+  </dl></div></article>`).join("");
+document.querySelector("#moreTable tbody").innerHTML = MORE.map((m,i)=>`<tr><td class="n">${i+16}</td>${m.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("");
+
+function board(c){
+  const W=108,H=192, s=v=>v; const [b1,b2]=c.layout.bg;
+  let prod="";
+  if(c.layout.prod==="split"){
+    prod=`<rect x="10" y="98" width="40" height="30" rx="3" fill="#FFFFFF" fill-opacity=".9"/><rect x="58" y="98" width="40" height="30" rx="3" fill="#FFFFFF" fill-opacity=".9"/>
+          <text x="30" y="116" font-size="5" text-anchor="middle" fill="#141A24" font-family="IBM Plex Mono">SWITCH 2</text><text x="78" y="116" font-size="5" text-anchor="middle" fill="#141A24" font-family="IBM Plex Mono">PORTAL</text>`;
+  } else { const [x,y,w,h]=c.layout.prod;
+    prod=`<rect x="${x*W}" y="${y*H}" width="${w*W}" height="${h*H}" rx="4" fill="#FFFFFF" fill-opacity=".88"/>
+          <text x="${(x+w/2)*W}" y="${(y+h/2)*H+2}" font-size="5.5" text-anchor="middle" fill="#141A24" font-family="IBM Plex Mono">PRODUCT PHOTO</text>
+          <ellipse cx="${(x+w/2)*W}" cy="${(y+h)*H+2}" rx="${w*W*0.42}" ry="2.4" fill="#000000" fill-opacity=".35"/>`; }
+  let txt="";
+  const t=c.layout.text;
+  if(t==="price") txt=`<rect x="10" y="26" width="70" height="20" rx="2" fill="#FFFFFF"/><rect x="10" y="50" width="48" height="4" rx="1" fill="#FFFFFF" fill-opacity=".7"/>`;
+  else if(t==="bottom") txt=`<rect x="10" y="150" width="76" height="8" rx="1" fill="#FFFFFF"/><rect x="10" y="161" width="54" height="4" rx="1" fill="#FFFFFF" fill-opacity=".7"/>`;
+  else if(t==="label") txt=`<rect x="10" y="26" width="64" height="10" rx="1.5" fill="#141A24"/><rect x="10" y="40" width="50" height="4" rx="1" fill="#141A24" fill-opacity=".6"/>`;
+  else txt=`<rect x="10" y="24" width="78" height="9" rx="1" fill="#FFFFFF"/><rect x="10" y="36" width="60" height="9" rx="1" fill="#FFFFFF"/><rect x="10" y="49" width="46" height="4" rx="1" fill="#FFFFFF" fill-opacity=".7"/>`;
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.id)} layout in a 9:16 frame">
+   <defs><linearGradient id="g${c.id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${b1}"/><stop offset="1" stop-color="${b2}"/></linearGradient></defs>
+   <rect width="${W}" height="${H}" rx="6" fill="url(#g${c.id})"/>
+   <rect x="${W-14}" y="78" width="10" height="62" rx="3" fill="#000000" fill-opacity=".28"/>
+   <rect x="0" y="${H-38}" width="${W-16}" height="34" fill="#000000" fill-opacity=".22"/>
+   ${prod}${txt}
+   <rect x="6" y="14" width="${W-22}" height="${H-56}" rx="3" fill="none" stroke="#FFFFFF" stroke-opacity=".75" stroke-dasharray="2 2" stroke-width=".7"/>
+  </svg>`;
+}
+const pTag = p => p==="sw"?`<span class="tag t-sw">Switch 2</span>`:p==="po"?`<span class="tag t-po">Portal</span>`:`<span class="tag t-sw">Switch 2</span> <span class="tag t-po">Portal</span>`;
+document.getElementById("concepts").innerHTML = CONCEPTS.map(c=>`
+ <article class="concept" id="${c.id.toLowerCase()}">
+  <div class="board">${board(c)}<div class="cap">${c.id} · 1080×1920<br>dashed = text-safe area<br>dark bands = TikTok UI</div></div>
+  <div class="body">
+   <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag t-both">${c.id}</span>${pTag(c.prod)}<span class="tag t-both">${esc(c.aud)}</span></div>
+   <div class="hook">${esc(c.hook)}</div>
+   <div class="alt"><b>A/B hook:</b> ${esc(c.alt)}</div>
+   <dl class="kv">
+    <dt>Supporting line</dt><dd>${esc(c.sup)}</dd>
+    <dt>Trigger</dt><dd>${esc(c.trig)}</dd>
+    <dt>Scene</dt><dd>${esc(c.scene)}</dd>
+    <dt>Camera</dt><dd>${esc(c.cam)}</dd>
+    <dt>Product photo</dt><dd>${esc(c.photo)}</dd>
+    <dt>Typography</dt><dd>${esc(c.type)}</dd>
+    <dt>Built from</dt><dd>${esc(c.ref)}</dd>
+   </dl>
+  </div></article>`).join("");
+</script>
