@@ -14,3 +14,8 @@
 - Cuentas: sin indicar.
 - Palabra del CTA: no usa (por defecto).
 - CTA: enviar a un amigo y una pregunta para comentar; pocos emojis; sin hashtag fijo (por defecto).
+
+## Guion
+
+- «Ya no con esas explicaciones. Quiero que nunca hagas lo mismo. Que todo sea diferentes conciencias y emociones»: cada video con un ángulo nuevo; nada de repetir las funciones o cifras de videos anteriores; contar con emociones y momentos de vida, no con fichas técnicas.
+- Videos de venta: «hablando corrido manteniéndolos en dopamina alta» (frases encadenadas, sin pausas largas).
