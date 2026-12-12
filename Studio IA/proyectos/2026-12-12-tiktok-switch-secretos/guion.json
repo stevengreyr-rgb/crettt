@@ -1,0 +1,16 @@
+{
+  "titulo": "Most people buy a Switch 2 and never find this",
+  "idioma": "en",
+  "subtitulos": "arriba",
+  "voz": { "id": "cjVigY5qzO86Huf0OWal", "velocidad": 1.0 },
+  "frases": [
+    { "texto": "Most people buy a Switch 2 and never find this.", "clave": "never", "hook": true, "dicho": "Most people buy a Switch two and never find this." },
+    { "texto": "Number three blew my mind.", "clave": "three", "hook": true },
+    { "texto": "Turn the controller on its side... it's a mouse.", "clave": "mouse" },
+    { "texto": "Lost a controller in the couch? Press one button, and it rings.", "clave": "rings" },
+    { "texto": "Your friend doesn't have the game? Share it to their console, right there.", "clave": "share" },
+    { "texto": "Press the C button, and you're talking with your friends mid-game.", "clave": "talking", "dicho": "Press the C button, and you're talking with your friends mid game." },
+    { "texto": "And your old Switch games? They still work.", "clave": "work" },
+    { "texto": "Switch 2 is 25% off right now. Link in bio.", "clave": "bio", "dicho": "Switch two is twenty-five percent off right now. Link in bio." }
+  ]
+}

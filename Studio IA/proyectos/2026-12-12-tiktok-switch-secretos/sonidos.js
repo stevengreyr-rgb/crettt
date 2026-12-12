@@ -1,0 +1,40 @@
+// Los efectos: la consola que llega, el candado, las cartas, el Joy-Con, el sofá, el juego que vuela, el botón C, los
+// cartuchos y la etiqueta. Nunca en un corte.
+import { v } from "#voz";
+const e = [];
+const pon = (sonido, t, o = {}) => e.push({ sonido, t, ...o });
+const F = (n) => v.frase(n);
+
+pon("aire", 0.0, { db: -12, vel: 1.3, que: "la consola llega girando" });
+pon("golpe", 0.65, { db: -12 });
+pon("metal", F(1).t("switch"), { db: -17, que: "el candado tiembla" });
+pon("cristal", F(1).t("never") + 0.02, { db: -11, que: "el candado revienta" });
+pon("golpe-hondo", F(1).t("never") + 0.12, { db: -12, que: "SECRET" });
+for (let i = 0; i < 5; i++) pon("papel", F(2).t("number") - 0.15 + i * 0.07, { db: -15, que: i ? "" : "las cartas" });
+pon("sube", F(2).t("three") - 0.05, { db: -14, que: "la #3 se levanta" });
+pon("estallido", F(2).t("blew") + 0.02, { db: -14, que: "estalla en luz" });
+pon("toque", F(3).t("turn") + 0.15, { db: -14, que: "#1" });
+pon("desliza", F(3).t("side") - 0.2, { db: -12, que: "el Joy-Con se tumba" });
+pon("madera", F(3).t("side") + 0.25, { db: -12 });
+pon("desliza", F(3).t("mouse"), { db: -13, que: "se desliza" });
+pon("clic", F(3).t("mouse") + 0.8, { db: -10, que: "clic" });
+pon("toque", F(4).t("lost") + 0.15, { db: -14, que: "#2" });
+pon("late", F(4).t("couch") + 0.1, { db: -13, que: "algo vibra en el sofá" });
+pon("clic", F(4).t("button") + 0.15, { db: -10, que: "FIND" });
+pon("timbre", F(4).t("rings"), { db: -10, que: "suena" });
+pon("pelota", F(4).t("rings") + 0.05, { db: -13, que: "el cojín salta" });
+pon("toque", F(5).t("your") + 0.15, { db: -14, que: "#3" });
+pon("aire", F(5).t("share") - 0.05, { db: -11, vel: 1.2, que: "el juego vuela" });
+pon("sube", F(5).t("share") + 0.2, { db: -15 });
+pon("estallido", F(5).t("right") + 0.05, { db: -15, vel: 1.2, que: "se enciende" });
+pon("toque", F(6).t("press") + 0.15, { db: -14, que: "#4" });
+pon("aprieta", F(6).t("c") + 0.1, { db: -9, que: "el botón C" });
+for (let i = 0; i < 3; i++) pon("pelota", F(6).t("talking") + i * 0.12, { db: -14, que: i ? "" : "las burbujas" });
+pon("toque", F(7).t("and") + 0.15, { db: -14, que: "#5" });
+for (let i = 0; i < 6; i++) pon("madera", F(7).t("and") + 0.1 + i * 0.08, { db: -17, que: i ? "" : "caen los cartuchos" });
+for (let i = 0; i < 6; i++) pon("enganche", F(7).t("they") - 0.1 + i * 0.1, { db: -15, que: i ? "" : "entran en la consola" });
+pon("timbre", F(7).t("work") + 0.05, { db: -12, que: "la pantalla se enciende" });
+pon("aire", F(8).t("switch") + 0.15, { db: -16, que: "el marco" });
+pon("golpe", F(8).t("25") + 0.1, { db: -10, que: "25% OFF" });
+pon("aprieta", F(8).t("link") + 0.05, { db: -12, que: "LINK IN BIO" });
+export default e;
