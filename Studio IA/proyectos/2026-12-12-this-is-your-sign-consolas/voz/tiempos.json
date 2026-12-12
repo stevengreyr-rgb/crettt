@@ -1,0 +1,729 @@
+{
+  "firma": "5e0ed8efd41d",
+  "duracion": 38.8,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "If you've been looking for a Switch 2, or any console... this is your sign.",
+      "clave": "sign",
+      "inicio": 0,
+      "fin": 5.28
+    },
+    {
+      "n": 2,
+      "texto": "Today, the Nintendo Switch 2 is 25% off.",
+      "clave": "25%",
+      "inicio": 5.36,
+      "fin": 9.04
+    },
+    {
+      "n": 3,
+      "texto": "From $499.99, down to $374.99.",
+      "clave": "$374.99",
+      "inicio": 9.12,
+      "fin": 13.28
+    },
+    {
+      "n": 4,
+      "texto": "Ten times the power, a 120 fps screen, and 4K on your TV.",
+      "clave": "4K",
+      "inicio": 13.4,
+      "fin": 18.6
+    },
+    {
+      "n": 5,
+      "texto": "Team PlayStation? The PS5 Portal just dropped to $169.",
+      "clave": "$169",
+      "inicio": 18.88,
+      "fin": 23.68
+    },
+    {
+      "n": 6,
+      "texto": "Your PS5 games, on an 8-inch screen, from any room in the house.",
+      "clave": "room",
+      "inicio": 23.76,
+      "fin": 28.24
+    },
+    {
+      "n": 7,
+      "texto": "And just for following us, we'll add a surprise gift.",
+      "clave": "gift",
+      "inicio": 28.36,
+      "fin": 31.44
+    },
+    {
+      "n": 8,
+      "texto": "Send this to that friend who keeps saying they'll buy one... and never does.",
+      "clave": "friend",
+      "inicio": 31.52,
+      "fin": 35.76
+    },
+    {
+      "n": 9,
+      "texto": "Tap the link and get yours today.",
+      "clave": "today",
+      "inicio": 35.84,
+      "fin": 38
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "If",
+      "inicio": 0,
+      "fin": 0.16,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "you've",
+      "inicio": 0.2,
+      "fin": 0.32,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "been",
+      "inicio": 0.4,
+      "fin": 0.48,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "looking",
+      "inicio": 0.64,
+      "fin": 0.8,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "for",
+      "inicio": 0.84,
+      "fin": 0.88,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 0.96,
+      "fin": 1.04,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Switch",
+      "inicio": 1.12,
+      "fin": 1.36,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "2,",
+      "inicio": 1.44,
+      "fin": 2,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "or",
+      "inicio": 2.08,
+      "fin": 2.16,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "any",
+      "inicio": 2.32,
+      "fin": 2.48,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "console...",
+      "inicio": 2.56,
+      "fin": 3.52,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "this",
+      "inicio": 3.6,
+      "fin": 3.92,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "is",
+      "inicio": 4,
+      "fin": 4.16,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "your",
+      "inicio": 4.28,
+      "fin": 4.4,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "sign.",
+      "inicio": 4.6,
+      "fin": 5.28,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "Today,",
+      "inicio": 5.36,
+      "fin": 5.84,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "the",
+      "inicio": 5.92,
+      "fin": 6,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Nintendo",
+      "inicio": 6.24,
+      "fin": 6.48,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Switch",
+      "inicio": 6.56,
+      "fin": 6.88,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "2",
+      "inicio": 7,
+      "fin": 7.12,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "is",
+      "inicio": 7.2,
+      "fin": 7.44,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "25%",
+      "inicio": 7.6,
+      "fin": 8.32,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "off.",
+      "inicio": 8.48,
+      "fin": 9.04,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "From",
+      "inicio": 9.12,
+      "fin": 9.36,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "$499.99,",
+      "inicio": 9.44,
+      "fin": 10.88,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "down",
+      "inicio": 10.96,
+      "fin": 11.04,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "to",
+      "inicio": 11.16,
+      "fin": 11.28,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "$374.99.",
+      "inicio": 11.36,
+      "fin": 13.28,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "Ten",
+      "inicio": 13.4,
+      "fin": 13.52,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "times",
+      "inicio": 13.6,
+      "fin": 13.92,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "the",
+      "inicio": 13.96,
+      "fin": 14,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "power,",
+      "inicio": 14.08,
+      "fin": 14.72,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 14.84,
+      "fin": 14.96,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "120",
+      "inicio": 15.04,
+      "fin": 15.6,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "fps",
+      "inicio": 15.6,
+      "fin": 16.16,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "screen,",
+      "inicio": 16.36,
+      "fin": 16.8,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "and",
+      "inicio": 16.88,
+      "fin": 16.96,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "4K",
+      "inicio": 17.12,
+      "fin": 17.6,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "on",
+      "inicio": 17.64,
+      "fin": 17.68,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "your",
+      "inicio": 17.76,
+      "fin": 17.84,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "TV.",
+      "inicio": 17.92,
+      "fin": 18.6,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Team",
+      "inicio": 18.88,
+      "fin": 19.04,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "PlayStation?",
+      "inicio": 19.12,
+      "fin": 20.16,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "The",
+      "inicio": 20.24,
+      "fin": 20.32,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "PS5",
+      "inicio": 20.4,
+      "fin": 20.88,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Portal",
+      "inicio": 21.04,
+      "fin": 21.36,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "just",
+      "inicio": 21.52,
+      "fin": 21.68,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "dropped",
+      "inicio": 21.76,
+      "fin": 22,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "to",
+      "inicio": 22.08,
+      "fin": 22.24,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "$169.",
+      "inicio": 22.32,
+      "fin": 23.68,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "Your",
+      "inicio": 23.76,
+      "fin": 23.84,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "PS5",
+      "inicio": 23.92,
+      "fin": 24.4,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "games,",
+      "inicio": 24.56,
+      "fin": 25.04,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "on",
+      "inicio": 25.12,
+      "fin": 25.2,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "an",
+      "inicio": 25.32,
+      "fin": 25.44,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "8-inch",
+      "inicio": 25.52,
+      "fin": 25.76,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "screen,",
+      "inicio": 25.84,
+      "fin": 26.48,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "from",
+      "inicio": 26.6,
+      "fin": 26.72,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "any",
+      "inicio": 26.8,
+      "fin": 26.96,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "room",
+      "inicio": 27.04,
+      "fin": 27.2,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "in",
+      "inicio": 27.24,
+      "fin": 27.28,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "the",
+      "inicio": 27.32,
+      "fin": 27.36,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "house.",
+      "inicio": 27.56,
+      "fin": 28.24,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "And",
+      "inicio": 28.36,
+      "fin": 28.48,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "just",
+      "inicio": 28.56,
+      "fin": 28.72,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "for",
+      "inicio": 28.8,
+      "fin": 28.88,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "following",
+      "inicio": 29.08,
+      "fin": 29.28,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "us,",
+      "inicio": 29.36,
+      "fin": 29.68,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "we'll",
+      "inicio": 29.76,
+      "fin": 29.92,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "add",
+      "inicio": 29.96,
+      "fin": 30,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 30.08,
+      "fin": 30.16,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "surprise",
+      "inicio": 30.24,
+      "fin": 30.56,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "gift.",
+      "inicio": 30.64,
+      "fin": 31.44,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "Send",
+      "inicio": 31.52,
+      "fin": 31.76,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "this",
+      "inicio": 31.84,
+      "fin": 31.92,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "to",
+      "inicio": 32,
+      "fin": 32.08,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "that",
+      "inicio": 32.16,
+      "fin": 32.24,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "friend",
+      "inicio": 32.32,
+      "fin": 32.56,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "who",
+      "inicio": 32.64,
+      "fin": 32.72,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "keeps",
+      "inicio": 32.8,
+      "fin": 33.04,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "saying",
+      "inicio": 33.12,
+      "fin": 33.28,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "they'll",
+      "inicio": 33.32,
+      "fin": 33.44,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "buy",
+      "inicio": 33.52,
+      "fin": 33.68,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "one...",
+      "inicio": 33.76,
+      "fin": 34.32,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "and",
+      "inicio": 34.44,
+      "fin": 34.56,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "never",
+      "inicio": 34.72,
+      "fin": 34.88,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "does.",
+      "inicio": 35.08,
+      "fin": 35.76,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Tap",
+      "inicio": 35.84,
+      "fin": 36,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "the",
+      "inicio": 36.08,
+      "fin": 36.24,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "link",
+      "inicio": 36.4,
+      "fin": 36.56,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "and",
+      "inicio": 36.64,
+      "fin": 36.8,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "get",
+      "inicio": 36.88,
+      "fin": 36.96,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "yours",
+      "inicio": 37.04,
+      "fin": 37.28,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "today.",
+      "inicio": 37.44,
+      "fin": 38,
+      "frase": 9,
+      "clave": true
+    }
+  ]
+}

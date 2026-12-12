@@ -1,29 +1,14 @@
-# this is your sign consolas: todo lo necesario para continuar
+# Continuar: This is your sign (Switch 2 y PS5 Portal)
 
-Este archivo es la memoria del proyecto. En una conversación nueva basta con leerlo, junto con METODO.md y lo que este
-pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
+Lo que pidió: «Uno tipo si estabas buscando una switch 2 u otra consola esta es tu señal, y así envuélvelos».
+Inglés (EE. UU.), vertical 9:16, para vender. Productos y precios de su tienda: Switch 2 $374.99 (antes $499.99), PS5 Portal $169 (antes $199).
+Reutiliza la consola con fotos, el juego y el estudio del proyecto 2026-12-12-switch-2-venta (importados desde su mundo.js).
 
-## Lo decidido (con las palabras del creador)
-
--
-
-## Pendiente del creador
-
--
-
-## Pasos (METODO.md; marca cada uno al terminarlo)
-
-- [ ] 1. La idea y los datos → idea.md
-- [ ] 2. El guion → guion.json, **aprobado por el creador**
-- [ ] 3. La voz (una sola vez, con el guion cerrado)
-- [ ] 4. El plan → plan.md, con sus escenas
-- [ ] 5. Escena por escena (cada una, su borrador aprobado):
-  - [ ] escena 1 (el hook)
-- [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
-      miniatura y las descripciones)
-- [ ] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,
-      propuesto
-
-## Para seguir en un chat nuevo
-
-Abre una conversación nueva en la carpeta Studio IA y escribe: **«continúa el proyecto 2026-12-12-this-is-your-sign-consolas»**.
+## Pasos
+- [x] Guion aprobado («Si»).
+- [x] Voz (38.8 s, Brian).
+- [ ] Escena 1, hook (0–9.04): consolas pasan, frena en Switch 2, letrero «THIS IS YOUR SIGN», -25%. Borrador v1 enviado.
+- [ ] Escena 2 (9.12–18.6): precio $499.99 → $374.99; 10×, 120 fps, 4K.
+- [ ] Escena 3 (18.88–28.24): PS5 Portal a $169; tus juegos de PS5 en cualquier cuarto de la casa.
+- [ ] Escena 4 (28.36–38.8): regalo sorpresa, el amigo que nunca compra, «Tap the link».
+- [ ] Sonido, revisión, borrador completo, portada, descripciones, final.
