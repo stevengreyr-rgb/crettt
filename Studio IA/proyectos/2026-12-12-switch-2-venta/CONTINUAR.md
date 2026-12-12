@@ -6,18 +6,18 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 ## Lo decidido (con las palabras del creador)
 
 - «nintendo switch 2 busca todo las funciones lo meior»: video de venta con sus mejores funciones.
+- «en ingles, hazlo»: guion v3 aprobado, video en inglés (voz Brian, inglés de EE. UU.; portada y descripciones en inglés).
 - Sin logos ni personajes de Nintendo: la consola dibujada.
 
 ## Pendiente del creador
 
-- Aprobar el guion.
 - ¿Precio en el video?
 - La clave de ElevenLabs (para la voz).
 
 ## Pasos (METODO.md; marca cada uno al terminarlo)
 
 - [x] 1. La idea y los datos → idea.md
-- [ ] 2. El guion → guion.json, **aprobado por el creador**
+- [x] 2. El guion → guion.json, **aprobado por el creador**
 - [ ] 3. La voz (una sola vez, con el guion cerrado)
 - [ ] 4. El plan → plan.md, con sus escenas
 - [ ] 5. Escena por escena (cada una, su borrador aprobado):
