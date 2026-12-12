@@ -1,0 +1,439 @@
+{
+  "firma": "3ae4b227c89b",
+  "proveedor": "elevenlabs",
+  "ajustes": {
+    "id": "TxGEqnHWrfWFTfGW9XjX",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "If",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "texto": "you're",
+      "inicio": 0.24,
+      "fin": 0.4
+    },
+    {
+      "texto": "thinking",
+      "inicio": 0.56,
+      "fin": 0.72
+    },
+    {
+      "texto": "about",
+      "inicio": 0.88,
+      "fin": 1.04
+    },
+    {
+      "texto": "buying",
+      "inicio": 1.12,
+      "fin": 1.28
+    },
+    {
+      "texto": "a",
+      "inicio": 1.36,
+      "fin": 1.4
+    },
+    {
+      "texto": "Switch",
+      "inicio": 1.44,
+      "fin": 1.76
+    },
+    {
+      "texto": "two...",
+      "inicio": 1.84,
+      "fin": 2.64
+    },
+    {
+      "texto": "you'd",
+      "inicio": 2.72,
+      "fin": 2.96
+    },
+    {
+      "texto": "better",
+      "inicio": 3.08,
+      "fin": 3.2
+    },
+    {
+      "texto": "know",
+      "inicio": 3.28,
+      "fin": 3.36
+    },
+    {
+      "texto": "this",
+      "inicio": 3.52,
+      "fin": 3.76
+    },
+    {
+      "texto": "before",
+      "inicio": 3.84,
+      "fin": 4.16
+    },
+    {
+      "texto": "you",
+      "inicio": 4.24,
+      "fin": 4.32
+    },
+    {
+      "texto": "do.",
+      "inicio": 4.4,
+      "fin": 4.72
+    },
+    {
+      "texto": "One:",
+      "inicio": 5.28,
+      "fin": 5.84
+    },
+    {
+      "texto": "don't",
+      "inicio": 6.08,
+      "fin": 6.4
+    },
+    {
+      "texto": "pay",
+      "inicio": 6.52,
+      "fin": 6.64
+    },
+    {
+      "texto": "full",
+      "inicio": 6.8,
+      "fin": 6.96
+    },
+    {
+      "texto": "price.",
+      "inicio": 7.12,
+      "fin": 7.6
+    },
+    {
+      "texto": "It's",
+      "inicio": 7.92,
+      "fin": 8.16
+    },
+    {
+      "texto": "four",
+      "inicio": 8.28,
+      "fin": 8.4
+    },
+    {
+      "texto": "ninety-nine",
+      "inicio": 8.56,
+      "fin": 9.04
+    },
+    {
+      "texto": "ninety-nine...",
+      "inicio": 9.2,
+      "fin": 10.24
+    },
+    {
+      "texto": "but",
+      "inicio": 10.32,
+      "fin": 10.4
+    },
+    {
+      "texto": "right",
+      "inicio": 10.52,
+      "fin": 10.64
+    },
+    {
+      "texto": "now,",
+      "inicio": 10.8,
+      "fin": 11.12
+    },
+    {
+      "texto": "it's",
+      "inicio": 11.2,
+      "fin": 11.44
+    },
+    {
+      "texto": "three",
+      "inicio": 11.52,
+      "fin": 11.6
+    },
+    {
+      "texto": "seventy-four",
+      "inicio": 11.76,
+      "fin": 12.4
+    },
+    {
+      "texto": "ninety-nine.",
+      "inicio": 12.48,
+      "fin": 13.6
+    },
+    {
+      "texto": "Two:",
+      "inicio": 13.72,
+      "fin": 14.32
+    },
+    {
+      "texto": "flip",
+      "inicio": 14.4,
+      "fin": 14.64
+    },
+    {
+      "texto": "the",
+      "inicio": 14.68,
+      "fin": 14.72
+    },
+    {
+      "texto": "Joy-Con",
+      "inicio": 14.88,
+      "fin": 15.36
+    },
+    {
+      "texto": "on",
+      "inicio": 15.44,
+      "fin": 15.52
+    },
+    {
+      "texto": "its",
+      "inicio": 15.6,
+      "fin": 15.76
+    },
+    {
+      "texto": "side.",
+      "inicio": 15.96,
+      "fin": 16.48
+    },
+    {
+      "texto": "It",
+      "inicio": 16.56,
+      "fin": 16.64
+    },
+    {
+      "texto": "works",
+      "inicio": 16.72,
+      "fin": 16.88
+    },
+    {
+      "texto": "like",
+      "inicio": 16.96,
+      "fin": 17.04
+    },
+    {
+      "texto": "a",
+      "inicio": 17.12,
+      "fin": 17.2
+    },
+    {
+      "texto": "mouse.",
+      "inicio": 17.44,
+      "fin": 17.84
+    },
+    {
+      "texto": "Most",
+      "inicio": 18,
+      "fin": 18.24
+    },
+    {
+      "texto": "people",
+      "inicio": 18.32,
+      "fin": 18.56
+    },
+    {
+      "texto": "never",
+      "inicio": 18.72,
+      "fin": 18.96
+    },
+    {
+      "texto": "find",
+      "inicio": 19.04,
+      "fin": 19.28
+    },
+    {
+      "texto": "out.",
+      "inicio": 19.36,
+      "fin": 20.08
+    },
+    {
+      "texto": "Three:",
+      "inicio": 20.24,
+      "fin": 20.88
+    },
+    {
+      "texto": "your",
+      "inicio": 20.96,
+      "fin": 21.12
+    },
+    {
+      "texto": "old",
+      "inicio": 21.2,
+      "fin": 21.36
+    },
+    {
+      "texto": "Switch",
+      "inicio": 21.44,
+      "fin": 21.68
+    },
+    {
+      "texto": "games",
+      "inicio": 21.76,
+      "fin": 22.08
+    },
+    {
+      "texto": "still",
+      "inicio": 22.16,
+      "fin": 22.4
+    },
+    {
+      "texto": "work",
+      "inicio": 22.48,
+      "fin": 22.72
+    },
+    {
+      "texto": "on",
+      "inicio": 22.8,
+      "fin": 22.88
+    },
+    {
+      "texto": "it.",
+      "inicio": 22.96,
+      "fin": 23.36
+    },
+    {
+      "texto": "Your",
+      "inicio": 23.44,
+      "fin": 23.52
+    },
+    {
+      "texto": "games",
+      "inicio": 23.6,
+      "fin": 23.92
+    },
+    {
+      "texto": "come",
+      "inicio": 24,
+      "fin": 24.16
+    },
+    {
+      "texto": "with",
+      "inicio": 24.24,
+      "fin": 24.4
+    },
+    {
+      "texto": "you.",
+      "inicio": 24.48,
+      "fin": 25.04
+    },
+    {
+      "texto": "And",
+      "inicio": 25.08,
+      "fin": 25.12
+    },
+    {
+      "texto": "the",
+      "inicio": 25.2,
+      "fin": 25.28
+    },
+    {
+      "texto": "last",
+      "inicio": 25.44,
+      "fin": 25.6
+    },
+    {
+      "texto": "one,",
+      "inicio": 25.68,
+      "fin": 26.08
+    },
+    {
+      "texto": "the",
+      "inicio": 26.16,
+      "fin": 26.24
+    },
+    {
+      "texto": "one",
+      "inicio": 26.32,
+      "fin": 26.56
+    },
+    {
+      "texto": "nobody",
+      "inicio": 26.64,
+      "fin": 27.12
+    },
+    {
+      "texto": "tells",
+      "inicio": 27.16,
+      "fin": 27.44
+    },
+    {
+      "texto": "you:",
+      "inicio": 27.52,
+      "fin": 28
+    },
+    {
+      "texto": "there",
+      "inicio": 28.08,
+      "fin": 28.16
+    },
+    {
+      "texto": "are",
+      "inicio": 28.24,
+      "fin": 28.32
+    },
+    {
+      "texto": "only",
+      "inicio": 28.4,
+      "fin": 28.72
+    },
+    {
+      "texto": "twenty-one",
+      "inicio": 28.96,
+      "fin": 29.44
+    },
+    {
+      "texto": "left",
+      "inicio": 29.52,
+      "fin": 29.76
+    },
+    {
+      "texto": "at",
+      "inicio": 29.84,
+      "fin": 29.92
+    },
+    {
+      "texto": "this",
+      "inicio": 30,
+      "fin": 30.08
+    },
+    {
+      "texto": "price.",
+      "inicio": 30.16,
+      "fin": 30.96
+    },
+    {
+      "texto": "Link",
+      "inicio": 31.08,
+      "fin": 31.2
+    },
+    {
+      "texto": "in",
+      "inicio": 31.28,
+      "fin": 31.36
+    },
+    {
+      "texto": "bio,",
+      "inicio": 31.56,
+      "fin": 32
+    },
+    {
+      "texto": "before",
+      "inicio": 32.08,
+      "fin": 32.4
+    },
+    {
+      "texto": "they're",
+      "inicio": 32.44,
+      "fin": 32.56
+    },
+    {
+      "texto": "gone.",
+      "inicio": 32.64,
+      "fin": 33.36
+    }
+  ]
+}

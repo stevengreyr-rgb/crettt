@@ -1,0 +1,14 @@
+{
+  "titulo": "If you're thinking about buying a Switch 2, know this first",
+  "idioma": "en",
+  "subtitulos": "arriba",
+  "voz": { "id": "TxGEqnHWrfWFTfGW9XjX", "velocidad": 1.0 },
+  "frases": [
+    { "texto": "If you're thinking about buying a Switch 2... you'd better know this before you do.", "clave": "before", "hook": true, "dicho": "If you're thinking about buying a Switch two... you'd better know this before you do." },
+    { "texto": "One: don't pay full price. It's $499.99... but right now, it's $374.99.", "clave": "$374.99", "dicho": "One: don't pay full price. It's four ninety-nine ninety-nine... but right now, it's three seventy-four ninety-nine." },
+    { "texto": "Two: flip the Joy-Con on its side. It works like a mouse. Most people never find out.", "clave": "mouse" },
+    { "texto": "Three: your old Switch games still work on it. Your games come with you.", "clave": "with" },
+    { "texto": "And the last one, the one nobody tells you: there are only 21 left at this price.", "clave": "21", "dicho": "And the last one, the one nobody tells you: there are only twenty-one left at this price." },
+    { "texto": "Link in bio, before they're gone.", "clave": "gone" }
+  ]
+}

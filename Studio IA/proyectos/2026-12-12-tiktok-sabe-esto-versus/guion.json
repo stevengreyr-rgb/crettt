@@ -1,0 +1,14 @@
+{
+  "titulo": "Switch 2 or PS Portal? Know this first",
+  "idioma": "en",
+  "subtitulos": "arriba",
+  "voz": { "id": "yoZ06aMxZJJ28mfd3POQ", "velocidad": 1.0 },
+  "frases": [
+    { "texto": "If you're thinking about buying a Switch 2 or a PS Portal... know this before you do.", "clave": "before", "hook": true, "dicho": "If you're thinking about buying a Switch two or a P S Portal... know this before you do." },
+    { "texto": "The Portal doesn't work on its own. It needs a PS5.", "clave": "PS5", "dicho": "The Portal doesn't work on its own. It needs a P S Five." },
+    { "texto": "No PS5? Get the Switch 2: Mario Kart World, and Metroid Prime 4 at 120 frames per second, anywhere.", "clave": "120", "dicho": "No P S Five? Get the Switch two: Mario Kart World, and Metroid Prime four at one-twenty frames per second, anywhere." },
+    { "texto": "Have a PS5? The Portal puts your games on an 8-inch screen in any room. GTA 6 in bed.", "clave": "8-inch", "dicho": "Have a P S Five? The Portal puts your games on an eight-inch screen in any room. G T A six in bed." },
+    { "texto": "One more thing: right now the Switch 2 is 25% off, and the Portal is $169.", "clave": "25%", "dicho": "One more thing: right now the Switch two is twenty-five percent off, and the Portal is one sixty-nine." },
+    { "texto": "Only a few left. Link in bio.", "clave": "bio" }
+  ]
+}
