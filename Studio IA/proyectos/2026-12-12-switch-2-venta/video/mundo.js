@@ -1,6 +1,7 @@
 // Lo que comparten los planos. La consola es la de verdad: las fotos de producto de la tienda del creador
 // (fotos/, sin fondo en fotos/recorte/), puestas en un estudio con luz cálida, suelo brillante y sombras suaves.
 import * as k from "#kit";
+import { carrera } from "./juego.js";
 import { loadImage } from "@napi-rs/canvas";
 import { fileURLToPath } from "node:url";
 
@@ -184,7 +185,8 @@ export function consola(g, cx, cy, esc = 1, giro = 0, op = {}) {
 // La pantalla encendida: el inicio de la consola de verdad (manchas de color que se mueven despacio, rojo, azul y
 // violeta, con el logo). vel: lo rápido que se mueven. Dibuja en (0..w, 0..h).
 const MANCHAS = [["228,0,43", 0.22, 0.30, 0.55], ["0,140,255", 0.80, 0.72, 0.6], ["120,60,220", 0.70, 0.18, 0.45], ["0,190,200", 0.15, 0.85, 0.45], ["255,120,40", 0.5, 0.55, 0.35]];
-export function juego(g, w, h, t, vel = 1, logo = true) {
+export function juego(g, w, h, t, vel = 1) { carrera(g, w, h, t, vel); }
+export function arranque(g, w, h, t, vel = 1, logo = true) {
   g.fillStyle = "#07060c"; g.fillRect(0, 0, w, h);
   g.save(); g.globalCompositeOperation = "lighter";
   MANCHAS.forEach(([c, x, y, r], i) => {

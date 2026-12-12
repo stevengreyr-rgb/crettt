@@ -9,7 +9,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 - «en ingles, hazlo»: guion v3 aprobado, video en inglés (voz Brian, inglés de EE. UU.; portada y descripciones en inglés).
 - Consola: las fotos reales de la tienda del creador (fotos/recorte/, en video/mundo.js), en estudio con luz cálida. Pidió «todo más realismo» y «saca las de mi tema».
 
-## Pendiente del creador
+## Pendiente del creador (borrador v3 con el juego de verdad: revisar/completo juego real (borrador).mp4)
 
 - Visto bueno de «revisar/completo realista v2 (borrador).mp4». Luego: render final con --sobrescribir y nueva portada (las fotos cambiaron el look).
 - Guion v4: hook con «25% off» ($499.99 → $374.99), regalo sorpresa «just for following us» y cierre «Send this to that friend...». Lo de GTA 6 no se dice (no está anunciado para Switch 2).

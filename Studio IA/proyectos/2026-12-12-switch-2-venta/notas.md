@@ -12,3 +12,7 @@
   Recortadas sin fondo en `fotos/recorte/` (frente, ángulo, base, mesa, hero, caja; `dock.png` sale de `caja`).
 - La consola dibujada se cambió por la foto real (`mundo.js`); el neón, por un estudio gris con luz cálida, pared de
   casa de noche, madera y calle mojada con farolas. Textos grandes en blanco/plata; regalo negro con lazo rojo.
+
+## v3: juego de verdad en la pantalla
+- La pantalla encendida ya no es una imagen quieta: `video/juego.js` es un juego de carreras original en 3D (pista con curvas y colinas, rivales, árboles, marcador), calculado a partir de t.
+- La tienda no tiene videos de la Switch, y el gameplay oficial de Nintendo tiene copyright: por eso el juego es propio.
