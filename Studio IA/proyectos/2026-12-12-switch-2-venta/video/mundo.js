@@ -146,7 +146,10 @@ function consolaPlana(g, s, op) {
 // La silueta entera (para el canto, la sombra y los bordes de luz).
 function silueta(g, sep = 0) {
   const W = CU.w / 2 + JC.w + sep;
-  k.redondo(g, -W, -CU.h / 2, 2 * W, CU.h, JC.r);
+  if (sep < 1) { k.redondo(g, -W, -CU.h / 2, 2 * W, CU.h, JC.r); return; }
+  g.beginPath();
+  k.redondo(g, -CU.w / 2, -CU.h / 2, CU.w, CU.h, CU.r);
+  g.rect(-W, -CU.h / 2 + 6, JC.w, CU.h - 12); g.rect(W - JC.w, -CU.h / 2 + 6, JC.w, CU.h - 12);
 }
 
 // La consola entera, con el centro de su pantalla en (cx, cy), a escala esc (1 → 272 mm × MM px), girada giro (en el
@@ -279,4 +282,136 @@ export function juego(g, w, h, t, vel = 1) {
   g.fillStyle = "#22e1ff"; k.redondo(g, ax - w * 0.045, ay - h * 0.085, w * 0.09, h * 0.045, h * 0.012); g.fill();
   g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = "rgba(255,80,60,0.9)";
   g.fillRect(ax - w * 0.065, ay - h * 0.005, w * 0.025, h * 0.012); g.fillRect(ax + w * 0.04, ay - h * 0.005, w * 0.025, h * 0.012); g.restore();
+}
+
+// ---------------------------------------------------------------- más piezas del mundo
+
+// Una tarjeta de juego (cartucho pequeño) con su etiqueta de color, centro (x, y), ancho w px (alto 1,15 w).
+export function tarjeta(g, x, y, w, giro = 0, color = "#ff3c5a", texto = "", gris = false) {
+  const h = w * 1.15;
+  g.save(); g.translate(x, y); g.rotate(giro);
+  g.save(); g.shadowColor = "rgba(0,0,0,0.55)"; g.shadowBlur = w * 0.15; g.shadowOffsetY = w * 0.06;
+  g.beginPath(); g.moveTo(-w / 2 + w * 0.12, -h / 2); g.lineTo(w / 2, -h / 2); g.lineTo(w / 2, h / 2); g.lineTo(-w / 2, h / 2); g.lineTo(-w / 2, -h / 2 + w * 0.12); g.closePath();
+  const cg = g.createLinearGradient(-w / 2, -h / 2, w / 2, h / 2);
+  cg.addColorStop(0, gris ? "#5d626c" : "#e9ecf2"); cg.addColorStop(1, gris ? "#33363d" : "#9aa1ae");
+  g.fillStyle = cg; g.fill(); g.restore();
+  // la etiqueta
+  k.redondo(g, -w * 0.38, -h * 0.4, w * 0.76, h * 0.62, w * 0.05);
+  const eg = g.createLinearGradient(0, -h * 0.4, 0, h * 0.22);
+  eg.addColorStop(0, gris ? "#6c717b" : color); eg.addColorStop(1, gris ? "#3d4048" : "#140a2a");
+  g.fillStyle = eg; g.fill();
+  if (texto) { g.fillStyle = "#fff"; g.font = `800 ${w * 0.2}px Figtree`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(texto, 0, -h * 0.1); }
+  // los contactos dorados abajo
+  g.fillStyle = gris ? "#8a8e96" : "#e8b64a";
+  for (let i = 0; i < 6; i++) g.fillRect(-w * 0.33 + i * w * 0.12, h * 0.34, w * 0.07, h * 0.1);
+  // brillo
+  g.globalCompositeOperation = "screen"; const bg = g.createLinearGradient(-w / 2, -h / 2, w * 0.2, h / 2);
+  bg.addColorStop(0, "rgba(255,255,255,0.35)"); bg.addColorStop(0.4, "rgba(255,255,255,0)"); g.fillStyle = bg; g.fillRect(-w / 2, -h / 2, w, h);
+  g.restore();
+}
+
+// Una cara de amigo dentro de un círculo o de una ventana de video (r: radio). tono: color de fondo; habla 0..1 (boca);
+// rie 0..1 (ojos cerrados y boca grande); pelo: color.
+export function cara(g, x, y, r, tono, piel, pelo, habla = 0, rie = 0, cuadrada = false) {
+  g.save(); g.translate(x, y);
+  g.save();
+  if (cuadrada) k.redondo(g, -r, -r * 0.8, 2 * r, 1.6 * r, r * 0.18); else { g.beginPath(); g.arc(0, 0, r, 0, Math.PI * 2); }
+  const fg = g.createLinearGradient(0, -r, 0, r); fg.addColorStop(0, tono); fg.addColorStop(1, "#140a2a");
+  g.fillStyle = fg; g.fill(); g.clip();
+  // los hombros
+  g.fillStyle = "#1d2433"; g.beginPath(); g.ellipse(0, r * 0.95, r * 0.75, r * 0.45, 0, Math.PI, 0); g.fill();
+  // la cabeza
+  const cy = -r * 0.08;
+  g.fillStyle = piel; g.beginPath(); g.ellipse(0, cy, r * 0.38, r * 0.45, 0, 0, Math.PI * 2); g.fill();
+  const sg = g.createRadialGradient(-r * 0.12, cy - r * 0.15, r * 0.05, 0, cy, r * 0.5); sg.addColorStop(0, "rgba(255,255,255,0.25)"); sg.addColorStop(1, "rgba(0,0,0,0.18)");
+  g.fillStyle = sg; g.fill();
+  // el pelo
+  g.fillStyle = pelo; g.beginPath(); g.ellipse(0, cy - r * 0.28, r * 0.42, r * 0.24, 0, Math.PI, 0); g.fill();
+  g.beginPath(); g.ellipse(0, cy - r * 0.22, r * 0.4, r * 0.12, 0, 0, Math.PI * 2); g.fill();
+  // los ojos
+  g.strokeStyle = "#1a1220"; g.fillStyle = "#1a1220"; g.lineWidth = r * 0.04; g.lineCap = "round";
+  for (const s of [-1, 1]) {
+    if (rie > 0.5) { g.beginPath(); g.arc(s * r * 0.14, cy - r * 0.02, r * 0.05, Math.PI * 1.1, Math.PI * 1.9); g.stroke(); }
+    else { g.beginPath(); g.arc(s * r * 0.14, cy - r * 0.03, r * 0.04, 0, Math.PI * 2); g.fill(); }
+  }
+  // la boca
+  const ab = Math.max(habla * 0.6, rie);
+  g.fillStyle = "#5a1622"; g.beginPath(); g.ellipse(0, cy + r * 0.2, r * 0.13, r * (0.02 + 0.09 * ab), 0, 0, Math.PI * 2); g.fill();
+  if (ab > 0.3) { g.fillStyle = "#fff"; g.fillRect(-r * 0.09, cy + r * 0.2 - r * (0.02 + 0.09 * ab), r * 0.18, r * 0.035); }
+  g.restore();
+  // el borde
+  g.lineWidth = r * 0.06; g.strokeStyle = "rgba(255,255,255,0.85)";
+  if (cuadrada) k.redondo(g, -r, -r * 0.8, 2 * r, 1.6 * r, r * 0.18); else { g.beginPath(); g.arc(0, 0, r, 0, Math.PI * 1.98); }
+  g.stroke();
+  g.restore();
+}
+export const AMIGOS = [
+  { tono: "#ff6a3d", piel: "#f1c7a3", pelo: "#3b2316" },
+  { tono: "#2fb6ff", piel: "#8d5a3b", pelo: "#151012" },
+  { tono: "#b94dff", piel: "#e8b48f", pelo: "#d9a441" },
+];
+
+// La sala: pared oscura con luz de neón, mueble, la tele (x, y, w) y la base de la consola. encendida 0..1;
+// contenido(g, w, h) dibuja la imagen de la tele.
+export function sala(g, t, encendida = 0, contenido = null, tv = { x: 540, y: 820, w: 940 }) {
+  const fg = g.createLinearGradient(0, 0, 0, 1920);
+  fg.addColorStop(0, "#120c2a"); fg.addColorStop(0.62, "#1e1340"); fg.addColorStop(0.63, "#2a1a14"); fg.addColorStop(1, "#120a08");
+  g.fillStyle = fg; g.fillRect(0, 0, 1080, 1920);
+  // la luz de la tele sobre la pared
+  if (encendida > 0) k.brillo(g, tv.x, tv.y, tv.w * 1.8, "blanca", 0.35 * encendida);
+  // tiras de neón en la pared
+  g.save(); g.globalCompositeOperation = "lighter";
+  for (const [x, c] of [[70, "0,200,255"], [1010, "255,60,110"]]) { const lg = g.createLinearGradient(x - 60, 0, x + 60, 0); lg.addColorStop(0, `rgba(${c},0)`); lg.addColorStop(0.5, `rgba(${c},0.5)`); lg.addColorStop(1, `rgba(${c},0)`); g.fillStyle = lg; g.fillRect(x - 60, 300, 120, 900); }
+  g.restore();
+  // el mueble
+  const my = 1210;
+  g.fillStyle = "#1a1210"; k.redondo(g, 60, my, 960, 140, 14); g.fill();
+  const mg = g.createLinearGradient(0, my, 0, my + 30); mg.addColorStop(0, "#5b4232"); mg.addColorStop(1, "#2a1d16");
+  g.fillStyle = mg; k.redondo(g, 50, my - 14, 980, 34, 10); g.fill();
+  // la tele
+  const w = tv.w, h = w * 9 / 16, x = tv.x - w / 2, y = tv.y - h / 2;
+  g.save(); g.shadowColor = "rgba(0,0,0,0.6)"; g.shadowBlur = 40; g.fillStyle = "#050507"; k.redondo(g, x - 16, y - 16, w + 32, h + 32, 12); g.fill(); g.restore();
+  g.fillStyle = "#0a0a0d"; g.fillRect(tv.x - 20, y + h + 16, 40, my - 14 - (y + h + 16));
+  g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip();
+  g.fillStyle = "#020203"; g.fillRect(x, y, w, h);
+  if (contenido && encendida > 0) { g.save(); g.globalAlpha *= encendida; g.translate(x, y); contenido(g, w, h); g.restore(); }
+  const rf = g.createLinearGradient(x, y, x + w * 0.5, y + h); rf.addColorStop(0, "rgba(255,255,255,0.07)"); rf.addColorStop(0.4, "rgba(255,255,255,0)"); g.fillStyle = rf; g.fillRect(x, y, w, h);
+  g.restore();
+  return { mueble: my - 14 };
+}
+
+// La base (dock): un bloque negro con su ranura; la consola entra desde arriba. (x, ybase) es el centro del pie.
+export function base(g, x, ybase, w = 360) {
+  const h = w * 0.62;
+  g.save(); g.shadowColor = "rgba(0,0,0,0.6)"; g.shadowBlur = 30;
+  k.redondo(g, x - w / 2, ybase - h, w, h, 18);
+  const bg = g.createLinearGradient(x - w / 2, 0, x + w / 2, 0); bg.addColorStop(0, "#26282f"); bg.addColorStop(0.5, "#15161b"); bg.addColorStop(1, "#0b0c0f");
+  g.fillStyle = bg; g.fill(); g.restore();
+  g.strokeStyle = "rgba(255,255,255,0.12)"; g.lineWidth = 3; k.redondo(g, x - w / 2 + 2, ybase - h + 2, w - 4, h - 4, 16); g.stroke();
+  // la lucecita
+  g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = "rgba(80,220,255,0.9)"; g.beginPath(); g.arc(x - w / 2 + 30, ybase - 26, 5, 0, Math.PI * 2); g.fill(); g.restore();
+  return ybase - h;
+}
+
+// Una mesa de madera vista de frente con su canto (desde y hacia abajo).
+export function mesa(g, y) {
+  const tg = g.createLinearGradient(0, y, 0, y + 260);
+  tg.addColorStop(0, "#8a5a36"); tg.addColorStop(1, "#4a2d18");
+  g.fillStyle = tg; g.fillRect(0, y, 1080, 260);
+  g.save(); g.globalAlpha *= 0.25; g.strokeStyle = "#2a160a"; g.lineWidth = 2;
+  for (let i = 0; i < 14; i++) { g.beginPath(); const yy = y + 8 + i * 18; g.moveTo(0, yy); for (let x = 0; x <= 1080; x += 60) g.lineTo(x, yy + Math.sin(x * 0.01 + i) * 4); g.stroke(); }
+  g.restore();
+  g.fillStyle = "#2a170b"; g.fillRect(0, y + 260, 1080, 30);
+  const cg = g.createLinearGradient(0, y + 290, 0, 1920); cg.addColorStop(0, "#120a06"); cg.addColorStop(1, "#050302");
+  g.fillStyle = cg; g.fillRect(0, y + 290, 1080, 1920 - y - 290);
+  const lg = g.createLinearGradient(0, y, 0, y + 6); lg.addColorStop(0, "rgba(255,220,180,0.4)"); lg.addColorStop(1, "rgba(255,220,180,0)"); g.fillStyle = lg; g.fillRect(0, y, 1080, 6);
+}
+
+// El juego visto «de más calidad» o borroso: nitidez 0 (pixelado) a 1 (nítido).
+const PIX = k.lienzo(96, 54);
+export function juegoPixelado(g, w, h, t, nitidez) {
+  if (nitidez >= 0.99) { juego(g, w, h, t); return; }
+  const pg = PIX.getContext("2d"); pg.clearRect(0, 0, 96, 54); juego(pg, 96, 54, t);
+  g.save(); g.imageSmoothingEnabled = false; g.drawImage(PIX, 0, 0, w, h); g.restore();
+  if (nitidez > 0.01) { g.save(); g.globalAlpha *= nitidez; juego(g, w, h, t); g.restore(); }
 }
