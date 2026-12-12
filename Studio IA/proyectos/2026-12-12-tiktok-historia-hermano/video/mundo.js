@@ -4,13 +4,13 @@ import * as k from "#kit";
 
 // ---------------------------------------------------------------- la pintura
 
-const PAPEL = k.ruido(512, 11, 3, 5, "crudo");
+const PAPEL = k.ruido(1024, 11, 6, 5, "crudo");
 const MANCHAS = k.ruido(512, 29, 1.2, 4, "manchas");
 // La pasada final: el grano del papel y las manchas de agua por encima de todo (antes de los subtítulos).
 export function papel(g, al = 1) {
   g.save();
   g.globalCompositeOperation = "multiply"; g.globalAlpha = 0.3 * al;
-  for (let y = 0; y < 1920; y += 512) for (let x = 0; x < 1080; x += 512) g.drawImage(PAPEL, x, y);
+  g.drawImage(PAPEL, 0, 0, 1080, 1920);
   g.globalAlpha = 0.05 * al;
   g.drawImage(MANCHAS, 0, 0, 1080, 1920);
   g.globalCompositeOperation = "soft-light"; g.globalAlpha = 0.2 * al;
@@ -182,5 +182,131 @@ export function bote(g, x, y, s = 1) {
   for (let i = -2; i <= 2; i++) { g.strokeStyle = "rgba(40,50,66,0.35)"; g.lineWidth = 6; g.beginPath(); g.moveTo(i * 38, -15); g.lineTo(i * 44, -215); g.stroke(); }
   ovalo(g, 0, -230, 112, 26, ["#b8c2d2", "#5a6478"], { sem: 71, borde: 0.8 });
   ovalo(g, 0, -228, 96, 18, ["#2a2f3a", "#15181e"], { sem: 72, borde: 0 });
+  g.restore();
+}
+
+// Una cara de frente, pintada. op: pelo (color), piel, boca: 0 neutra, -1 triste, 1 sonrisa, 2 grito/asombro (abierta);
+// ojos: 0..1 abiertos (0.3 dormido); asombro: 0..1 (ojos grandes, cejas arriba); despeinado: 0..1; barba: sombra.
+export function cara(g, x, y, r, op = {}) {
+  const { pelo = "#7a4a26", piel = ["#f6caa0", "#c98a60"], boca = 0, ojos = 1, asombro = 0, despeinado = 0, barba = 0, sem = 80 } = op;
+  g.save(); g.translate(x, y);
+  // pelo de atrás
+  ovalo(g, 0, -r * 0.12, r * 1.05, r * 1.02, [pelo, k.mezColor(pelo, "#000000", 0.5)], { sem: sem + 1, borde: 0.6 });
+  for (const sg of [-1, 1]) ovalo(g, sg * r * 0.95, r * 0.08, r * 0.17, r * 0.24, piel, { sem: sem + 2 + sg, borde: 0.6 });
+  ovalo(g, 0, r * 0.05, r * 0.9, r * 0.95, piel, { sem: sem + 3, borde: 0.7, luz: [0.25, 0.1] });
+  if (barba > 0) { g.save(); g.globalAlpha *= 0.25 * barba; ovalo(g, 0, r * 0.55, r * 0.6, r * 0.38, ["#5a4030", "#3a2618"], { sem: sem + 4, borde: 0 }); g.restore(); }
+  // flequillo
+  const pts = [[-r * 0.95, -r * 0.1], [-r * 0.9, -r * 0.6], [-r * 0.4, -r * 0.95], [r * 0.3, -r * 0.98], [r * 0.9, -r * 0.6], [r * 0.95, -r * 0.1], [r * 0.55, -r * 0.45], [r * 0.1, -r * 0.35], [-r * 0.4, -r * 0.45]];
+  if (despeinado > 0) pts.splice(3, 0, [r * 0.05, -r * (1.0 + 0.5 * despeinado)], [-r * 0.15, -r * (0.95 + 0.3 * despeinado)]);
+  mancha(g, pts, [pelo, k.mezColor(pelo, "#000000", 0.45)], { sem: sem + 5, borde: 0.8, temblor: r * 0.06 });
+  // mejillas
+  for (const sg of [-1, 1]) { g.save(); g.globalAlpha *= 0.35; ovalo(g, sg * r * 0.5, r * 0.32, r * 0.18, r * 0.11, ["#ff8a80", "#ff8a80"], { sem: sem + 6, borde: 0 }); g.restore(); }
+  // ojos
+  const oy = r * 0.02, orx = r * (0.11 + 0.06 * asombro), ory = r * (0.13 + 0.08 * asombro) * Math.max(0.12, ojos);
+  for (const sg of [-1, 1]) {
+    g.fillStyle = "#fffaf0"; g.beginPath(); g.ellipse(sg * r * 0.34, oy, orx * 1.15, ory * 1.15, 0, 0, Math.PI * 2); g.fill();
+    g.fillStyle = "#2a1a14"; g.beginPath(); g.ellipse(sg * r * 0.34, oy + ory * 0.1, orx * 0.7, Math.max(2, ory * 0.8), 0, 0, Math.PI * 2); g.fill();
+    if (ojos > 0.5) { g.fillStyle = "#fff"; g.beginPath(); g.arc(sg * r * 0.34 - orx * 0.25, oy - ory * 0.3, r * 0.035, 0, Math.PI * 2); g.fill(); }
+    // ceja
+    g.strokeStyle = k.mezColor(pelo, "#000000", 0.3); g.lineWidth = r * 0.06; g.lineCap = "round";
+    const cy = oy - r * (0.24 + 0.12 * asombro), inc = boca < 0 ? 0.08 : 0;
+    g.beginPath(); g.moveTo(sg * r * 0.2, cy - sg * 0 + inc * r * -1 * 0 + (boca < 0 ? -r * 0.05 : 0)); g.lineTo(sg * r * 0.48, cy + (boca < 0 ? r * 0.04 : 0)); g.stroke();
+  }
+  // nariz
+  g.strokeStyle = "rgba(150,80,50,0.5)"; g.lineWidth = r * 0.04; g.beginPath(); g.arc(0, r * 0.2, r * 0.07, 0.2, Math.PI - 0.2); g.stroke();
+  // boca
+  const my = r * 0.48;
+  g.lineWidth = r * 0.06; g.strokeStyle = "#7a2a22"; g.lineCap = "round";
+  if (boca >= 1.5) {
+    const a = boca - 1.5;
+    g.fillStyle = "#6a1a1a"; g.beginPath(); g.ellipse(0, my, r * (0.16 + 0.06 * a), r * (0.12 + 0.1 * a), 0, 0, Math.PI * 2); g.fill();
+    g.fillStyle = "#ff8f8f"; g.beginPath(); g.ellipse(0, my + r * 0.07, r * 0.1, r * 0.05, 0, 0, Math.PI * 2); g.fill();
+  } else if (boca > 0.3) {
+    g.fillStyle = "#7a2222"; g.beginPath(); g.moveTo(-r * 0.25, my - r * 0.04); g.quadraticCurveTo(0, my + r * 0.3 * boca, r * 0.25, my - r * 0.04); g.closePath(); g.fill();
+    g.fillStyle = "#fff"; g.fillRect(-r * 0.18, my - r * 0.04, r * 0.36, r * 0.06);
+  } else {
+    g.beginPath(); g.moveTo(-r * 0.18, my); g.quadraticCurveTo(0, my + r * 0.18 * boca, r * 0.18, my); g.stroke();
+  }
+  g.restore();
+}
+
+// Un torso de frente (jersey), debajo de una cara en (x, y), radio de cara r. brazos: 0 abajo .. 1 arriba.
+export function torso(g, x, y, r, col = ["#e85a4a", "#9a2a24"], brazos = 0, sem = 90) {
+  g.save(); g.translate(x, y);
+  mancha(g, [[-r * 1.2, r * 2.6], [-r * 1.25, r * 1.5], [-r * 0.8, r * 0.95], [0, r * 0.88], [r * 0.8, r * 0.95], [r * 1.25, r * 1.5], [r * 1.2, r * 2.6]], col, { sem, borde: 0.9 });
+  for (const sg of [-1, 1]) {
+    const ax = sg * r * 1.1, ay = r * 1.3, bx = sg * r * (1.3 + 0.2 * brazos), by = mez3(r * 2.4, -r * 0.6, brazos);
+    mancha(g, [[ax - sg * r * 0.25, ay - r * 0.1], [bx - sg * r * 0.05, by], [bx + sg * r * 0.3, by + r * 0.1], [ax + sg * r * 0.2, ay + r * 0.3]], col, { sem: sem + 2 + sg, borde: 0.8 });
+    ovalo(g, bx + sg * r * 0.12, by - (brazos > 0.5 ? r * 0.1 : -r * 0.1), r * 0.2, r * 0.2, ["#f6caa0", "#c98a60"], { sem: sem + 5 + sg, borde: 0.6 });
+  }
+  g.restore();
+}
+const mez3 = (a, b, u) => a + (b - a) * u;
+
+// Una caja de regalo pintada (de frente, un poco desde arriba), base (x, y), ancho w; tapa: 0 cerrada .. 1 fuera.
+export function cajaRegalo(g, x, y, w, tapa = 0, luz = 0) {
+  const h = w * 0.75;
+  g.save(); g.translate(x, y);
+  ovalo(g, 0, 0, w * 0.6, w * 0.08, ["rgba(0,0,0,0.3)", "rgba(0,0,0,0.3)"], { borde: 0, sem: 100 });
+  bloque(g, -w / 2, -h, w, h, ["#3f8fd8", "#1f4f8a"], { sem: 101, borde: 0.8 });
+  bloque(g, -w * 0.07, -h, w * 0.14, h, ["#ffd166", "#c9962a"], { sem: 102, borde: 0.5 });
+  if (luz > 0) { k.brillo(g, 0, -h, w * 2.4, "255,214,140", 0.8 * luz); }
+  const ty = -h - tapa * w * 0.9, tg = tapa * 0.6;
+  g.save(); g.translate(0, ty); g.rotate(tg);
+  bloque(g, -w * 0.56, -w * 0.16, w * 1.12, w * 0.18, ["#5aa8ec", "#2a64a8"], { sem: 103, borde: 0.8 });
+  bloque(g, -w * 0.07, -w * 0.16, w * 0.14, w * 0.18, ["#ffd166", "#c9962a"], { sem: 104, borde: 0.5 });
+  for (const sg of [-1, 1]) ovalo(g, sg * w * 0.13, -w * 0.24, w * 0.14, w * 0.08, ["#ffd166", "#c9962a"], { sem: 105 + sg, borde: 0.7 });
+  g.restore();
+  g.restore();
+}
+
+// Un calcetín navideño pintado, centro (x, y), tamaño s, giro.
+export function calcetin(g, x, y, s, giro = 0) {
+  g.save(); g.translate(x, y); g.rotate(giro); g.scale(s, s);
+  mancha(g, [[-30, -80], [30, -80], [30, 20], [70, 40], [70, 80], [-20, 80], [-30, 40]], ["#e85a4a", "#9a2a24"], { sem: 110, borde: 0.8 });
+  bloque(g, -36, -95, 72, 30, ["#fff7e6", "#d9c9a8"], { sem: 111, borde: 0.4 });
+  g.restore();
+}
+
+// Un globo de pensamiento pintado: nube en (x, y) de radio r, con sus bolitas hacia (px, py).
+export function nube(g, x, y, r, px, py, al = 1) {
+  if (al <= 0) return;
+  g.save(); g.globalAlpha *= al;
+  for (let i = 1; i <= 3; i++) { const u = i / 4; ovalo(g, k.mez(px, x, u), k.mez(py, y + r * 0.8, u), r * 0.06 * (1 + i * 0.5), r * 0.06 * (1 + i * 0.5), ["#fffaf0", "#d8cbb4"], { sem: 120 + i, borde: 0.6 }); }
+  const pts = []; for (let i = 0; i < 16; i++) { const a = i / 16 * Math.PI * 2, rr = r * (i % 2 ? 0.88 : 1.02); pts.push([x + Math.cos(a) * rr * 1.1, y + Math.sin(a) * rr * 0.85]); }
+  mancha(g, pts, ["#fffaf0", "#e3d6bd"], { sem: 125, borde: 0.7, temblor: r * 0.05 });
+  g.restore();
+}
+
+// Una mesa de madera pintada que llena la pantalla (vista desde arriba), con una lámpara cálida.
+export function mesa(g, t, calor = 1) {
+  g.fillStyle = "#6a3e22"; g.fillRect(0, 0, 1080, 1920);
+  pinceladas(g, -100, -100, 1300, 2100, "#9a6038", 90, 140, 0.05, 0.16);
+  pinceladas(g, -100, -100, 1300, 2100, "#4a2814", 50, 141, 0.05, 0.14);
+  const lz = g.createRadialGradient(540, 820, 80, 540, 900, 1100);
+  lz.addColorStop(0, `rgba(255,200,120,${0.4 * calor})`); lz.addColorStop(1, "rgba(255,200,120,0)");
+  g.fillStyle = lz; g.fillRect(0, 0, 1080, 1920);
+}
+
+// Un velo oscuro cálido arriba, para que el subtítulo se lea sobre lo claro (al: fuerza).
+export function velo(g, al = 1) {
+  if (al <= 0) return;
+  const vl = g.createLinearGradient(0, 160, 0, 680); vl.addColorStop(0, `rgba(40,20,10,${0.8 * al})`); vl.addColorStop(0.6, `rgba(40,20,10,${0.55 * al})`); vl.addColorStop(1, "rgba(40,20,10,0)");
+  g.fillStyle = vl; g.fillRect(0, 0, 1080, 680);
+}
+
+// Chispitas doradas que suben desde una franja (x0..x1, y): magia suave. al: fuerza.
+export function chispitas(g, x0, x1, y, t, al = 1, n = 26, sem = 9) {
+  if (al <= 0) return;
+  const r = k.azar(sem);
+  for (let i = 0; i < n; i++) {
+    const x = x0 + r() * (x1 - x0), fase = (t * (0.35 + r() * 0.3) + r()) % 1, yy = y - fase * (300 + r() * 300);
+    k.brillo(g, x + Math.sin(t * 2 + i) * 20, yy, 30 + r() * 30, "255,210,120", al * Math.sin(fase * Math.PI));
+  }
+}
+// Nieve que cae por delante (copos pintados).
+export function nieve(g, t, al = 1, n = 50, sem = 4) {
+  const r = k.azar(sem); g.save(); g.globalAlpha *= al; g.fillStyle = "#fffaf0";
+  for (let i = 0; i < n; i++) { const x = r() * 1080, v = 60 + r() * 90, s = 3 + r() * 6, y = (r() * 1920 + t * v) % 1920; g.beginPath(); g.arc(x + Math.sin(t + i) * 20, y, s, 0, Math.PI * 2); g.fill(); }
   g.restore();
 }

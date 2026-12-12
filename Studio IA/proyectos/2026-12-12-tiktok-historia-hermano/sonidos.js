@@ -1,7 +1,43 @@
-// Los efectos: cada uno en lo que se mueve, en el fotograma en que se mueve (mira guia/sonido.md).
+// Los efectos: suaves, de cuento. Papel, tachones, monedas, pasos, la puerta, el humo y la luz. Nunca en un corte.
 import { v } from "#voz";
-
 const e = [];
 const pon = (sonido, t, o = {}) => e.push({ sonido, t, ...o });
+const F = (n) => v.frase(n);
 
+pon("papel", 0.05, { db: -12, que: "la bola de papel cae" });
+pon("metal", 0.88, { db: -14, que: "entra en el bote" });
+pon("aire", 1.2, { db: -18, vel: 0.7, que: "la cámara se aleja" });
+pon("late", F(1).t("believing"), { db: -17, que: "las luces bajan" });
+pon("pelota", F(2).t("he") - 0.1, { db: -16, que: "el globo del recuerdo" });
+pon("papel", F(2).t("never"), { db: -13, que: "la caja se abre" });
+pon("pelota", F(2).t("brings") + 0.1, { db: -14, que: "el calcetín salta" });
+pon("aire", F(2).t("asks"), { db: -17, vel: 0.8 });
+pon("papel", F(3).t("so") + 0.25, { db: -12, que: "la bola cae en la mesa" });
+pon("cruje", F(3).t("read"), { db: -13, que: "se desarruga" });
+pon("papel", F(3).t("letter"), { db: -12 });
+pon("aire", F(4).t("one") - 0.2, { db: -16, que: "la cámara va a la línea" });
+for (let i = 0; i < 3; i++) pon("desliza", F(4).t("underlined") + 0.15 + i * 0.32, { db: -14, que: i ? "" : "los tres subrayados" });
+pon("timbre", F(5).t("something"), { db: -16, que: "la línea brilla" });
+for (let i = 0; i < 9; i++) pon("tic", F(6).t("worked") + i * 0.2, { db: -15, que: i ? "" : "se tachan los fines de semana" });
+pon("cash", F(6).t("december"), { db: -13, que: "el frasco lleno" });
+pon("papel", F(7).t("tore") + 0.02, { db: -9, que: "rompe el papel" });
+pon("papel", F(7).t("tore") + 0.3, { db: -12 });
+pon("golpe-hondo", F(7).t("froze") + 0.05, { db: -12, que: "se congela" });
+pon("timbre", F(7).t("froze") + 0.1, { db: -14 });
+for (let i = 0; i < 6; i++) pon("madera", F(8).t("ran") + i * 0.16, { db: -16, que: i ? "" : "pasos en la escalera" });
+pon("cruje", F(8).t("wake") - 0.15, { db: -13, que: "la puerta" });
+pon("toque", F(8).t("dad"), { db: -14, que: "el papá asoma" });
+pon("aire", F(9).t("played") , { db: -16, vel: 1.2, que: "la carrera" });
+pon("sube", F(9).t("turkey"), { db: -16, que: "el humo" });
+pon("estallido", F(9).t("burned") + 0.05, { db: -17, vel: 0.8, que: "la nube negra" });
+pon("toque", F(9).t("burned") + 0.3, { db: -15, que: "risas" });
+pon("sube", F(10).t("he") + 0.1, { db: -14, que: "brazos arriba" });
+pon("timbre", F(10).t("again") + 0.08, { db: -11, que: "la estrella" });
+pon("golpe", F(11).t("25") + 0.12, { db: -11, que: "la etiqueta" });
+pon("aprieta", F(11).t("link") + 0.05, { db: -12, que: "LINK IN BIO" });
+pon("timbre", F(11).t("bio") + 0.5, { db: -17 });
+pon("aire", 3.3, { db: -17, vel: 0.8, que: "la cámara entra" });
+pon("sube", F(5).t("play"), { db: -17, que: "chispas doradas" });
+pon("aire", F(7).t("christmas") + 0.2, { db: -16, que: "la mañana" });
+pon("pelota", F(7).t("morning") + 0.2, { db: -17 });
 export default e;
