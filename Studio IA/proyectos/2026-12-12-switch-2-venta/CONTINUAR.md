@@ -12,16 +12,15 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 ## Pendiente del creador
 
 - ¿Precio en el video?
-- La clave de ElevenLabs (para la voz).
 
 ## Pasos (METODO.md; marca cada uno al terminarlo)
 
 - [x] 1. La idea y los datos → idea.md
 - [x] 2. El guion → guion.json, **aprobado por el creador**
-- [ ] 3. La voz (una sola vez, con el guion cerrado)
-- [ ] 4. El plan → plan.md, con sus escenas (escrito; faltan los segundos de la voz)
+- [x] 3. La voz (una sola vez, con el guion cerrado)
+- [x] 4. El plan → plan.md, con sus escenas (escenas: 1 hasta 7.0 · 2 hasta 17.8 · 3 hasta 31.5 · 4 hasta 40.0 · 5 hasta 50.3 · 6 hasta el final)
 - [ ] 5. Escena por escena (cada una, su borrador aprobado):
-  - [ ] escena 1 (el hook, frases 1-2)
+  - [ ] escena 1 (el hook, frases 1-2): v1 enseñada
   - [ ] escena 2 (capacidad, 3-4)
   - [ ] escena 3 (dinámica, 5-7)
   - [ ] escena 4 (calidad, 8-9)
