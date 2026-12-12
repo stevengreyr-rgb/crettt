@@ -1,0 +1,389 @@
+{
+  "firma": "2c62aec8a56b",
+  "proveedor": "elevenlabs",
+  "ajustes": {
+    "id": "nPczCjzI2devNBz1zQrb",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 0.95
+  },
+  "palabras": [
+    {
+      "texto": "[whispers]",
+      "inicio": 0,
+      "fin": 0.067
+    },
+    {
+      "texto": "Don't",
+      "inicio": 0.08,
+      "fin": 0.24
+    },
+    {
+      "texto": "let",
+      "inicio": 0.32,
+      "fin": 0.48
+    },
+    {
+      "texto": "them",
+      "inicio": 0.56,
+      "fin": 0.64
+    },
+    {
+      "texto": "open",
+      "inicio": 0.72,
+      "fin": 0.96
+    },
+    {
+      "texto": "it",
+      "inicio": 1.04,
+      "fin": 1.12
+    },
+    {
+      "texto": "yet.",
+      "inicio": 1.2,
+      "fin": 1.52
+    },
+    {
+      "texto": "Because",
+      "inicio": 2.08,
+      "fin": 2.4
+    },
+    {
+      "texto": "what's",
+      "inicio": 2.48,
+      "fin": 2.68
+    },
+    {
+      "texto": "inside",
+      "inicio": 2.72,
+      "fin": 3.12
+    },
+    {
+      "texto": "this",
+      "inicio": 3.2,
+      "fin": 3.28
+    },
+    {
+      "texto": "box",
+      "inicio": 3.44,
+      "fin": 3.76
+    },
+    {
+      "texto": "is",
+      "inicio": 3.92,
+      "fin": 4
+    },
+    {
+      "texto": "about",
+      "inicio": 4.16,
+      "fin": 4.32
+    },
+    {
+      "texto": "to",
+      "inicio": 4.36,
+      "fin": 4.4
+    },
+    {
+      "texto": "change",
+      "inicio": 4.56,
+      "fin": 4.8
+    },
+    {
+      "texto": "Christmas.",
+      "inicio": 4.96,
+      "fin": 5.76
+    },
+    {
+      "texto": "It's",
+      "inicio": 6,
+      "fin": 6.2
+    },
+    {
+      "texto": "not",
+      "inicio": 6.24,
+      "fin": 6.4
+    },
+    {
+      "texto": "a",
+      "inicio": 6.44,
+      "fin": 6.48
+    },
+    {
+      "texto": "phone.",
+      "inicio": 6.56,
+      "fin": 7.16
+    },
+    {
+      "texto": "It's",
+      "inicio": 7.36,
+      "fin": 7.52
+    },
+    {
+      "texto": "not",
+      "inicio": 7.6,
+      "fin": 7.68
+    },
+    {
+      "texto": "a",
+      "inicio": 7.72,
+      "fin": 7.76
+    },
+    {
+      "texto": "gift",
+      "inicio": 7.84,
+      "fin": 8
+    },
+    {
+      "texto": "card.",
+      "inicio": 8.08,
+      "fin": 8.4
+    },
+    {
+      "texto": "It's",
+      "inicio": 8.8,
+      "fin": 8.96
+    },
+    {
+      "texto": "the",
+      "inicio": 9.04,
+      "fin": 9.12
+    },
+    {
+      "texto": "one",
+      "inicio": 9.28,
+      "fin": 9.44
+    },
+    {
+      "texto": "thing",
+      "inicio": 9.52,
+      "fin": 9.84
+    },
+    {
+      "texto": "every",
+      "inicio": 9.92,
+      "fin": 10.16
+    },
+    {
+      "texto": "kid",
+      "inicio": 10.32,
+      "fin": 10.4
+    },
+    {
+      "texto": "is",
+      "inicio": 10.48,
+      "fin": 10.64
+    },
+    {
+      "texto": "begging",
+      "inicio": 10.8,
+      "fin": 11.12
+    },
+    {
+      "texto": "for",
+      "inicio": 11.2,
+      "fin": 11.28
+    },
+    {
+      "texto": "this",
+      "inicio": 11.36,
+      "fin": 11.44
+    },
+    {
+      "texto": "year.",
+      "inicio": 11.52,
+      "fin": 11.76
+    },
+    {
+      "texto": "Grown-ups",
+      "inicio": 12.32,
+      "fin": 12.72
+    },
+    {
+      "texto": "want",
+      "inicio": 12.8,
+      "fin": 12.88
+    },
+    {
+      "texto": "one",
+      "inicio": 12.96,
+      "fin": 13.04
+    },
+    {
+      "texto": "too.",
+      "inicio": 13.12,
+      "fin": 13.6
+    },
+    {
+      "texto": "They",
+      "inicio": 13.76,
+      "fin": 13.92
+    },
+    {
+      "texto": "just",
+      "inicio": 14,
+      "fin": 14.08
+    },
+    {
+      "texto": "won't",
+      "inicio": 14.12,
+      "fin": 14.24
+    },
+    {
+      "texto": "admit",
+      "inicio": 14.32,
+      "fin": 14.56
+    },
+    {
+      "texto": "it.",
+      "inicio": 14.64,
+      "fin": 14.96
+    },
+    {
+      "texto": "And",
+      "inicio": 15.2,
+      "fin": 15.36
+    },
+    {
+      "texto": "right",
+      "inicio": 15.44,
+      "fin": 15.6
+    },
+    {
+      "texto": "now,",
+      "inicio": 15.68,
+      "fin": 16.08
+    },
+    {
+      "texto": "it's",
+      "inicio": 16.16,
+      "fin": 16.32
+    },
+    {
+      "texto": "twenty-five",
+      "inicio": 16.4,
+      "fin": 16.88
+    },
+    {
+      "texto": "percent",
+      "inicio": 16.96,
+      "fin": 17.28
+    },
+    {
+      "texto": "off.",
+      "inicio": 17.44,
+      "fin": 17.68
+    },
+    {
+      "texto": "But",
+      "inicio": 18.08,
+      "fin": 18.16
+    },
+    {
+      "texto": "there's",
+      "inicio": 18.2,
+      "fin": 18.32
+    },
+    {
+      "texto": "a",
+      "inicio": 18.4,
+      "fin": 18.44
+    },
+    {
+      "texto": "catch.",
+      "inicio": 18.48,
+      "fin": 19.08
+    },
+    {
+      "texto": "Only",
+      "inicio": 19.28,
+      "fin": 19.6
+    },
+    {
+      "texto": "twenty-one",
+      "inicio": 19.76,
+      "fin": 20.08
+    },
+    {
+      "texto": "left.",
+      "inicio": 20.24,
+      "fin": 20.64
+    },
+    {
+      "texto": "And",
+      "inicio": 20.8,
+      "fin": 20.96
+    },
+    {
+      "texto": "when",
+      "inicio": 21,
+      "fin": 21.04
+    },
+    {
+      "texto": "they're",
+      "inicio": 21.12,
+      "fin": 21.2
+    },
+    {
+      "texto": "gone,",
+      "inicio": 21.28,
+      "fin": 21.84
+    },
+    {
+      "texto": "they're",
+      "inicio": 21.92,
+      "fin": 22.08
+    },
+    {
+      "texto": "gone.",
+      "inicio": 22.28,
+      "fin": 22.76
+    },
+    {
+      "texto": "What's",
+      "inicio": 23.04,
+      "fin": 23.24
+    },
+    {
+      "texto": "inside?",
+      "inicio": 23.28,
+      "fin": 23.84
+    },
+    {
+      "texto": "Link",
+      "inicio": 24.32,
+      "fin": 24.48
+    },
+    {
+      "texto": "in",
+      "inicio": 24.56,
+      "fin": 24.64
+    },
+    {
+      "texto": "bio.",
+      "inicio": 24.84,
+      "fin": 25.12
+    },
+    {
+      "texto": "Go",
+      "inicio": 25.44,
+      "fin": 25.52
+    },
+    {
+      "texto": "see",
+      "inicio": 25.6,
+      "fin": 25.68
+    },
+    {
+      "texto": "for",
+      "inicio": 25.76,
+      "fin": 25.84
+    },
+    {
+      "texto": "yourself.",
+      "inicio": 25.92,
+      "fin": 26.64
+    }
+  ]
+}

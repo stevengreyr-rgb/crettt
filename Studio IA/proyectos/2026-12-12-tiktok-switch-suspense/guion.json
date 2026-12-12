@@ -1,0 +1,54 @@
+{
+  "titulo": "Don't let them open it yet",
+  "idioma": "en",
+  "subtitulos": "arriba",
+  "voz": {
+    "id": "nPczCjzI2devNBz1zQrb",
+    "velocidad": 0.95
+  },
+  "frases": [
+    {
+      "texto": "Don't let them open it yet.",
+      "clave": "open",
+      "hook": true,
+      "dicho": "[whispers] Don't let them open it yet."
+    },
+    {
+      "texto": "Because what's inside this box is about to change Christmas.",
+      "clave": "Christmas",
+      "hook": true
+    },
+    {
+      "texto": "It's not a phone. It's not a gift card.",
+      "clave": "card"
+    },
+    {
+      "texto": "It's the one thing every kid is begging for this year.",
+      "clave": "begging"
+    },
+    {
+      "texto": "Grown-ups want one too. They just won't admit it.",
+      "clave": "admit"
+    },
+    {
+      "texto": "And right now, it's twenty-five percent off.",
+      "clave": "percent"
+    },
+    {
+      "texto": "But there's a catch.",
+      "clave": "catch"
+    },
+    {
+      "texto": "Only twenty-one left.",
+      "clave": "left"
+    },
+    {
+      "texto": "And when they're gone, they're gone.",
+      "clave": "gone"
+    },
+    {
+      "texto": "What's inside? Link in bio. Go see for yourself.",
+      "clave": "bio"
+    }
+  ]
+}
