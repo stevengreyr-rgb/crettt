@@ -1,0 +1,449 @@
+{
+  "firma": "2f14cfb7752e",
+  "proveedor": "elevenlabs",
+  "ajustes": {
+    "id": "IKne3meq5aSn9XLyUdCD",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 0.95
+  },
+  "palabras": [
+    {
+      "texto": "Last",
+      "inicio": 0,
+      "fin": 0.32
+    },
+    {
+      "texto": "Christmas,",
+      "inicio": 0.4,
+      "fin": 1.04
+    },
+    {
+      "texto": "my",
+      "inicio": 1.12,
+      "fin": 1.28
+    },
+    {
+      "texto": "little",
+      "inicio": 1.36,
+      "fin": 1.44
+    },
+    {
+      "texto": "brother",
+      "inicio": 1.52,
+      "fin": 1.84
+    },
+    {
+      "texto": "stopped",
+      "inicio": 1.92,
+      "fin": 2.16
+    },
+    {
+      "texto": "believing",
+      "inicio": 2.24,
+      "fin": 2.64
+    },
+    {
+      "texto": "in",
+      "inicio": 2.68,
+      "fin": 2.72
+    },
+    {
+      "texto": "Santa.",
+      "inicio": 2.88,
+      "fin": 3.36
+    },
+    {
+      "texto": "He",
+      "inicio": 3.84,
+      "fin": 3.92
+    },
+    {
+      "texto": "said",
+      "inicio": 4.04,
+      "fin": 4.16
+    },
+    {
+      "texto": "Santa",
+      "inicio": 4.24,
+      "fin": 4.56
+    },
+    {
+      "texto": "never",
+      "inicio": 4.72,
+      "fin": 4.96
+    },
+    {
+      "texto": "brings",
+      "inicio": 5.04,
+      "fin": 5.28
+    },
+    {
+      "texto": "what",
+      "inicio": 5.36,
+      "fin": 5.44
+    },
+    {
+      "texto": "he",
+      "inicio": 5.52,
+      "fin": 5.6
+    },
+    {
+      "texto": "actually",
+      "inicio": 5.68,
+      "fin": 6
+    },
+    {
+      "texto": "asks",
+      "inicio": 6.2,
+      "fin": 6.4
+    },
+    {
+      "texto": "for.",
+      "inicio": 6.52,
+      "fin": 6.88
+    },
+    {
+      "texto": "So",
+      "inicio": 7.12,
+      "fin": 7.28
+    },
+    {
+      "texto": "this",
+      "inicio": 7.4,
+      "fin": 7.52
+    },
+    {
+      "texto": "year,",
+      "inicio": 7.6,
+      "fin": 8.08
+    },
+    {
+      "texto": "I",
+      "inicio": 8.24,
+      "fin": 8.32
+    },
+    {
+      "texto": "read",
+      "inicio": 8.4,
+      "fin": 8.48
+    },
+    {
+      "texto": "his",
+      "inicio": 8.56,
+      "fin": 8.64
+    },
+    {
+      "texto": "letter",
+      "inicio": 8.72,
+      "fin": 8.88
+    },
+    {
+      "texto": "before",
+      "inicio": 9.08,
+      "fin": 9.28
+    },
+    {
+      "texto": "anyone",
+      "inicio": 9.36,
+      "fin": 9.68
+    },
+    {
+      "texto": "else",
+      "inicio": 9.76,
+      "fin": 9.92
+    },
+    {
+      "texto": "did.",
+      "inicio": 10,
+      "fin": 10.24
+    },
+    {
+      "texto": "One",
+      "inicio": 10.88,
+      "fin": 11.04
+    },
+    {
+      "texto": "line.",
+      "inicio": 11.12,
+      "fin": 11.72
+    },
+    {
+      "texto": "Underlined",
+      "inicio": 11.92,
+      "fin": 12.48
+    },
+    {
+      "texto": "three",
+      "inicio": 12.72,
+      "fin": 12.88
+    },
+    {
+      "texto": "times.",
+      "inicio": 13.04,
+      "fin": 13.68
+    },
+    {
+      "texto": "[whispers]",
+      "inicio": 13.84,
+      "fin": 13.904
+    },
+    {
+      "texto": "Something",
+      "inicio": 13.92,
+      "fin": 14.24
+    },
+    {
+      "texto": "we",
+      "inicio": 14.32,
+      "fin": 14.4
+    },
+    {
+      "texto": "can",
+      "inicio": 14.48,
+      "fin": 14.64
+    },
+    {
+      "texto": "all",
+      "inicio": 14.72,
+      "fin": 14.88
+    },
+    {
+      "texto": "play",
+      "inicio": 14.96,
+      "fin": 15.12
+    },
+    {
+      "texto": "together.",
+      "inicio": 15.2,
+      "fin": 15.76
+    },
+    {
+      "texto": "I",
+      "inicio": 16.4,
+      "fin": 16.56
+    },
+    {
+      "texto": "worked",
+      "inicio": 16.76,
+      "fin": 16.96
+    },
+    {
+      "texto": "every",
+      "inicio": 17.04,
+      "fin": 17.36
+    },
+    {
+      "texto": "single",
+      "inicio": 17.6,
+      "fin": 17.92
+    },
+    {
+      "texto": "weekend",
+      "inicio": 18,
+      "fin": 18.4
+    },
+    {
+      "texto": "in",
+      "inicio": 18.44,
+      "fin": 18.48
+    },
+    {
+      "texto": "December.",
+      "inicio": 18.56,
+      "fin": 19.36
+    },
+    {
+      "texto": "Christmas",
+      "inicio": 19.68,
+      "fin": 20.08
+    },
+    {
+      "texto": "morning,",
+      "inicio": 20.16,
+      "fin": 20.72
+    },
+    {
+      "texto": "he",
+      "inicio": 20.84,
+      "fin": 20.96
+    },
+    {
+      "texto": "tore",
+      "inicio": 21,
+      "fin": 21.2
+    },
+    {
+      "texto": "the",
+      "inicio": 21.28,
+      "fin": 21.36
+    },
+    {
+      "texto": "paper...",
+      "inicio": 21.56,
+      "fin": 22.32
+    },
+    {
+      "texto": "and",
+      "inicio": 22.4,
+      "fin": 22.48
+    },
+    {
+      "texto": "froze.",
+      "inicio": 22.56,
+      "fin": 23.52
+    },
+    {
+      "texto": "Then",
+      "inicio": 23.64,
+      "fin": 23.76
+    },
+    {
+      "texto": "he",
+      "inicio": 23.92,
+      "fin": 24.16
+    },
+    {
+      "texto": "ran",
+      "inicio": 24.24,
+      "fin": 24.4
+    },
+    {
+      "texto": "upstairs",
+      "inicio": 24.48,
+      "fin": 24.88
+    },
+    {
+      "texto": "to",
+      "inicio": 24.96,
+      "fin": 25.04
+    },
+    {
+      "texto": "wake",
+      "inicio": 25.12,
+      "fin": 25.2
+    },
+    {
+      "texto": "up",
+      "inicio": 25.28,
+      "fin": 25.36
+    },
+    {
+      "texto": "Dad.",
+      "inicio": 25.44,
+      "fin": 26.16
+    },
+    {
+      "texto": "We",
+      "inicio": 26.24,
+      "fin": 26.32
+    },
+    {
+      "texto": "played",
+      "inicio": 26.4,
+      "fin": 26.56
+    },
+    {
+      "texto": "Mario",
+      "inicio": 26.72,
+      "fin": 27.04
+    },
+    {
+      "texto": "Kart",
+      "inicio": 27.12,
+      "fin": 27.36
+    },
+    {
+      "texto": "until",
+      "inicio": 27.44,
+      "fin": 27.68
+    },
+    {
+      "texto": "the",
+      "inicio": 27.76,
+      "fin": 27.84
+    },
+    {
+      "texto": "turkey",
+      "inicio": 27.92,
+      "fin": 28.24
+    },
+    {
+      "texto": "burned.",
+      "inicio": 28.32,
+      "fin": 29.12
+    },
+    {
+      "texto": "He",
+      "inicio": 29.2,
+      "fin": 29.28
+    },
+    {
+      "texto": "believes",
+      "inicio": 29.36,
+      "fin": 29.76
+    },
+    {
+      "texto": "again.",
+      "inicio": 29.84,
+      "fin": 30.72
+    },
+    {
+      "texto": "Switch",
+      "inicio": 30.88,
+      "fin": 31.04
+    },
+    {
+      "texto": "two",
+      "inicio": 31.12,
+      "fin": 31.36
+    },
+    {
+      "texto": "is",
+      "inicio": 31.44,
+      "fin": 31.6
+    },
+    {
+      "texto": "twenty-five",
+      "inicio": 31.68,
+      "fin": 32.16
+    },
+    {
+      "texto": "percent",
+      "inicio": 32.24,
+      "fin": 32.48
+    },
+    {
+      "texto": "off",
+      "inicio": 32.56,
+      "fin": 32.72
+    },
+    {
+      "texto": "right",
+      "inicio": 32.88,
+      "fin": 33.04
+    },
+    {
+      "texto": "now.",
+      "inicio": 33.12,
+      "fin": 33.76
+    },
+    {
+      "texto": "Link",
+      "inicio": 33.88,
+      "fin": 34
+    },
+    {
+      "texto": "in",
+      "inicio": 34.04,
+      "fin": 34.08
+    },
+    {
+      "texto": "bio.",
+      "inicio": 34.16,
+      "fin": 34.8
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "titulo": "My little brother stopped believing in Santa",
+  "idioma": "en",
+  "subtitulos": "arriba",
+  "voz": { "id": "IKne3meq5aSn9XLyUdCD", "velocidad": 0.95 },
+  "frases": [
+    { "texto": "Last Christmas, my little brother stopped believing in Santa.", "clave": "believing", "hook": true },
+    { "texto": "He said Santa never brings what he actually asks for.", "clave": "never", "hook": true },
+    { "texto": "So this year, I read his letter before anyone else did.", "clave": "letter" },
+    { "texto": "One line. Underlined three times.", "clave": "underlined" },
+    { "texto": "\"Something we can all play together.\"", "clave": "together", "dicho": "[whispers] Something we can all play together." },
+    { "texto": "I worked every single weekend in December.", "clave": "weekend" },
+    { "texto": "Christmas morning, he tore the paper... and froze.", "clave": "froze" },
+    { "texto": "Then he ran upstairs to wake up Dad.", "clave": "dad" },
+    { "texto": "We played Mario Kart until the turkey burned.", "clave": "burned" },
+    { "texto": "He believes again.", "clave": "again" },
+    { "texto": "Switch 2 is 25% off right now. Link in bio.", "clave": "bio", "dicho": "Switch two is twenty-five percent off right now. Link in bio." }
+  ]
+}

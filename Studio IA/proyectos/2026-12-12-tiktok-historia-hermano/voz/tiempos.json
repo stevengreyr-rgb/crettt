@@ -1,0 +1,680 @@
+{
+  "firma": "2f14cfb7752e",
+  "duracion": 35.6,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Last Christmas, my little brother stopped believing in Santa.",
+      "clave": "believing",
+      "inicio": 0,
+      "fin": 3.36
+    },
+    {
+      "n": 2,
+      "texto": "He said Santa never brings what he actually asks for.",
+      "clave": "never",
+      "inicio": 3.84,
+      "fin": 6.88
+    },
+    {
+      "n": 3,
+      "texto": "So this year, I read his letter before anyone else did.",
+      "clave": "letter",
+      "inicio": 7.12,
+      "fin": 10.24
+    },
+    {
+      "n": 4,
+      "texto": "One line. Underlined three times.",
+      "clave": "underlined",
+      "inicio": 10.88,
+      "fin": 13.68
+    },
+    {
+      "n": 5,
+      "texto": "\"Something we can all play together.\"",
+      "clave": "together",
+      "inicio": 13.84,
+      "fin": 15.76
+    },
+    {
+      "n": 6,
+      "texto": "I worked every single weekend in December.",
+      "clave": "weekend",
+      "inicio": 16.4,
+      "fin": 19.36
+    },
+    {
+      "n": 7,
+      "texto": "Christmas morning, he tore the paper... and froze.",
+      "clave": "froze",
+      "inicio": 19.68,
+      "fin": 23.52
+    },
+    {
+      "n": 8,
+      "texto": "Then he ran upstairs to wake up Dad.",
+      "clave": "dad",
+      "inicio": 23.64,
+      "fin": 26.16
+    },
+    {
+      "n": 9,
+      "texto": "We played Mario Kart until the turkey burned.",
+      "clave": "burned",
+      "inicio": 26.24,
+      "fin": 29.12
+    },
+    {
+      "n": 10,
+      "texto": "He believes again.",
+      "clave": "again",
+      "inicio": 29.2,
+      "fin": 30.72
+    },
+    {
+      "n": 11,
+      "texto": "Switch 2 is 25% off right now. Link in bio.",
+      "clave": "bio",
+      "inicio": 30.88,
+      "fin": 34.8
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Last",
+      "inicio": 0,
+      "fin": 0.32,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Christmas,",
+      "inicio": 0.4,
+      "fin": 1.04,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "my",
+      "inicio": 1.12,
+      "fin": 1.28,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "little",
+      "inicio": 1.36,
+      "fin": 1.44,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "brother",
+      "inicio": 1.52,
+      "fin": 1.84,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "stopped",
+      "inicio": 1.92,
+      "fin": 2.16,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "believing",
+      "inicio": 2.24,
+      "fin": 2.64,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "in",
+      "inicio": 2.68,
+      "fin": 2.72,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Santa.",
+      "inicio": 2.88,
+      "fin": 3.36,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "He",
+      "inicio": 3.84,
+      "fin": 3.92,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "said",
+      "inicio": 4.04,
+      "fin": 4.16,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Santa",
+      "inicio": 4.24,
+      "fin": 4.56,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "never",
+      "inicio": 4.72,
+      "fin": 4.96,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "brings",
+      "inicio": 5.04,
+      "fin": 5.28,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "what",
+      "inicio": 5.36,
+      "fin": 5.44,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "he",
+      "inicio": 5.52,
+      "fin": 5.6,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "actually",
+      "inicio": 5.68,
+      "fin": 6,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "asks",
+      "inicio": 6.2,
+      "fin": 6.4,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "for.",
+      "inicio": 6.52,
+      "fin": 6.88,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "So",
+      "inicio": 7.12,
+      "fin": 7.28,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "this",
+      "inicio": 7.4,
+      "fin": 7.52,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "year,",
+      "inicio": 7.6,
+      "fin": 8.08,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "I",
+      "inicio": 8.24,
+      "fin": 8.32,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "read",
+      "inicio": 8.4,
+      "fin": 8.48,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "his",
+      "inicio": 8.56,
+      "fin": 8.64,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "letter",
+      "inicio": 8.72,
+      "fin": 8.88,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "before",
+      "inicio": 9.08,
+      "fin": 9.28,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "anyone",
+      "inicio": 9.36,
+      "fin": 9.68,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "else",
+      "inicio": 9.76,
+      "fin": 9.92,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "did.",
+      "inicio": 10,
+      "fin": 10.24,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "One",
+      "inicio": 10.88,
+      "fin": 11.04,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "line.",
+      "inicio": 11.12,
+      "fin": 11.72,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Underlined",
+      "inicio": 11.92,
+      "fin": 12.48,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "three",
+      "inicio": 12.72,
+      "fin": 12.88,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "times.",
+      "inicio": 13.04,
+      "fin": 13.68,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "\"Something",
+      "inicio": 13.92,
+      "fin": 14.24,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "we",
+      "inicio": 14.32,
+      "fin": 14.4,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "can",
+      "inicio": 14.48,
+      "fin": 14.64,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "all",
+      "inicio": 14.72,
+      "fin": 14.88,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "play",
+      "inicio": 14.96,
+      "fin": 15.12,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "together.\"",
+      "inicio": 15.2,
+      "fin": 15.76,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "I",
+      "inicio": 16.4,
+      "fin": 16.56,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "worked",
+      "inicio": 16.76,
+      "fin": 16.96,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "every",
+      "inicio": 17.04,
+      "fin": 17.36,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "single",
+      "inicio": 17.6,
+      "fin": 17.92,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "weekend",
+      "inicio": 18,
+      "fin": 18.4,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "in",
+      "inicio": 18.44,
+      "fin": 18.48,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "December.",
+      "inicio": 18.56,
+      "fin": 19.36,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Christmas",
+      "inicio": 19.68,
+      "fin": 20.08,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "morning,",
+      "inicio": 20.16,
+      "fin": 20.72,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "he",
+      "inicio": 20.84,
+      "fin": 20.96,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "tore",
+      "inicio": 21,
+      "fin": 21.2,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "the",
+      "inicio": 21.28,
+      "fin": 21.36,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "paper...",
+      "inicio": 21.56,
+      "fin": 22.32,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "and",
+      "inicio": 22.4,
+      "fin": 22.48,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "froze.",
+      "inicio": 22.56,
+      "fin": 23.52,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "Then",
+      "inicio": 23.64,
+      "fin": 23.76,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "he",
+      "inicio": 23.92,
+      "fin": 24.16,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "ran",
+      "inicio": 24.24,
+      "fin": 24.4,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "upstairs",
+      "inicio": 24.48,
+      "fin": 24.88,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "to",
+      "inicio": 24.96,
+      "fin": 25.04,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "wake",
+      "inicio": 25.12,
+      "fin": 25.2,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "up",
+      "inicio": 25.28,
+      "fin": 25.36,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Dad.",
+      "inicio": 25.44,
+      "fin": 26.16,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "We",
+      "inicio": 26.24,
+      "fin": 26.32,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "played",
+      "inicio": 26.4,
+      "fin": 26.56,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Mario",
+      "inicio": 26.72,
+      "fin": 27.04,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Kart",
+      "inicio": 27.12,
+      "fin": 27.36,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "until",
+      "inicio": 27.44,
+      "fin": 27.68,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "the",
+      "inicio": 27.76,
+      "fin": 27.84,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "turkey",
+      "inicio": 27.92,
+      "fin": 28.24,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "burned.",
+      "inicio": 28.32,
+      "fin": 29.12,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "He",
+      "inicio": 29.2,
+      "fin": 29.28,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "believes",
+      "inicio": 29.36,
+      "fin": 29.76,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "again.",
+      "inicio": 29.84,
+      "fin": 30.72,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "Switch",
+      "inicio": 30.88,
+      "fin": 31.04,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "2",
+      "inicio": 31.12,
+      "fin": 31.36,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "is",
+      "inicio": 31.44,
+      "fin": 31.6,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "25%",
+      "inicio": 31.68,
+      "fin": 32.48,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "off",
+      "inicio": 32.56,
+      "fin": 32.72,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "right",
+      "inicio": 32.88,
+      "fin": 33.04,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "now.",
+      "inicio": 33.12,
+      "fin": 33.76,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "Link",
+      "inicio": 33.88,
+      "fin": 34,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "in",
+      "inicio": 34.04,
+      "fin": 34.08,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "bio.",
+      "inicio": 34.16,
+      "fin": 34.8,
+      "frase": 11,
+      "clave": true
+    }
+  ]
+}
