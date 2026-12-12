@@ -1,0 +1,18 @@
+{
+  "titulo": "Nintendo Switch 2: todo lo que hace",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "¿Sabías que los controles de la Nintendo Switch 2 se convierten en un mouse?", "clave": "mouse", "hook": true, "dicho": "¿Sabías que los controles de la Nintendo Switch dos se convierten en un mouse?" },
+    { "texto": "Y eso es solo el principio.", "clave": "principio", "hook": true },
+    { "texto": "Pones el control de lado sobre la mesa, y lo mueves como el mouse de una computadora.", "clave": "mesa" },
+    { "texto": "Y ya no se deslizan: se pegan con imanes. Clic, y listo.", "clave": "imanes" },
+    { "texto": "La pantalla es más grande: casi ocho pulgadas, en Full HD, y hasta 120 cuadros por segundo.", "clave": "pantalla", "dicho": "La pantalla es más grande: casi ocho pulgadas, en full eich di, y hasta ciento veinte cuadros por segundo." },
+    { "texto": "La conectas a la tele, y la imagen sube hasta 4K.", "clave": "4K", "dicho": "La conectas a la tele, y la imagen sube hasta cuatro ka." },
+    { "texto": "Con el nuevo botón C, hablas con tus amigos mientras juegan, y con una cámara, hasta se ven.", "clave": "C", "dicho": "Con el nuevo botón ce, hablas con tus amigos mientras juegan, y con una cámara, hasta se ven." },
+    { "texto": "Trae 256 gigas: ocho veces más que la primera Switch.", "clave": "256", "dicho": "Trae doscientos cincuenta y seis gigas: ocho veces más que la primera Switch." },
+    { "texto": "Y casi todos tus juegos de la Switch de antes también funcionan aquí.", "clave": "juegos" },
+    { "texto": "Así que no es una Switch con otra cara: es otra consola entera.", "clave": "otra" },
+    { "texto": "Dale clic al botón comprar y llévatela hoy.", "clave": "comprar" }
+  ]
+}
