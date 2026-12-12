@@ -26,3 +26,10 @@ La Switch 2 no es la Switch con otra cara: trae controles que son mouse, imanes,
 ## Lo que no se dibuja
 
 Ni logotipos ni personajes de Nintendo: se dibuja la consola, genérica, en el estilo 2D.
+
+## Añadido (v3: capacidad, dinámica, calidad y entretenimiento)
+
+- **Potencia:** NVIDIA dice que su chip a medida da «10x the graphics performance of the Nintendo Switch»; GPU con núcleos RT (trazado de rayos: luces y reflejos) y Tensor (DLSS). — [NVIDIA blog](https://blogs.nvidia.com/blog/nintendo-switch-2/), [Tom's Guide](https://www.tomsguide.com/gaming/handheld-gaming/nintendo-switch-2-nvidia-says-it-has-10x-the-graphics-power-of-original-switch)
+  - Cuidado: es cifra de NVIDIA, sin método publicado; probablemente cuenta DLSS. Se dice «diez veces más poder gráfico», no «diez veces más potente» en todo.
+- **Modos:** TV (en su base), sobremesa (con su soporte) y portátil. — [Nintendo, funciones](https://nintendo.com/gaming-systems/switch-2/features)
+- **Ampliable:** microSD Express hasta 2 TB (las microSD viejas no sirven para juegos). — [Nintendo, soporte](https://en-americas-support.nintendo.com/app/answers/detail/a_id/68426)
