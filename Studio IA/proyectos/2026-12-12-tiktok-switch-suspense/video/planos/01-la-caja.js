@@ -41,7 +41,7 @@ function saleDeLaCaja(t, t0, lado) {
 const NINOS = [
   { x: 210, y: 790, r: 165, a: AMIGOS[0], d: 0 },
   { x: 850, y: 800, r: 160, a: AMIGOS[1], d: 0.12 },
-  { x: 230, y: 1560, r: 160, a: AMIGOS[2], d: 0.24 },
+  { x: 540, y: 730, r: 120, a: AMIGOS[2], d: 0.24 },
 ];
 
 export function dibuja(g, t) {

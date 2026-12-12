@@ -97,15 +97,25 @@ export function chispas(g, x, y, t, al = 1, n = 24, sem = 3) {
 
 // La consola en silueta: la foto de frente, negra, con un borde de luz detrás (contra). centro (cx, cy), ancho w;
 // luz: 0..1 lo que se ve de su color real (0 silueta, 1 la foto).
-let SIL;
+let SIL, OSC;
 export function silueta(g, cx, cy, w, borde = 1, luz = 0, col = ORO) {
   const img = FOTOS.frente, h = w * img.height / img.width;
   SIL ??= (() => { const l = k.lienzo(img.width, img.height), c = l.getContext("2d"); c.drawImage(img, 0, 0); c.globalCompositeOperation = "source-in"; c.fillStyle = "#07070a"; c.fillRect(0, 0, img.width, img.height); return k.fijar(l); })();
+  // a contraluz: la foto casi negra, con un filo de luz arriba (se adivinan los controles y los botones)
+  OSC ??= (() => {
+    const l = k.lienzo(img.width, img.height), c = l.getContext("2d"); c.drawImage(img, 0, 0);
+    c.globalCompositeOperation = "source-atop";
+    const gr = c.createLinearGradient(0, 0, 0, img.height); gr.addColorStop(0, "rgba(0,0,0,0.6)"); gr.addColorStop(0.3, "rgba(0,0,0,0.88)"); gr.addColorStop(1, "rgba(0,0,0,0.96)");
+    c.fillStyle = gr; c.fillRect(0, 0, img.width, img.height);
+    return k.fijar(l);
+  })();
   g.save();
-  if (borde > 0) { g.shadowColor = `rgba(${col},${0.95 * borde})`; g.shadowBlur = 70; }
-  g.drawImage(SIL, cx - w / 2, cy - h / 2, w, h);
-  g.shadowColor = "transparent";
-  if (borde > 0) { g.globalAlpha *= 0.5 * borde; g.shadowColor = `rgba(255,255,255,0.9)`; g.shadowBlur = 14; g.drawImage(SIL, cx - w / 2, cy - h / 2, w, h); }
+  if (borde > 0) { g.shadowColor = `rgba(${col},${0.95 * Math.min(1, borde)})`; g.shadowBlur = 80; g.drawImage(SIL, cx - w / 2, cy - h / 2, w, h); g.shadowColor = "transparent"; }
+  g.drawImage(OSC, cx - w / 2, cy - h / 2, w, h);
+  // el filo de luz del borde de arriba
+  g.globalCompositeOperation = "lighter"; g.globalAlpha *= 0.5 * Math.min(1, borde);
+  const fl = g.createLinearGradient(0, cy - h / 2, 0, cy - h / 2 + h * 0.12); fl.addColorStop(0, `rgba(${col},0.9)`); fl.addColorStop(1, `rgba(${col},0)`);
+  g.save(); g.beginPath(); g.rect(cx - w / 2, cy - h / 2, w, h * 0.12); g.clip(); g.drawImage(SIL, cx - w / 2, cy - h / 2, w, h); g.globalCompositeOperation = "source-atop"; g.restore();
   g.restore();
   if (luz > 0) { g.save(); g.globalAlpha *= luz; g.drawImage(img, cx - w / 2, cy - h / 2, w, h); g.restore(); }
 }
