@@ -65,7 +65,7 @@ function stick(g, x, y, rad, acento, inc = [0, 0]) {
 
 // Un control (lado "L" o "R") en coordenadas locales en mm: de x 0 a JC.w, y de -h/2 a h/2. op.c: cuánto se hunde la C.
 export function control(g, lado, op = {}) {
-  const acento = lado === "L" ? "#22c8ff" : "#ff3c5a";
+  const acento = (op.acentos && op.acentos[lado]) || (lado === "L" ? "#22c8ff" : "#ff3c5a");
   const W = JC.w, H = JC.h;
   // forma: redondeado por fuera, recto por dentro
   const ext = lado === "L";

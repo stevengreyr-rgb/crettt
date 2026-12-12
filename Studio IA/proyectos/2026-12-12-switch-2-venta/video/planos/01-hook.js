@@ -1,12 +1,149 @@
-// «(la primera frase)»
-// Lo que se ve, frase a frase, de la primera palabra a la última (lo mismo que dice plan.md).
+// «Did you know the Nintendo Switch 2 has ten times the graphics power of the original? And that changes everything.»
+// El vacío de neón, una sola cámara.
+// - Fotograma 0: una consola vieja, gris y apagada, enorme, se nos echa encima y se agrieta (las grietas brillan).
+// - «Switch» → «2»: revienta en trozos con un fogonazo y de dentro sale la Switch 2 girando hacia la cámara, encendida.
+// - «ten»: un «10×» gigante cae de golpe detrás de ella, con una onda de luz.
+// - «graphics power»: la consola flota y gira despacio; el juego corre en su pantalla; chispas suben.
+// - «And that changes everything»: el juego acelera; en «everything» una onda de luz sale de la pantalla y la cámara se
+//   aleja de golpe; reposa antes del corte en «Its».
 import * as k from "#kit";
 import { v } from "#voz";
+import { consola, fondoNeon, juego } from "../mundo.js";
 
-export const desde = 0; // el primer plano empieza en 0; los demás, en la palabra que trae lo nuevo ("palabra" o "palabra#2")
+export const desde = 0;
+const { suave, tramo, entra, sale, mez, pulso } = k;
+const f1 = v.frase(1), f2 = v.frase(2);
+const Tsw = f1.t("switch"), T2 = f1.t("2"), Tten = f1.t("ten"), Tand = f2.t("and"), Tev = f2.t("everything");
+const TEXP = (Tsw + T2) / 2;               // la explosión
+const Tgr = f1.t("graphics"), Tpow = f1.t("power"), Tori = f1.t("original");
+export const golpes = [TEXP, Tten, Tev];   // para el sonido
+
+// ---------------------------------------------------------------- lo pesado, una vez
+const az = k.azar(7);
+const TROZOS = Array.from({ length: 46 }, () => {
+  const a = az() * Math.PI * 2, r = 40 + az() * 380;
+  const n = 3 + Math.floor(az() * 2), pts = [];
+  const tam = 30 + az() * 70;
+  for (let i = 0; i < n; i++) { const b = (i / n) * Math.PI * 2 + az() * 0.8; pts.push([Math.cos(b) * tam * (0.6 + az() * 0.6), Math.sin(b) * tam * (0.6 + az() * 0.6)]); }
+  return { x: Math.cos(a) * r * 1.3, y: Math.sin(a) * r * 0.55, vx: Math.cos(a) * (900 + az() * 1400), vy: Math.sin(a) * (700 + az() * 1100) - 200, giro: (az() - 0.5) * 9, pts, tono: 60 + Math.floor(az() * 50) };
+});
+const GRIETAS = Array.from({ length: 9 }, (_, i) => {
+  const a0 = (i / 9) * Math.PI * 2 + az() * 0.5, seg = [[0, 0]];
+  let x = 0, y = 0, a = a0;
+  for (let j = 0; j < 6; j++) { a += (az() - 0.5) * 0.9; const l = 40 + az() * 60; x += Math.cos(a) * l; y += Math.sin(a) * l * 0.55; seg.push([x, y]); }
+  return seg;
+});
+const CHISPAS = Array.from({ length: 70 }, () => ({ x: az() * 1080, v: 120 + az() * 260, f: az() * 10, r: 2 + az() * 4, c: az() < 0.5 ? "0,210,255" : "255,70,110" }));
+
+// La consola vieja: gris, más pequeña, pantalla apagada, con grietas que crecen (u 0..1).
+function vieja(g, x, y, esc, u) {
+  consola(g, x, y, esc, 0.05, {
+    acentos: { L: "#5a5f69", R: "#5a5f69" },
+    pantalla: (g, w, h) => {
+      const gr = g.createLinearGradient(0, 0, w, h); gr.addColorStop(0, "#22252c"); gr.addColorStop(1, "#0d0f13");
+      g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    },
+  });
+  if (u <= 0) return;
+  g.save(); g.translate(x, y); g.globalCompositeOperation = "lighter"; g.lineCap = "round"; g.lineJoin = "round";
+  const s = esc * 1.6;
+  for (const seg of GRIETAS) {
+    const n = Math.max(1, Math.floor(u * (seg.length - 1) + 1));
+    g.beginPath(); g.moveTo(seg[0][0] * s, seg[0][1] * s);
+    for (let i = 1; i <= Math.min(n, seg.length - 1); i++) g.lineTo(seg[i][0] * s, seg[i][1] * s);
+    g.strokeStyle = `rgba(120,230,255,${0.35 + 0.5 * u})`; g.lineWidth = 14 * esc; g.stroke();
+    g.strokeStyle = "rgba(255,255,255,0.95)"; g.lineWidth = 4 * esc; g.stroke();
+  }
+  k.brillo(g, 0, 0, 500 * esc * u, "blanca", 0.5 * u);
+  g.restore();
+}
+
+function diezX(g, t) {
+  if (t < Tten - 0.05) return;
+  const u = entra(tramo(t, Tten - 0.05, Tten + 0.22));
+  const esc = mez(2.6, 1, u) * (1 + 0.08 * pulso(t, Tpow + 0.1, 0.18)), al = Math.min(1, u * 2.5);
+  g.save(); g.translate(540, 700); g.scale(esc, esc); g.globalAlpha *= al;
+  g.font = "800 400px Figtree"; g.textAlign = "center"; g.textBaseline = "middle";
+  g.shadowColor = "rgba(0,200,255,0.9)"; g.shadowBlur = 60;
+  const gr = g.createLinearGradient(0, -180, 0, 180); gr.addColorStop(0, "#ffffff"); gr.addColorStop(0.55, "#7fe9ff"); gr.addColorStop(1, "#1a8fff");
+  g.fillStyle = gr; g.fillText("10×", 0, 0);
+  g.shadowBlur = 0; g.lineWidth = 6; g.strokeStyle = "rgba(255,255,255,0.6)"; g.strokeText("10×", 0, 0);
+  g.restore();
+  // la onda de luz al caer
+  const o = tramo(t, Tten + 0.12, Tten + 0.9);
+  if (o > 0 && o < 1) { g.save(); g.globalCompositeOperation = "lighter"; g.strokeStyle = `rgba(120,230,255,${0.8 * (1 - o)})`; g.lineWidth = 18 * (1 - o) + 2; g.beginPath(); g.ellipse(540, 700, 120 + o * 900, 60 + o * 420, 0, 0, Math.PI * 1.98); g.stroke(); g.restore(); }
+}
 
 export function dibuja(g, t) {
-  // t: el segundo del vídeo. Todo se calcula desde t (nada se guarda de un fotograma al siguiente).
-  // v.t("palabra"): cuándo se dice esa palabra.
-  g.fillStyle = "#03050a"; g.fillRect(0, 0, 1080, 1920);
+  fondoNeon(g, t, 0.6 + 0.4 * suave(tramo(t, TEXP, TEXP + 0.6)));
+  // chispas que suben (después de la explosión)
+  const ch = suave(tramo(t, TEXP, TEXP + 0.5));
+  if (ch > 0) {
+    g.save(); g.globalCompositeOperation = "lighter";
+    for (const c of CHISPAS) { const y = 1900 - ((t * c.v + c.f * 190) % 2000); g.fillStyle = `rgba(${c.c},${0.7 * ch})`; g.beginPath(); g.arc(c.x + Math.sin(t * 2 + c.f) * 20, y, c.r, 0, Math.PI * 2); g.fill(); }
+    g.restore();
+  }
+  if (t < TEXP) {
+    // se nos echa encima y se agrieta
+    const u = tramo(t, 0, TEXP);
+    vieja(g, 540, 1050, mez(1.12, 1.5, sale(u) * 0.5 + u * 0.5), suave(tramo(t, 0.15, TEXP)));
+  } else {
+    diezX(g, t);
+    // la Switch 2 sale girando
+    const u = entra(tramo(t, TEXP, TEXP + 0.7));
+    const lejos = suave(tramo(t, Tev - 0.05, Tev + 0.55));
+    const esc = mez(0.35, 0.96, u) * mez(1, 0.74, lejos) * (1 + 0.06 * suave(tramo(t, Tand, Tev))) * (1 + 0.012 * Math.sin(t * 2.4));
+    const giro = mez(1.1, -0.06, u) + 0.03 * Math.sin(t * 1.3) * u;
+    const ov = entra(tramo(t, Tori - 0.08, Tori + 0.3)) * (1 - suave(tramo(t, Tand - 0.1, Tand + 0.3)));
+    const y = mez(1050, 1080, lejos) + 10 * Math.sin(t * 1.7) - 110 * ov;
+    const vel = 1 + 3.5 * suave(tramo(t, Tand, Tev));
+    // el juego avanza según su velocidad acumulada (sin guardar nada entre fotogramas)
+    const fase = t + 3.5 * Math.max(0, Math.min(t, Tev) - Tand) * 0.5 * suave(tramo(t, Tand, Tev)) + Math.max(0, t - Tev) * 3.5;
+    k.brillo(g, 540, y, 900 * esc, "blanca", 0.18 * u);
+    consola(g, 540, y, esc, giro, { pantalla: (g, w, h) => juego(g, w, h, fase, 1) });
+    // «graphics»: un barrido de luz cruza la consola y el 10×
+    const bar = tramo(t, Tgr - 0.05, Tgr + 0.6);
+    if (bar > 0 && bar < 1) {
+      g.save(); g.globalCompositeOperation = "lighter";
+      const bx = mez(-300, 1380, suave(bar)), bg = g.createLinearGradient(bx - 160, 0, bx + 160, 0);
+      bg.addColorStop(0, "rgba(255,255,255,0)"); bg.addColorStop(0.5, "rgba(200,245,255,0.35)"); bg.addColorStop(1, "rgba(255,255,255,0)");
+      g.translate(bx, 960); g.rotate(0.35); g.translate(-bx, -960); g.fillStyle = bg; g.fillRect(bx - 160, 500, 320, 1000); g.restore();
+    }
+    // «original»: la vieja, pequeña y apagada, con su 1× (se va en «And»)
+    if (ov > 0.01) {
+      g.save(); g.globalAlpha *= ov;
+      const oy = 1330 + 60 * (1 - ov);
+      consola(g, 330, oy, 0.36, 0.08, { acentos: { L: "#5a5f69", R: "#5a5f69" }, pantalla: (g, w, h) => { g.fillStyle = "#1a1c22"; g.fillRect(0, 0, w, h); } });
+      g.font = "800 120px Figtree"; g.textAlign = "left"; g.textBaseline = "middle"; g.fillStyle = "#9aa1ad";
+      g.shadowColor = "rgba(0,0,0,0.6)"; g.shadowBlur = 12; g.fillText("1×", 560, oy + 6);
+      g.restore();
+    }
+    // la onda de «everything», desde la pantalla
+    const o = tramo(t, Tev, Tev + 0.75);
+    if (o > 0 && o < 1) {
+      g.save(); g.globalCompositeOperation = "lighter";
+      for (const [c, d] of [["0,210,255", 0], ["255,70,110", 0.12]]) {
+        const q = Math.max(0, o - d);
+        g.strokeStyle = `rgba(${c},${0.85 * (1 - q)})`; g.lineWidth = 24 * (1 - q) + 2;
+        k.redondo(g, 540 - (330 + q * 700) * esc, y - (185 + q * 700) * esc, (660 + q * 1400) * esc, (370 + q * 1400) * esc, 40); g.stroke();
+      }
+      g.restore();
+    }
+    // los trozos de la vieja, volando hacia fuera
+    const d = t - TEXP;
+    if (d < 1.4) {
+      g.save(); g.translate(540, 1050);
+      for (const p of TROZOS) {
+        const x = p.x + p.vx * d, yy = p.y + p.vy * d + 600 * d * d, al = 1 - tramo(d, 0.6, 1.3);
+        if (al <= 0) continue;
+        g.save(); g.translate(x, yy); g.rotate(p.giro * d); g.scale(1 + d * 0.8, 1 + d * 0.8); g.globalAlpha *= al;
+        g.beginPath(); g.moveTo(p.pts[0][0], p.pts[0][1]); for (const q of p.pts.slice(1)) g.lineTo(q[0], q[1]); g.closePath();
+        g.fillStyle = `rgb(${p.tono},${p.tono + 4},${p.tono + 12})`; g.fill();
+        g.strokeStyle = "rgba(160,235,255,0.8)"; g.lineWidth = 3; g.stroke();
+        g.restore();
+      }
+      g.restore();
+      k.fogonazo(g, 540, 1050, d, 1500, "150,230,255");
+    }
+  }
 }
