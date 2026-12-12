@@ -7,7 +7,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 - «nintendo switch 2 busca todo las funciones lo meior»: video de venta con sus mejores funciones.
 - «en ingles, hazlo»: guion v3 aprobado, video en inglés (voz Brian, inglés de EE. UU.; portada y descripciones en inglés).
-- Sin logos ni personajes de Nintendo: la consola dibujada.
+- Sin logos ni personajes de Nintendo: la consola dibujada (video/mundo.js). Look aprobado: «si esta bien».
 
 ## Pendiente del creador
 
@@ -19,9 +19,14 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 - [x] 1. La idea y los datos → idea.md
 - [x] 2. El guion → guion.json, **aprobado por el creador**
 - [ ] 3. La voz (una sola vez, con el guion cerrado)
-- [ ] 4. El plan → plan.md, con sus escenas
+- [ ] 4. El plan → plan.md, con sus escenas (escrito; faltan los segundos de la voz)
 - [ ] 5. Escena por escena (cada una, su borrador aprobado):
-  - [ ] escena 1 (el hook)
+  - [ ] escena 1 (el hook, frases 1-2)
+  - [ ] escena 2 (capacidad, 3-4)
+  - [ ] escena 3 (dinámica, 5-7)
+  - [ ] escena 4 (calidad, 8-9)
+  - [ ] escena 5 (entretenimiento, 10-11)
+  - [ ] escena 6 (remate y cierre, 12-13)
 - [ ] 6. El sonido y el video entero: el borrador completo, **aprobado por el creador** (mientras lo mira: la
       miniatura y las descripciones)
 - [ ] 7. El render final, la miniatura (flyer.jpg) y las descripciones (descripciones.md), entregados; lo aprendido,
