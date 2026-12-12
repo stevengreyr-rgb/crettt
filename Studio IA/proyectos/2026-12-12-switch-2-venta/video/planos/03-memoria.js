@@ -13,7 +13,7 @@ const T = { sto: f.t("storage"), n: f.t("256"), gigs: f.t("gigs"), eight: f.t("e
 const COLORES = ["#ff3c5a", "#22c8ff", "#ffb020", "#7d5cff", "#2fe08a", "#ff6ad5", "#ffd84a", "#3ad1ff"];
 export const caidas = Array.from({ length: 7 }, (_, i) => T.eight - 0.05 + i * 0.13 + 0.22);
 const az = k.azar(5);
-const LLUVIA = Array.from({ length: 60 }, (_, i) => ({ x: 80 + az() * 920, d: az() * 0.9, v: 1600 + az() * 1200, giro: (az() - 0.5) * 3, c: COLORES[i % 8], w: 110 + az() * 90 }));
+const LLUVIA = Array.from({ length: 60 }, (_, i) => ({ x: 80 + az() * 920, d: az() * 0.3, v: 2300 + az() * 1000, giro: (az() - 0.5) * 3, c: COLORES[i % 8], w: 110 + az() * 90 }));
 
 export function dibuja(g, t) {
   const sube = suave(tramo(t, T.tb - 0.1, T.fin - 0.25));

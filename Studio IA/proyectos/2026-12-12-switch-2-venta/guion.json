@@ -2,20 +2,74 @@
   "titulo": "Nintendo Switch 2: everything it does",
   "idioma": "en",
   "subtitulos": "arriba",
-  "voz": { "id": "nPczCjzI2devNBz1zQrb" },
+  "voz": {
+    "id": "nPczCjzI2devNBz1zQrb"
+  },
   "frases": [
-    { "texto": "Did you know the Nintendo Switch 2 has ten times the graphics power of the original?", "clave": "ten", "hook": true, "dicho": "Did you know the Nintendo Switch Two has ten times the graphics power of the original?" },
-    { "texto": "And that changes everything.", "clave": "everything", "hook": true },
-    { "texto": "Its NVIDIA chip paints light and reflections like a movie.", "clave": "reflections" },
-    { "texto": "Storage? 256 gigs: eight times more than before. And you can add up to 2 terabytes.", "clave": "256", "dicho": "Storage? Two hundred fifty-six gigs: eight times more than before. And you can add up to two terabytes." },
-    { "texto": "So how do you play? However you want.", "clave": "want" },
-    { "texto": "On the TV... on the table, with its stand... or in your hands, anywhere.", "clave": "hands" },
-    { "texto": "The controllers snap on with magnets. Click! And turned sideways, they're a mouse.", "clave": "magnets" },
-    { "texto": "The screen got bigger: almost eight inches, at 120 frames per second.", "clave": "120", "dicho": "The screen got bigger: almost eight inches, at one hundred twenty frames per second." },
-    { "texto": "And on the TV... boom! Up to 4K.", "clave": "4K", "dicho": "And on the TV... boom! Up to four K." },
-    { "texto": "Press C, and your friends jump into your game: talking, laughing, and with a camera, you can even see them.", "clave": "C", "dicho": "Press see, and your friends jump into your game: talking, laughing, and with a camera, you can even see them." },
-    { "texto": "And almost all your old Switch games still play here.", "clave": "old" },
-    { "texto": "More power, more quality, more fun... It's not a new Switch: it's a whole new console.", "clave": "whole" },
-    { "texto": "Tap the buy button and get yours today.", "clave": "buy" }
+    {
+      "texto": "Did you know the Nintendo Switch 2 has ten times the graphics power of the original?",
+      "clave": "ten",
+      "hook": true,
+      "dicho": "Did you know the Nintendo Switch Two has ten times the graphics power of the original?"
+    },
+    {
+      "texto": "And today, it's 25% off.",
+      "clave": "25%",
+      "hook": true,
+      "dicho": "And today, it's twenty-five percent off."
+    },
+    {
+      "texto": "Its NVIDIA chip paints light and reflections like a movie.",
+      "clave": "reflections"
+    },
+    {
+      "texto": "Storage? 256 gigs: eight times more than before. And you can add up to 2 terabytes.",
+      "clave": "256",
+      "dicho": "Storage? Two hundred fifty-six gigs: eight times more than before. And you can add up to two terabytes."
+    },
+    {
+      "texto": "So how do you play? However you want.",
+      "clave": "want"
+    },
+    {
+      "texto": "On the TV... on the table, with its stand... or in your hands, anywhere.",
+      "clave": "hands"
+    },
+    {
+      "texto": "The controllers snap on with magnets. Click! And turned sideways, they're a mouse.",
+      "clave": "magnets"
+    },
+    {
+      "texto": "The screen got bigger: almost eight inches, at 120 frames per second.",
+      "clave": "120",
+      "dicho": "The screen got bigger: almost eight inches, at one hundred twenty frames per second."
+    },
+    {
+      "texto": "And on the TV... boom! Up to 4K.",
+      "clave": "4K",
+      "dicho": "And on the TV... boom! Up to four K."
+    },
+    {
+      "texto": "Press C, and your friends jump into your game: talking, laughing, and with a camera, you can even see them.",
+      "clave": "C",
+      "dicho": "Press see, and your friends jump into your game: talking, laughing, and with a camera, you can even see them."
+    },
+    {
+      "texto": "And almost all your old Switch games still play here.",
+      "clave": "old"
+    },
+    {
+      "texto": "More power, more quality, more fun... It's not a new Switch: it's a whole new console.",
+      "clave": "whole"
+    },
+    {
+      "texto": "25% off, plus a surprise gift you're going to love, just for following us.",
+      "clave": "gift",
+      "dicho": "Twenty-five percent off, plus a surprise gift you're going to love, just for following us."
+    },
+    {
+      "texto": "Send this to that friend who wants one, but won't buy it because it's expensive everywhere.",
+      "clave": "expensive"
+    }
   ]
 }

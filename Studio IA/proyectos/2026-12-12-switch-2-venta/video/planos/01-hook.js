@@ -13,7 +13,7 @@ import { consola, fondoNeon, juego, suelo, bokeh, destello } from "../mundo.js";
 export const desde = 0;
 const { suave, tramo, entra, sale, mez, pulso } = k;
 const f1 = v.frase(1), f2 = v.frase(2);
-const Tsw = f1.t("switch"), T2 = f1.t("2"), Tten = f1.t("ten"), Tand = f2.t("and"), Tev = f2.t("everything");
+const Tsw = f1.t("switch"), T2 = f1.t("2"), Tten = f1.t("ten"), Tand = f2.t("and"), Tev = f2.t("25"), Toff = f2.t("off");
 const TEXP = (Tsw + T2) / 2;               // la explosión
 const Tgr = f1.t("graphics"), Tpow = f1.t("power"), Tori = f1.t("original");
 export const golpes = [TEXP, Tten, Tev];   // para el sonido
@@ -60,10 +60,10 @@ function vieja(g, x, y, esc, u, yaw = 0) {
 }
 
 function diezX(g, t) {
-  if (t < Tten - 0.05) return;
+  if (t < Tten - 0.05 || t > Tev + 0.2) return;
   const u = entra(tramo(t, Tten - 0.05, Tten + 0.22));
   const esc = mez(2.6, 1, u) * (1 + 0.08 * pulso(t, Tpow + 0.1, 0.18)), al = Math.min(1, u * 2.5);
-  g.save(); g.translate(540, 700); g.scale(esc, esc); g.globalAlpha *= al;
+  g.save(); g.translate(540, 700); g.scale(esc, esc); g.globalAlpha *= al * (1 - tramo(t, Tev - 0.1, Tev + 0.15));
   g.font = "800 400px Figtree"; g.textAlign = "center"; g.textBaseline = "middle";
   g.shadowColor = "rgba(0,200,255,0.9)"; g.shadowBlur = 60;
   const gr = g.createLinearGradient(0, -180, 0, 180); gr.addColorStop(0, "#ffffff"); gr.addColorStop(0.55, "#7fe9ff"); gr.addColorStop(1, "#1a8fff");
@@ -156,4 +156,15 @@ export function dibuja(g, t) {
   }
   destello(g, 540, 700, 0.8 * pulso(t, Tten + 0.12, 0.16), "140,230,255");
   bokeh(g, t, 1, -empuje, 0);
+  // «25% off»: la etiqueta cae de golpe donde estaba el 10×, y «OFF» se sella debajo
+  const q = entra(tramo(t, Tev - 0.08, Tev + 0.18));
+  if (q > 0) {
+    g.save(); g.translate(540, 700); g.rotate(-0.06); const z = mez(2.4, 1, q) * (1 + 0.05 * pulso(t, Toff + 0.05, 0.12)); g.scale(z, z); g.globalAlpha *= Math.min(1, q * 2);
+    g.shadowColor = "rgba(255,60,48,0.9)"; g.shadowBlur = 50; g.fillStyle = "#ff3b30"; k.redondo(g, -330, -150, 660, 300, 60); g.fill();
+    g.shadowBlur = 0; g.strokeStyle = "rgba(255,255,255,0.9)"; g.lineWidth = 8; k.redondo(g, -312, -132, 624, 264, 48); g.stroke();
+    g.fillStyle = "#fff"; g.font = "800 220px Figtree"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("-25%", 0, 6);
+    g.restore();
+    const o = entra(tramo(t, Toff - 0.06, Toff + 0.15));
+    if (o > 0) { g.save(); g.translate(540, 905); g.scale(mez(1.8, 1, o), mez(1.8, 1, o)); g.globalAlpha *= o; g.font = "800 130px Figtree"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillStyle = "#ffd84a"; g.shadowColor = "rgba(0,0,0,0.7)"; g.shadowBlur = 16; g.fillText("OFF", 0, 0); g.restore(); }
+  }
 }
