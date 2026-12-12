@@ -7,8 +7,10 @@ Reutiliza la consola con fotos, el juego y el estudio del proyecto 2026-12-12-sw
 ## Pasos
 - [x] Guion aprobado («Si»).
 - [x] Voz (38.8 s, Brian).
-- [ ] Escena 1, hook (0–9.04): consolas pasan, frena en Switch 2, letrero «THIS IS YOUR SIGN», -25%. Borrador v1 enviado.
-- [ ] Escena 2 (9.12–18.6): precio $499.99 → $374.99; 10×, 120 fps, 4K.
-- [ ] Escena 3 (18.88–28.24): PS5 Portal a $169; tus juegos de PS5 en cualquier cuarto de la casa.
-- [ ] Escena 4 (28.36–38.8): regalo sorpresa, el amigo que nunca compra, «Tap the link».
-- [ ] Sonido, revisión, borrador completo, portada, descripciones, final.
+- [x] Escena 1 aprobada. Luego pidió: «Si termina pero el fondo que sea blanco de estudio no ese todo empañado. Y efectos 3d con Cortes rapidos».
+- [x] Escena 2 (9.12–18.6): precio $499.99 → $374.99; 10×, 120 fps, 4K.
+- [x] Escena 3 (18.88–28.24): PS5 Portal a $169; tus juegos de PS5 en cualquier cuarto de la casa.
+- [x] Escena 4 (28.36–38.8): regalo sorpresa, el amigo que nunca compra, «Tap the link».
+- [x] Sonido, revisión, borrador completo, portada, descripciones, final.
+
+- Entregado: estudio blanco, 13 planos con cortes rápidos y 3D. Final en salida/2026-12-12-this-is-your-sign-consolas/ (flyer = portada-2).

@@ -121,14 +121,15 @@ export function consola(g, cx, cy, esc = 1, giro = 0, op = {}) {
   const piezas = [["L", -sepPx], ["C", 0], ["R", sepPx]].filter(([n]) => !(n === "L" && op.sinL) && !(n === "R" && op.sinR));
   const dibujar = (g, refl) => {
     g.save(); g.translate(cx, cy); g.rotate(giro);
-    g.transform(cosY, Math.sin(yaw) * 0.12, 0, 1, 0, 0);
-    g.scale(u, u); g.translate(-CX, -CY);
     if (!refl) {
-      // la sombra suave de contacto y la caída
-      g.save(); g.shadowColor = "rgba(0,0,0,0.7)"; g.shadowBlur = 60 * u * 12; g.shadowOffsetY = 40;
+      // la sombra suave de contacto y la caída (sin el sesgo del giro: con sesgo, la sombra sale como un rectángulo)
+      g.save(); g.scale(Math.max(0.05, Math.abs(cosY)), 1); g.scale(u, u); g.translate(-CX, -CY);
+      g.shadowColor = "rgba(0,0,0,0.7)"; g.shadowBlur = 60 * u * 12; g.shadowOffsetY = 40;
       for (const [n, dx] of piezas) g.drawImage(PIEZAS[n].canto, PIEZAS[n].x + dx, 0);
       g.restore();
     }
+    g.transform(cosY, Math.sin(yaw) * 0.12, 0, 1, 0, 0);
+    g.scale(u, u); g.translate(-CX, -CY);
     // el canto (14 mm de grueso), en el lado que se aleja
     if (Math.abs(Math.sin(yaw)) > 0.02) {
       const ancho = Math.min(160, 14 * PXMM * Math.abs(Math.sin(yaw)) / Math.max(0.25, Math.abs(cosY)));
