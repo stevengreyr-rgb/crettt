@@ -10,7 +10,7 @@ const f = v.frase(4);
 export const desde = f.t("storage"), entrada = "corte";
 const { suave, tramo, entra, mez, pulso } = k;
 const T = { sto: f.t("storage"), n: f.t("256"), gigs: f.t("gigs"), eight: f.t("eight"), before: f.t("before"), and: f.t("and"), dos: f.t("2"), tb: f.t("terabytes"), fin: v.frase(5).inicio };
-const COLORES = ["#ff3c5a", "#22c8ff", "#ffb020", "#7d5cff", "#2fe08a", "#ff6ad5", "#ffd84a", "#3ad1ff"];
+const COLORES = ["#c8102e", "#2b3a55", "#d9a441", "#4a4f5a", "#1f6f5c", "#8a2be2", "#e2e2e2", "#0b5ed7"];
 export const caidas = Array.from({ length: 7 }, (_, i) => T.eight - 0.05 + i * 0.13 + 0.22);
 const az = k.azar(5);
 const LLUVIA = Array.from({ length: 60 }, (_, i) => ({ x: 80 + az() * 920, d: az() * 0.3, v: 2300 + az() * 1000, giro: (az() - 0.5) * 3, c: COLORES[i % 8], w: 110 + az() * 90 }));
@@ -39,7 +39,7 @@ export function dibuja(g, t) {
   const cu = tramo(t, T.n - 0.1, T.gigs + 0.1), late = 1 + 0.06 * pulso(t, T.gigs + 0.12, 0.12);
   if (t > T.n - 0.1) {
     g.save(); g.translate(540, 640 + sube * 520); g.scale(late, late);
-    k.pastilla(g, 0, 0, String(Math.round(256 * suave(cu))), "GB", "120,230,255", Math.min(1, cu * 4) * (1 - suave(tramo(t, T.tb - 0.2, T.tb + 0.1))), 170);
+    k.pastilla(g, 0, 0, String(Math.round(256 * suave(cu))), "GB", "245,245,245", Math.min(1, cu * 4) * (1 - suave(tramo(t, T.tb - 0.2, T.tb + 0.1))), 170);
     g.restore();
   }
   const ocho = entra(tramo(t, T.eight - 0.05, T.eight + 0.25)) * (1 - suave(tramo(t, T.and - 0.1, T.and + 0.2)));
@@ -49,11 +49,11 @@ export function dibuja(g, t) {
   if (t > T.dos - 0.35) {
     const x = mez(1300, 540, sd), y = mez(1000, 760, suave(tramo(t, T.dos, T.tb + 0.4))) - sube * 200, s = 1.5 * (1 + 0.15 * pulso(t, T.dos + 0.08, 0.1));
     g.save(); g.translate(x, y); g.rotate(mez(1.2, 0, sd)); g.scale(s, s);
-    g.shadowColor = "rgba(0,200,255,0.8)"; g.shadowBlur = 40;
+    g.shadowColor = "rgba(0,0,0,0.6)"; g.shadowBlur = 30;
     g.beginPath(); g.moveTo(-70, -95); g.lineTo(40, -95); g.lineTo(70, -65); g.lineTo(70, 95); g.lineTo(-70, 95); g.closePath();
     const sg = g.createLinearGradient(-70, -95, 70, 95); sg.addColorStop(0, "#2b2f3a"); sg.addColorStop(1, "#0c0e13"); g.fillStyle = sg; g.fill();
     g.shadowBlur = 0; g.fillStyle = "#e8b64a"; for (let i = 0; i < 7; i++) g.fillRect(-58 + i * 17, -88, 10, 30);
-    g.fillStyle = "#22c8ff"; g.font = "800 44px Figtree"; g.textAlign = "center"; g.fillText("2 TB", 0, 40);
+    g.fillStyle = "#ffffff"; g.font = "800 44px Figtree"; g.textAlign = "center"; g.fillText("2 TB", 0, 40);
     g.restore();
   }
   const ll = t - T.tb + 0.05;

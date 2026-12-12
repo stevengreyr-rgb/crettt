@@ -19,7 +19,7 @@ export function dibuja(g, t) {
   const y = 1020 - salto, esc = 0.92;
   // anillos de velocidad
   const vel = 1 - u;
-  if (vel > 0.05) { g.save(); g.globalCompositeOperation = "lighter"; for (let i = 0; i < 3; i++) { const a = ((t * 3 + i / 3) % 1); g.strokeStyle = `rgba(${i % 2 ? "255,70,120" : "0,210,255"},${0.5 * vel * (1 - a)})`; g.lineWidth = 6; g.beginPath(); g.ellipse(540, y, 300 + a * 300, 60 + a * 60, 0, 0, Math.PI * 1.98); g.stroke(); } g.restore(); }
+  if (vel > 0.05) { g.save(); g.globalCompositeOperation = "lighter"; for (let i = 0; i < 3; i++) { const a = ((t * 3 + i / 3) % 1); g.strokeStyle = `rgba(${i % 2 ? "255,236,214" : "255,236,214"},${0.5 * vel * (1 - a)})`; g.lineWidth = 6; g.beginPath(); g.ellipse(540, y, 300 + a * 300, 60 + a * 60, 0, 0, Math.PI * 1.98); g.stroke(); } g.restore(); }
   const c = Math.cos(yaw);
   const yawVis = Math.atan2(Math.sin(yaw), Math.abs(c)) * 0.9;   // de espaldas, enseñamos su cara (sin espejo raro)
   const ancho = Math.max(0.06, Math.abs(c));

@@ -5,7 +5,7 @@
 // de sensor debajo, y en la pantalla una mira sigue su movimiento.
 import * as k from "#kit";
 import { v } from "#voz";
-import { consola, control, juego, mesa, MM } from "../mundo.js";
+import { consola, control, juego, mesa, pared, MM } from "../mundo.js";
 
 const f = v.frase(7);
 export const desde = f.t("the"), entrada = "corte";
@@ -16,8 +16,7 @@ const az = k.azar(12);
 const CHISPAS = Array.from({ length: 40 }, () => ({ a: az() * Math.PI * 2, v: 300 + az() * 700, l: 10 + az() * 30 }));
 
 export function dibuja(g, t) {
-  const fg = g.createLinearGradient(0, 0, 0, 1300); fg.addColorStop(0, "#0d0820"); fg.addColorStop(1, "#24163a");
-  g.fillStyle = fg; g.fillRect(0, 0, 1080, 1300);
+  pared(g, 1300, t);
   const yM = 1300; mesa(g, yM);
   const esc = 0.82, s = esc * MM, cx = 540;
   // la consola baja un poco cuando el control se va a la mesa (la cámara sigue al control)
@@ -38,7 +37,7 @@ export function dibuja(g, t) {
     const d = t - tc; if (d < 0 || d > 0.5) continue;
     g.save(); g.globalCompositeOperation = "lighter"; g.lineCap = "round";
     for (const lado of [-1, 1]) {
-      const x = cx + lado * 100 * s, c = lado < 0 ? "0,210,255" : "255,70,110";
+      const x = cx + lado * 100 * s, c = lado < 0 ? "90,175,255" : "255,120,70";
       k.brillo(g, x, cy, 500 * fuerza, "blanca", 0.6 * (1 - d / 0.5) * fuerza);
       for (const p of CHISPAS) { const r = p.v * d; g.strokeStyle = `rgba(${c},${1 - d / 0.5})`; g.lineWidth = 3; g.beginPath(); g.moveTo(x + Math.cos(p.a) * r, cy + Math.sin(p.a) * r * 1.4); g.lineTo(x + Math.cos(p.a) * (r + p.l), cy + Math.sin(p.a) * (r + p.l) * 1.4); g.stroke(); }
     }

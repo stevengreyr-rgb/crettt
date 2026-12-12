@@ -7,11 +7,11 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 - «nintendo switch 2 busca todo las funciones lo meior»: video de venta con sus mejores funciones.
 - «en ingles, hazlo»: guion v3 aprobado, video en inglés (voz Brian, inglés de EE. UU.; portada y descripciones en inglés).
-- Sin logos ni personajes de Nintendo: la consola dibujada (video/mundo.js). Look aprobado: «si esta bien».
+- Consola: las fotos reales de la tienda del creador (fotos/recorte/, en video/mundo.js), en estudio con luz cálida. Pidió «todo más realismo» y «saca las de mi tema».
 
 ## Pendiente del creador
 
-- Visto bueno del video completo (el final ya está renderizado; si cambia algo, se rehace con --sobrescribir).
+- Visto bueno de «revisar/completo realista v2 (borrador).mp4». Luego: render final con --sobrescribir y nueva portada (las fotos cambiaron el look).
 - Guion v4: hook con «25% off» ($499.99 → $374.99), regalo sorpresa «just for following us» y cierre «Send this to that friend...». Lo de GTA 6 no se dice (no está anunciado para Switch 2).
 
 - ¿Precio en el video?

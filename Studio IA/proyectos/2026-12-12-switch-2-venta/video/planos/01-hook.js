@@ -33,7 +33,7 @@ const GRIETAS = Array.from({ length: 9 }, (_, i) => {
   for (let j = 0; j < 6; j++) { a += (az() - 0.5) * 0.9; const l = 40 + az() * 60; x += Math.cos(a) * l; y += Math.sin(a) * l * 0.55; seg.push([x, y]); }
   return seg;
 });
-const CHISPAS = Array.from({ length: 70 }, () => ({ x: az() * 1080, v: 120 + az() * 260, f: az() * 10, r: 2 + az() * 4, c: az() < 0.5 ? "0,210,255" : "255,70,110" }));
+const CHISPAS = Array.from({ length: 70 }, () => ({ x: az() * 1080, v: 120 + az() * 260, f: az() * 10, r: 2 + az() * 4, c: az() < 0.6 ? "255,236,214" : "255,170,110" }));
 
 // La consola vieja: gris, más pequeña, pantalla apagada, con grietas que crecen (u 0..1).
 function vieja(g, x, y, esc, u, yaw = 0) {
@@ -52,8 +52,8 @@ function vieja(g, x, y, esc, u, yaw = 0) {
     const n = Math.max(1, Math.floor(u * (seg.length - 1) + 1));
     g.beginPath(); g.moveTo(seg[0][0] * s, seg[0][1] * s);
     for (let i = 1; i <= Math.min(n, seg.length - 1); i++) g.lineTo(seg[i][0] * s, seg[i][1] * s);
-    g.strokeStyle = `rgba(120,230,255,${0.35 + 0.5 * u})`; g.lineWidth = 14 * esc; g.stroke();
-    g.strokeStyle = "rgba(255,255,255,0.95)"; g.lineWidth = 4 * esc; g.stroke();
+    g.strokeStyle = `rgba(255,244,230,${0.35 + 0.5 * u})`; g.lineWidth = 6 * esc; g.stroke();
+    g.strokeStyle = "rgba(255,255,255,0.95)"; g.lineWidth = 1.6 * esc; g.stroke();
   }
   k.brillo(g, 0, 0, 500 * esc * u, "blanca", 0.5 * u);
   g.restore();
@@ -65,14 +65,14 @@ function diezX(g, t) {
   const esc = mez(2.6, 1, u) * (1 + 0.08 * pulso(t, Tpow + 0.1, 0.18)), al = Math.min(1, u * 2.5);
   g.save(); g.translate(540, 700); g.scale(esc, esc); g.globalAlpha *= al * (1 - tramo(t, Tev - 0.1, Tev + 0.15));
   g.font = "800 400px Figtree"; g.textAlign = "center"; g.textBaseline = "middle";
-  g.shadowColor = "rgba(0,200,255,0.9)"; g.shadowBlur = 60;
-  const gr = g.createLinearGradient(0, -180, 0, 180); gr.addColorStop(0, "#ffffff"); gr.addColorStop(0.55, "#7fe9ff"); gr.addColorStop(1, "#1a8fff");
+  g.shadowColor = "rgba(0,0,0,0.7)"; g.shadowBlur = 50; g.shadowOffsetY = 18;
+  const gr = g.createLinearGradient(0, -180, 0, 180); gr.addColorStop(0, "#ffffff"); gr.addColorStop(0.6, "#e9eaed"); gr.addColorStop(1, "#a9adb5");
   g.fillStyle = gr; g.fillText("10×", 0, 0);
   g.shadowBlur = 0; g.lineWidth = 6; g.strokeStyle = "rgba(255,255,255,0.6)"; g.strokeText("10×", 0, 0);
   g.restore();
   // la onda de luz al caer
   const o = tramo(t, Tten + 0.12, Tten + 0.9);
-  if (o > 0 && o < 1) { g.save(); g.globalCompositeOperation = "lighter"; g.strokeStyle = `rgba(120,230,255,${0.8 * (1 - o)})`; g.lineWidth = 18 * (1 - o) + 2; g.beginPath(); g.ellipse(540, 700, 120 + o * 900, 60 + o * 420, 0, 0, Math.PI * 1.98); g.stroke(); g.restore(); }
+  if (o > 0 && o < 1) { g.save(); g.globalCompositeOperation = "lighter"; g.strokeStyle = `rgba(255,244,230,${0.8 * (1 - o)})`; g.lineWidth = 18 * (1 - o) + 2; g.beginPath(); g.ellipse(540, 700, 120 + o * 900, 60 + o * 420, 0, 0, Math.PI * 1.98); g.stroke(); g.restore(); }
 }
 
 export function dibuja(g, t) {
@@ -111,7 +111,7 @@ export function dibuja(g, t) {
     if (bar > 0 && bar < 1) {
       g.save(); g.globalCompositeOperation = "lighter";
       const bx = mez(-300, 1380, suave(bar)), bg = g.createLinearGradient(bx - 160, 0, bx + 160, 0);
-      bg.addColorStop(0, "rgba(255,255,255,0)"); bg.addColorStop(0.5, "rgba(200,245,255,0.35)"); bg.addColorStop(1, "rgba(255,255,255,0)");
+      bg.addColorStop(0, "rgba(255,255,255,0)"); bg.addColorStop(0.5, "rgba(255,245,230,0.3)"); bg.addColorStop(1, "rgba(255,255,255,0)");
       g.translate(bx, 960); g.rotate(0.35); g.translate(-bx, -960); g.fillStyle = bg; g.fillRect(bx - 160, 500, 320, 1000); g.restore();
     }
     // «original»: la vieja, pequeña y apagada, con su 1× (se va en «And»)
@@ -127,7 +127,7 @@ export function dibuja(g, t) {
     const o = tramo(t, Tev, Tev + 0.75);
     if (o > 0 && o < 1) {
       g.save(); g.globalCompositeOperation = "lighter";
-      for (const [c, d] of [["0,210,255", 0], ["255,70,110", 0.12]]) {
+      for (const [c, d] of [["255,240,225", 0], ["255,59,48", 0.12]]) {
         const q = Math.max(0, o - d);
         g.strokeStyle = `rgba(${c},${0.85 * (1 - q)})`; g.lineWidth = 24 * (1 - q) + 2;
         k.redondo(g, 540 - (330 + q * 700) * esc, y - (185 + q * 700) * esc, (660 + q * 1400) * esc, (370 + q * 1400) * esc, 40); g.stroke();

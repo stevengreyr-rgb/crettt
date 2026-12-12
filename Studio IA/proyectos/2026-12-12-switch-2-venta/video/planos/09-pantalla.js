@@ -44,5 +44,5 @@ export function dibuja(g, t) {
     if (co > 0.6) k.pastilla(g, cx, cy - ph / 2 - 120, "7.9", "INCHES", "255,216,74", tramo(co, 0.6, 1), 120);
   }
   // la cifra de fps
-  if (t > T.n - 0.1) { const u = tramo(t, T.n - 0.1, T.frames + 0.2); k.pastilla(g, cx, cy + ph / 2 + 170, String(Math.round(mez(60, 120, suave(u)))), "FPS", "120,230,255", Math.min(1, u * 4), 130); }
+  if (t > T.n - 0.1) { const u = tramo(t, T.n - 0.1, T.frames + 0.2); k.pastilla(g, cx, cy + ph / 2 + 170, String(Math.round(mez(60, 120, suave(u)))), "FPS", "245,245,245", Math.min(1, u * 4), 130); }
 }

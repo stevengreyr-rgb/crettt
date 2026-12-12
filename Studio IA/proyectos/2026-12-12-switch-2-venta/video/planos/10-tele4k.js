@@ -22,5 +22,5 @@ export function dibuja(g, t) {
   g.restore();
   if (t > Tb) k.fogonazo(g, 540, 740, (t - Tb) * 1.2, 1600, "255,200,255");
   const q = entra(tramo(t, T4 - 0.1, T4 + 0.25));
-  if (q > 0) { g.save(); g.translate(540, 740); g.scale(mez(2, 1, q), mez(2, 1, q)); g.globalAlpha *= q; g.font = "800 300px Figtree"; g.textAlign = "center"; g.textBaseline = "middle"; g.shadowColor = "rgba(255,80,200,0.9)"; g.shadowBlur = 50; const gr = g.createLinearGradient(0, -150, 0, 150); gr.addColorStop(0, "#fff"); gr.addColorStop(1, "#ff8ad8"); g.fillStyle = gr; g.fillText("4K", 0, 0); g.restore(); }
+  if (q > 0) { g.save(); g.translate(540, 740); g.scale(mez(2, 1, q), mez(2, 1, q)); g.globalAlpha *= q; g.font = "800 300px Figtree"; g.textAlign = "center"; g.textBaseline = "middle"; g.shadowColor = "rgba(0,0,0,0.75)"; g.shadowBlur = 50; g.shadowOffsetY = 16; const gr = g.createLinearGradient(0, -150, 0, 150); gr.addColorStop(0, "#fff"); gr.addColorStop(1, "#b9bcc3"); g.fillStyle = gr; g.fillText("4K", 0, 0); g.restore(); }
 }

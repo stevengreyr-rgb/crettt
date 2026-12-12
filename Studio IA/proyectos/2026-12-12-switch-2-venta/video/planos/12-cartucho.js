@@ -21,7 +21,7 @@ export function dibuja(g, t) {
   const y = mez(150, sy - 40, d * d), giro = mez(5.5, 0, entra(d));
   const w = mez(380, 170, entra(d));
   g.save(); g.beginPath(); g.rect(0, 0, 1080, sy + 2); g.clip();
-  tarjeta(g, mez(cx + 200, sx, entra(d)), y, w, giro, "#ff3c5a", "", true);
+  tarjeta(g, mez(cx + 200, sx, entra(d)), y, w, giro, "#c8102e", "", true);
   g.restore();
   consola(g, cx, cy, esc, 0, { suelo: 1400, pantalla: (g, w, h) => { if (on <= 0) { g.fillStyle = "#06070a"; g.fillRect(0, 0, w, h); return; } g.save(); g.globalAlpha *= on; juego(g, w, h, t); g.restore(); g.save(); g.globalCompositeOperation = "lighter"; g.fillStyle = `rgba(255,255,255,${0.7 * pulso(t, T.play + 0.03, 0.08)})`; g.fillRect(0, 0, w, h); g.restore(); } });
   // la ranura

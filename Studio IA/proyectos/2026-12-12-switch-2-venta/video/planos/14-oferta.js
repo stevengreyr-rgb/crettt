@@ -12,7 +12,7 @@ const { suave, tramo, entra, mez, pulso } = k;
 const T = { ini: f.inicio, off: f.t("off"), plus: f.t("plus"), sur: f.t("surprise"), gift: f.t("gift"), love: f.t("love"), fol: f.t("following"), fin: v.frase(14).inicio };
 export const momentos = { tacha: T.ini + 0.45, cae: T.off + 0.05, caja: T.sur + 0.2, abre: T.gift + 0.05, corazon: T.fol + 0.1 };
 const az = k.azar(44);
-const ESTRELLAS = Array.from({ length: 36 }, () => ({ a: -Math.PI / 2 + (az() - 0.5) * 1.6, v: 500 + az() * 900, r: 6 + az() * 10, c: ["255,216,74", "255,255,255", "0,210,255", "255,90,150"][Math.floor(az() * 4)] }));
+const ESTRELLAS = Array.from({ length: 36 }, () => ({ a: -Math.PI / 2 + (az() - 0.5) * 1.6, v: 500 + az() * 900, r: 6 + az() * 10, c: ["255,216,74", "255,255,255", "255,236,214", "255,59,48"][Math.floor(az() * 4)] }));
 
 function precio(g, x, y, texto, tam, color, al = 1) {
   g.save(); g.globalAlpha *= al; g.font = `800 ${tam}px Figtree`; g.textAlign = "center"; g.textBaseline = "middle"; g.shadowColor = "rgba(0,0,0,0.7)"; g.shadowBlur = 18; g.fillStyle = color; g.fillText(texto, x, y); g.restore();
@@ -29,7 +29,7 @@ export function dibuja(g, t) {
   if (ta > 0) { g.save(); g.strokeStyle = "#ff3b30"; g.lineWidth = 16; g.lineCap = "round"; g.shadowColor = "rgba(255,59,48,0.8)"; g.shadowBlur = 20; g.beginPath(); g.moveTo(250, 655); g.lineTo(mez(250, 830, ta), mez(655, 625, ta)); g.stroke(); g.restore(); }
   // el precio nuevo cae de golpe
   const e2 = entra(tramo(t, T.off - 0.1, T.off + 0.12));
-  if (e2 > 0) { g.save(); g.translate(540, 840); const z = mez(2.2, 1, e2) * (1 + 0.04 * pulso(t, T.love, 0.15)); g.scale(z, z); precio(g, 0, 0, "$374.99", 210, "#7dff8a", Math.min(1, e2 * 2)); g.restore(); k.etiqueta(g, 860, 740, "-25%", "255,59,48", e2, 64); }
+  if (e2 > 0) { g.save(); g.translate(540, 840); const z = mez(2.2, 1, e2) * (1 + 0.04 * pulso(t, T.love, 0.15)); g.scale(z, z); precio(g, 0, 0, "$374.99", 210, "#48d97b", Math.min(1, e2 * 2)); g.restore(); k.etiqueta(g, 860, 740, "-25%", "255,59,48", e2, 64); }
   if (t > T.off) destello(g, 540, 840, 0.6 * pulso(t, T.off + 0.12, 0.15), "140,255,160");
   // la caja de regalo
   const cx = 800, base = 1330;
@@ -41,13 +41,13 @@ export function dibuja(g, t) {
       const d = t - T.gift; for (const s of ESTRELLAS) { const r = s.v * d; const x = cx + Math.cos(s.a) * r, yy = y - 130 + Math.sin(s.a) * r + 500 * d * d; g.save(); g.globalCompositeOperation = "lighter"; g.globalAlpha *= Math.max(0, 1 - d / 1.4); g.fillStyle = `rgb(${s.c})`; g.beginPath(); g.arc(x, yy, s.r, 0, Math.PI * 2); g.fill(); g.restore(); } }
     // la caja
     g.save(); g.translate(cx, y);
-    const bg = g.createLinearGradient(-110, 0, 110, 0); bg.addColorStop(0, "#ff4d7a"); bg.addColorStop(1, "#b0174a");
+    const bg = g.createLinearGradient(-110, 0, 110, 0); bg.addColorStop(0, "#3a3a40"); bg.addColorStop(0.5, "#1c1c20"); bg.addColorStop(1, "#0c0c0e");
     g.fillStyle = bg; k.redondo(g, -110, -200, 220, 200, 14); g.fill();
-    g.fillStyle = "#ffd84a"; g.fillRect(-18, -200, 36, 200);
+    g.fillStyle = "#c8161e"; g.fillRect(-18, -200, 36, 200); g.fillStyle = "rgba(255,255,255,0.18)"; g.fillRect(-18, -200, 8, 200);
     // la tapa (salta al abrir)
     g.save(); g.translate(0, -200 - 90 * abre); g.rotate(-0.5 * abre);
-    g.fillStyle = "#ff5c86"; k.redondo(g, -125, -46, 250, 50, 12); g.fill(); g.fillStyle = "#ffd84a"; g.fillRect(-20, -46, 40, 50);
-    g.strokeStyle = "#ffd84a"; g.lineWidth = 16; g.beginPath(); g.ellipse(-36, -60, 36, 22, -0.4, 0, Math.PI * 1.98); g.stroke(); g.beginPath(); g.ellipse(36, -60, 36, 22, 0.4, 0, Math.PI * 1.98); g.stroke();
+    g.fillStyle = "#2c2c31"; k.redondo(g, -125, -46, 250, 50, 12); g.fill(); g.fillStyle = "rgba(255,240,220,0.14)"; g.fillRect(-125, -46, 250, 6); g.fillStyle = "#c8161e"; g.fillRect(-20, -46, 40, 50);
+    g.strokeStyle = "#d81f27"; g.lineWidth = 16; g.beginPath(); g.ellipse(-36, -60, 36, 22, -0.4, 0, Math.PI * 1.98); g.stroke(); g.beginPath(); g.ellipse(36, -60, 36, 22, 0.4, 0, Math.PI * 1.98); g.stroke();
     g.restore();
     g.fillStyle = "rgba(0,0,0,0.25)"; g.fillRect(-110, -200, 220, 24);
     g.restore();

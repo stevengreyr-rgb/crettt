@@ -3,7 +3,7 @@
 // delante, sobre la madera.
 import * as k from "#kit";
 import { v } from "#voz";
-import { consola, control, juego, mesa, MM } from "../mundo.js";
+import { consola, control, juego, mesa, pared, MM } from "../mundo.js";
 
 export const desde = v.t("on", 2) - 0.02, entrada = "corte";
 const { suave, tramo, entra, mez, pulso } = k;
@@ -11,9 +11,7 @@ const Tst = v.frase(6).t("stand");
 export const momentos = { posa: desde + 0.3, saltan: Tst, caen: Tst + 0.42 };
 
 export function dibuja(g, t) {
-  const fg = g.createLinearGradient(0, 0, 0, 1300); fg.addColorStop(0, "#140c26"); fg.addColorStop(1, "#2a1838");
-  g.fillStyle = fg; g.fillRect(0, 0, 1080, 1300);
-  k.brillo(g, 540, 900, 1400, "blanca", 0.12);
+  pared(g, 1300, t);
   const yM = 1250; mesa(g, yM);
   const u = entra(tramo(t, desde, desde + 0.3));
   const esc = 0.78, alto = 116 * MM * esc;
@@ -23,7 +21,6 @@ export function dibuja(g, t) {
   const sueltos = t > Tst;
   consola(g, 540, cy, esc, 0, { sinL: sueltos, sinR: sueltos, pantalla: (g, w, h) => juego(g, w, h, t) });
   // el soporte, asomando por detrás
-  if (sueltos || true) { g.fillStyle = "#0a0b0e"; g.fillRect(470, yM - 8, 140, 10); }
   // los controles: saltan y caen tumbados delante
   if (sueltos) {
     const d = tramo(t, Tst, Tst + 0.42);
