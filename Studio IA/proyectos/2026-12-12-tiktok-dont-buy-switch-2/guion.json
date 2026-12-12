@@ -1,0 +1,20 @@
+{
+  "titulo": "Don't buy a Switch 2 until you see this",
+  "idioma": "en",
+  "subtitulos": "arriba",
+  "voz": { "id": "pNInz6obpgDQGcFmaJgB" },
+  "frases": [
+    { "texto": "Stop. Don't buy a Nintendo Switch 2 until you see this.", "clave": "Stop", "hook": true, "dicho": "Stop. Don't buy a Nintendo Switch Two until you see this." },
+    { "texto": "Because almost everyone makes the same three mistakes... and the last one hurts the most.", "clave": "three", "hook": true },
+    { "texto": "Mistake number one: paying full price.", "clave": "full" },
+    { "texto": "Same console. Same games. Same box... and some people pay way more for it.", "clave": "more" },
+    { "texto": "Mistake number two is worse: waiting until \"after the holidays.\"", "clave": "waiting" },
+    { "texto": "That's when the deals end... and the shelves are empty.", "clave": "empty" },
+    { "texto": "And mistake number three? Buying it just for you.", "clave": "you" },
+    { "texto": "Because the best part isn't playing alone... it's handing the second Joy-Con to someone on the couch.", "clave": "couch" },
+    { "texto": "Your little brother. Your dad. That friend who swears he'll beat you.", "clave": "beat" },
+    { "texto": "That's the moment you'll remember. Not the price tag.", "clave": "moment" },
+    { "texto": "So don't overpay, don't wait, and don't play alone.", "clave": "alone" },
+    { "texto": "The cheapest one I found is in my bio... and there aren't many left.", "clave": "bio" }
+  ]
+}

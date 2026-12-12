@@ -1,0 +1,18 @@
+{
+  "titulo": "POV: it's 2 AM and you can't sleep",
+  "idioma": "en",
+  "subtitulos": "arriba",
+  "voz": { "id": "bIHbv24MWmeRgasZH58o", "velocidad": 0.92 },
+  "frases": [
+    { "texto": "POV: it's 2 AM, everyone's asleep... and you're not.", "clave": "AM", "hook": true, "dicho": "P O V: it's two A M, everyone's asleep... and you're not." },
+    { "texto": "You can't turn on the TV. The light, the noise... someone's going to wake up.", "clave": "wake", "dicho": "You can't turn on the T V. The light, the noise... someone's going to wake up." },
+    { "texto": "So you grab your PS Portal... and slide back under the blanket.", "clave": "blanket", "dicho": "So you grab your P S Portal... and slide back under the blanket." },
+    { "texto": "Your PS5 is still in the living room... but your game is right here, in your hands.", "clave": "hands", "dicho": "Your P S Five is still in the living room... but your game is right here, in your hands." },
+    { "texto": "Headphones in. Brightness down. Nobody knows.", "clave": "Nobody", "dicho": "[whispers] Headphones in. Brightness down. Nobody knows." },
+    { "texto": "The house is silent. Just you, the glow, and one more mission.", "clave": "mission" },
+    { "texto": "Then another one.", "clave": "another" },
+    { "texto": "Outside, it's cold and dark. In here, you're in another world.", "clave": "world" },
+    { "texto": "This isn't about graphics or specs. It's about having one place that's just yours.", "clave": "yours" },
+    { "texto": "If you need this too... link in my bio.", "clave": "bio" }
+  ]
+}

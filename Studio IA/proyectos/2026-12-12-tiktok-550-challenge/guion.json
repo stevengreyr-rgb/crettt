@@ -1,0 +1,20 @@
+{
+  "titulo": "$550 challenge: Switch 2 AND PS Portal?",
+  "idioma": "en",
+  "subtitulos": "arriba",
+  "voz": { "id": "iP95p4xoKVk53GoZ742B" },
+  "frases": [
+    { "texto": "I have $550. Can I get a Switch 2 AND a PS Portal?", "clave": "$550", "hook": true, "dicho": "I have five hundred fifty dollars. Can I get a Switch Two AND a P S Portal?" },
+    { "texto": "At full price, together, that's almost $700. Impossible... right?", "clave": "$700", "dicho": "At full price, together, that's almost seven hundred. Impossible... right?" },
+    { "texto": "Clock's running. First stop: the Switch 2.", "clave": "Switch", "dicho": "Clock's running. First stop: the Switch Two." },
+    { "texto": "Full price: $500. Here? $375.", "clave": "$375", "dicho": "Full price: five hundred. Here? Three seventy-five." },
+    { "texto": "$175 left. Not enough for a PS Portal... or is it?", "clave": "$175", "dicho": "One seventy-five left. Not enough for a P S Portal... or is it?" },
+    { "texto": "Full price: $200. Here? $169.", "clave": "$169", "dicho": "Full price: two hundred. Here? One sixty-nine." },
+    { "texto": "$6 left. Both consoles. One cart.", "clave": "$6", "dicho": "Six dollars left. Both consoles. One cart." },
+    { "texto": "One for the couch with friends... one for bed when everyone's asleep.", "clave": "couch" },
+    { "texto": "Two consoles for barely more than one at full price.", "clave": "Two" },
+    { "texto": "And the six bucks? Celebration gum.", "clave": "gum" },
+    { "texto": "Prices like this don't last.", "clave": "last" },
+    { "texto": "Everything I picked is in my bio.", "clave": "bio" }
+  ]
+}
