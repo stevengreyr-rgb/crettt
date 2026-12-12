@@ -1,0 +1,17 @@
+{
+  "titulo": "This is your sign: Switch 2 and PS5 Portal",
+  "idioma": "en",
+  "subtitulos": "arriba",
+  "voz": { "id": "nPczCjzI2devNBz1zQrb" },
+  "frases": [
+    { "texto": "If you've been looking for a Switch 2, or any console... this is your sign.", "clave": "sign", "hook": true, "dicho": "If you've been looking for a Switch Two, or any console... this is your sign." },
+    { "texto": "Today, the Nintendo Switch 2 is 25% off.", "clave": "25%", "hook": true, "dicho": "Today, the Nintendo Switch Two is twenty-five percent off." },
+    { "texto": "From $499.99, down to $374.99.", "clave": "$374.99", "dicho": "From four ninety-nine ninety-nine, down to three seventy-four ninety-nine." },
+    { "texto": "Ten times the power, a 120 fps screen, and 4K on your TV.", "clave": "4K", "dicho": "Ten times the power, a one-twenty F P S screen, and four K on your TV." },
+    { "texto": "Team PlayStation? The PS5 Portal just dropped to $169.", "clave": "$169", "dicho": "Team PlayStation? The P S Five Portal just dropped to one sixty-nine." },
+    { "texto": "Your PS5 games, on an 8-inch screen, from any room in the house.", "clave": "room", "dicho": "Your P S Five games, on an eight-inch screen, from any room in the house." },
+    { "texto": "And just for following us, we'll add a surprise gift.", "clave": "gift" },
+    { "texto": "Send this to that friend who keeps saying they'll buy one... and never does.", "clave": "friend" },
+    { "texto": "Tap the link and get yours today.", "clave": "today" }
+  ]
+}
