@@ -1,0 +1,14 @@
+{
+  "titulo": "Switch 2 vs PS Portal: which one would you pick?",
+  "idioma": "en",
+  "subtitulos": "arriba",
+  "voz": { "id": "nPczCjzI2devNBz1zQrb" },
+  "frases": [
+    { "texto": "If you had to choose between the Nintendo Switch 2 and the PS Portal... which one would you pick?", "clave": "pick", "hook": true, "dicho": "If you had to choose between the Nintendo Switch Two and the P S Portal... which one would you pick?" },
+    { "texto": "Keep in mind: on the Switch 2 you can play Mario Kart World at 60 fps... and Metroid Prime 4 at 120.", "clave": "120", "dicho": "Keep in mind: on the Switch Two you can play Mario Kart World at sixty F P S... and Metroid Prime Four at one-twenty." },
+    { "texto": "And on the PS Portal? You can play GTA 6, right from your PS5.", "clave": "GTA", "dicho": "And on the P S Portal? You can play G T A Six, right from your P S Five." },
+    { "texto": "Plus the extras: Joy-Con that work like a mouse... and triggers that push back on every shot.", "clave": "extras" },
+    { "texto": "Right now, they're up to 25% off here.", "clave": "25%", "dicho": "Right now, they're up to twenty-five percent off here." },
+    { "texto": "There are only a few left... so if I were you, I'd check it out fast.", "clave": "fast" }
+  ]
+}
