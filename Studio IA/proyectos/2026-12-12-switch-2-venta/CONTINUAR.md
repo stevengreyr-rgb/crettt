@@ -11,7 +11,7 @@ pida. Al terminar cada paso, márcalo y apunta lo que haya cambiado.
 
 ## Pendiente del creador (borrador v3 con el juego de verdad: revisar/completo juego real (borrador).mp4)
 
-- Visto bueno de «revisar/completo realista v2 (borrador).mp4». Luego: render final con --sobrescribir y nueva portada (las fotos cambiaron el look).
+- Entregado: final v3 (juego de verdad en la pantalla) con portada nueva (portada-1). Pendiente: «otro» creativo que pidió; preguntar cuál.
 - Guion v4: hook con «25% off» ($499.99 → $374.99), regalo sorpresa «just for following us» y cierre «Send this to that friend...». Lo de GTA 6 no se dice (no está anunciado para Switch 2).
 
 - ¿Precio en el video?
