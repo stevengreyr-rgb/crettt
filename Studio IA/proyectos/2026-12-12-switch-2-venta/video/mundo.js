@@ -101,31 +101,149 @@ export function control(g, lado, op = {}) {
   }
 }
 
-// La consola entera, con el centro de su pantalla en (cx, cy), a escala esc (1 → 272 mm × MM px), girada giro.
-// op: pantalla(g, w, h) dibuja lo de dentro (en px de pantalla); sep: cuánto se separan los controles (mm, por lado);
-// sinL / sinR: no dibujar ese control (para dibujarlo suelto); c: la C hundida 0..1; brilloPantalla 0..1.
-export function consola(g, cx, cy, esc = 1, giro = 0, op = {}) {
-  const s = esc * MM;
-  g.save(); g.translate(cx, cy); g.rotate(giro); g.scale(s, s);
-  // sombra larga debajo
-  g.save(); g.shadowColor = "rgba(0,0,0,0.7)"; g.shadowBlur = 30; g.shadowOffsetY = 14;
-  k.redondo(g, -CU.w / 2, -CU.h / 2, CU.w, CU.h, CU.r); g.fillStyle = "#000"; g.fill(); g.restore();
+// La consola, plana, en mm, centrada en (0, 0): cuerpo, pantalla, controles y gatillos.
+function consolaPlana(g, s, op) {
+  const sep = op.sep || 0;
+  // los gatillos L y R, asomando por arriba de cada control
+  for (const lado of [-1, 1]) {
+    if ((lado < 0 && op.sinL) || (lado > 0 && op.sinR)) continue;
+    const x0 = lado < 0 ? -CU.w / 2 - JC.w - sep + 6 : CU.w / 2 + sep + 4;
+    k.redondo(g, x0, -JC.h / 2 - 3.2, JC.w - 10, 8, 3.5);
+    const gg = g.createLinearGradient(0, -JC.h / 2 - 3, 0, -JC.h / 2 + 4); gg.addColorStop(0, "#3a3e47"); gg.addColorStop(1, "#0c0d10");
+    g.fillStyle = gg; g.fill();
+  }
   // el cuerpo
   placa(g, -CU.w / 2, -CU.h / 2, CU.w, CU.h, CU.r, undefined, 2.8);
-  // la pantalla
+  // las rejillas de ventilación del canto de arriba
+  g.fillStyle = "#050607";
+  for (let i = 0; i < 18; i++) k.redondo(g, -40 + i * 4.6, -CU.h / 2 + 1.6, 2.4, 1.6, 0.6), g.fill();
+  // el marco negro brillante alrededor de la pantalla
   const pw = PANT.w, ph = PANT.h, px = -pw / 2, py = -ph / 2;
-  g.save(); k.redondo(g, px, py, pw, ph, 2); g.clip();
+  k.redondo(g, px - 4, py - 4, pw + 8, ph + 8, 5); g.fillStyle = "#07080a"; g.fill();
+  g.save(); k.redondo(g, px - 4, py - 4, pw + 8, ph + 8, 5); g.strokeStyle = "rgba(255,255,255,0.08)"; g.lineWidth = 0.6; g.stroke(); g.restore();
+  // la pantalla
+  g.save(); k.redondo(g, px, py, pw, ph, 1.5); g.clip();
   g.fillStyle = "#000"; g.fillRect(px, py, pw, ph);
   if (op.pantalla) { g.save(); g.translate(px, py); g.scale(1 / s, 1 / s); op.pantalla(g, pw * s, ph * s); g.restore(); }
-  // el reflejo del cristal
-  const rf = g.createLinearGradient(px, py, px + pw * 0.6, py + ph);
-  rf.addColorStop(0, "rgba(255,255,255,0.14)"); rf.addColorStop(0.32, "rgba(255,255,255,0.02)"); rf.addColorStop(0.33, "rgba(255,255,255,0)"); rf.addColorStop(1, "rgba(255,255,255,0.04)");
-  g.fillStyle = rf; g.fillRect(px, py, pw, ph);
+  // viñeta suave del panel
+  const vg = g.createRadialGradient(0, 0, ph * 0.3, 0, 0, pw * 0.62);
+  vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,0,0.35)");
+  g.fillStyle = vg; g.fillRect(px, py, pw, ph);
+  g.restore();
+  // el cristal: cubre marco y pantalla, con un reflejo en diagonal que se mueve con el giro
+  g.save(); k.redondo(g, px - 4, py - 4, pw + 8, ph + 8, 5); g.clip();
+  const off = (op.yaw || 0) * 120 + (op.brilloX || 0);
+  const rf = g.createLinearGradient(px + off, py, px + pw * 0.55 + off, py + ph);
+  rf.addColorStop(0, "rgba(255,255,255,0.16)"); rf.addColorStop(0.28, "rgba(255,255,255,0.05)"); rf.addColorStop(0.3, "rgba(255,255,255,0)");
+  rf.addColorStop(0.62, "rgba(255,255,255,0)"); rf.addColorStop(0.66, "rgba(255,255,255,0.07)"); rf.addColorStop(0.72, "rgba(255,255,255,0)"); rf.addColorStop(1, "rgba(255,255,255,0.02)");
+  g.globalCompositeOperation = "screen"; g.fillStyle = rf; g.fillRect(px - 4, py - 4, pw + 8, ph + 8);
   g.restore();
   // los controles
-  const sep = op.sep || 0;
   if (!op.sinL) { g.save(); g.translate(-CU.w / 2 - JC.w - sep, 0); control(g, "L", op); g.restore(); }
   if (!op.sinR) { g.save(); g.translate(CU.w / 2 + sep, 0); control(g, "R", op); g.restore(); }
+}
+
+// La silueta entera (para el canto, la sombra y los bordes de luz).
+function silueta(g, sep = 0) {
+  const W = CU.w / 2 + JC.w + sep;
+  k.redondo(g, -W, -CU.h / 2, 2 * W, CU.h, JC.r);
+}
+
+// La consola entera, con el centro de su pantalla en (cx, cy), a escala esc (1 → 272 mm × MM px), girada giro (en el
+// plano) y yaw (en 3D, alrededor del eje vertical: de -1,2 a 1,2 rad; enseña el canto). op: pantalla(g, w, h) dibuja lo
+// de dentro (en px de pantalla); sep: cuánto se separan los controles (mm, por lado); sinL / sinR: sin ese control;
+// c: la C hundida 0..1; acentos: { L, R } colores; neon: la fuerza de los bordes de luz (0..1, por defecto 1);
+// suelo: la y en pantalla de un suelo brillante donde se refleja (o nada).
+export function consola(g, cx, cy, esc = 1, giro = 0, op = {}) {
+  const s = esc * MM, yaw = op.yaw || 0, cosY = Math.cos(yaw), neon = op.neon ?? 1;
+  const dibujar = (g, refl) => {
+    g.save(); g.translate(cx, cy); g.rotate(giro);
+    // la perspectiva: más estrecha y el lado lejano un poco más bajo (como si girara de verdad)
+    g.transform(cosY, Math.sin(yaw) * 0.12, 0, 1, 0, 0);
+    g.scale(s, s);
+    // la sombra
+    if (!refl) { g.save(); g.shadowColor = "rgba(0,0,0,0.75)"; g.shadowBlur = 40; g.shadowOffsetY = 22; silueta(g, op.sep); g.fillStyle = "#000"; g.fill(); g.restore(); }
+    // el canto (el grosor, 14 mm), visible en el lado que se aleja
+    if (Math.abs(yaw) > 0.02) {
+      const ancho = 14 * Math.sin(Math.abs(yaw)) / Math.max(0.2, cosY), lado = yaw > 0 ? 1 : -1;
+      const W = CU.w / 2 + JC.w + (op.sep || 0);
+      g.save(); g.beginPath(); g.rect(lado > 0 ? W - JC.r : -W - ancho, -CU.h / 2, JC.r + ancho, CU.h); g.clip();
+      g.save(); g.translate(lado * ancho, 0); silueta(g, op.sep); g.fillStyle = "#08090c"; g.fill(); g.restore();
+      g.restore();
+    }
+    consolaPlana(g, s, op);
+    // los bordes de luz de neón: cian por la izquierda, rojo por la derecha
+    if (neon > 0) {
+      g.save(); silueta(g, op.sep); g.clip(); g.globalCompositeOperation = "lighter";
+      const W = CU.w / 2 + JC.w + (op.sep || 0);
+      const bl = g.createLinearGradient(-W, 0, -W + 9, 0); bl.addColorStop(0, `rgba(0,200,255,${0.5 * neon * (1 - yaw * 0.6)})`); bl.addColorStop(1, "rgba(0,200,255,0)");
+      g.fillStyle = bl; g.fillRect(-W, -CU.h, 9, CU.h * 2);
+      const br = g.createLinearGradient(W, 0, W - 9, 0); br.addColorStop(0, `rgba(255,60,100,${0.5 * neon * (1 + yaw * 0.6)})`); br.addColorStop(1, "rgba(255,60,100,0)");
+      g.fillStyle = br; g.fillRect(W - 9, -CU.h, 9, CU.h * 2);
+      const bt = g.createLinearGradient(0, -CU.h / 2, 0, -CU.h / 2 + 10); bt.addColorStop(0, `rgba(255,255,255,${0.18 * neon})`); bt.addColorStop(1, "rgba(255,255,255,0)");
+      g.fillStyle = bt; g.fillRect(-W, -CU.h / 2, 2 * W, 10);
+      g.restore();
+    }
+    g.restore();
+  };
+  // el reflejo en el suelo
+  if (op.suelo !== undefined) {
+    const yS = op.suelo, alto = (CU.h / 2) * s;
+    g.save();
+    g.translate(0, 2 * yS); g.scale(1, -1);
+    g.globalAlpha *= 0.13 * Math.max(0, 1 - Math.max(0, (yS - (cy + alto))) / 400);
+    dibujar(g, true);
+    g.restore();
+    // se funde hacia abajo
+    const fg = g.createLinearGradient(0, yS, 0, yS + 2 * alto + 200);
+    fg.addColorStop(0, "rgba(6,5,16,0)"); fg.addColorStop(1, "rgba(6,5,16,1)");
+    g.fillStyle = fg; g.fillRect(0, yS, 1080, 2 * alto + 200);
+  }
+  // la luz de la pantalla sobre lo de alrededor
+  if (op.pantalla && neon > 0) k.brillo(g, cx, cy, 760 * esc, "blanca", 0.0);
+  dibujar(g, false);
+}
+
+// Un suelo negro brillante con el horizonte de neón: desde y hacia abajo.
+export function suelo(g, y, t = 0) {
+  const sg = g.createLinearGradient(0, y, 0, 1920);
+  sg.addColorStop(0, "#140d30"); sg.addColorStop(0.25, "#0b0820"); sg.addColorStop(1, "#040309");
+  g.fillStyle = sg; g.fillRect(0, y, 1080, 1920 - y);
+  g.save(); g.globalCompositeOperation = "lighter";
+  const hz = g.createLinearGradient(0, y - 30, 0, y + 30);
+  hz.addColorStop(0, "rgba(140,90,255,0)"); hz.addColorStop(0.5, "rgba(170,120,255,0.35)"); hz.addColorStop(1, "rgba(140,90,255,0)");
+  g.fillStyle = hz; g.fillRect(0, y - 30, 1080, 60);
+  // líneas del suelo que corren hacia nosotros, muy suaves
+  g.strokeStyle = "rgba(120,160,255,0.07)"; g.lineWidth = 2;
+  for (let i = -8; i <= 8; i++) { g.beginPath(); g.moveTo(540 + i * 30, y); g.lineTo(540 + i * 260, 1920); g.stroke(); }
+  g.restore();
+}
+
+// Luces desenfocadas que flotan delante y detrás (profundidad). capa: 0 detrás, 1 delante. dx: lo que se desplazan con la cámara.
+const AZB = k.azar(99);
+const BOKEH = Array.from({ length: 26 }, () => ({ x: AZB() * 1300 - 110, y: AZB() * 2100 - 90, r: 18 + AZB() * 70, c: AZB() < 0.5 ? "0,200,255" : AZB() < 0.6 ? "255,70,120" : "190,140,255", f: AZB() * 6, capa: AZB() < 0.3 ? 1 : 0 }));
+export function bokeh(g, t, capa = 0, dx = 0, dy = 0, al = 1) {
+  g.save(); g.globalCompositeOperation = "lighter";
+  for (const b of BOKEH) {
+    if (b.capa !== capa) continue;
+    const m = capa ? 1.6 : 0.5, x = b.x + dx * m + Math.sin(t * 0.4 + b.f) * 20, y = b.y + dy * m - t * (capa ? 30 : 10) % 2100;
+    const r = b.r * (capa ? 1.5 : 0.8), a = al * (capa ? 0.06 : 0.09) * (0.75 + 0.25 * Math.sin(t * 0.9 + b.f));
+    const gr = g.createRadialGradient(x, y, r * 0.6, x, y, r);
+    gr.addColorStop(0, `rgba(${b.c},${a})`); gr.addColorStop(0.85, `rgba(${b.c},${a * 0.8})`); gr.addColorStop(1, `rgba(${b.c},0)`);
+    g.fillStyle = gr; g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fill();
+  }
+  g.restore();
+}
+
+// Un destello de lente horizontal (anamórfico) en (x, y), fuerza al 0..1.
+export function destello(g, x, y, al, color = "120,220,255") {
+  if (al <= 0.01) return;
+  g.save(); g.globalCompositeOperation = "lighter";
+  const h = g.createLinearGradient(x - 900, 0, x + 900, 0);
+  h.addColorStop(0, `rgba(${color},0)`); h.addColorStop(0.5, `rgba(${color},${0.7 * al})`); h.addColorStop(1, `rgba(${color},0)`);
+  g.fillStyle = h; g.fillRect(x - 900, y - 5, 1800, 10);
+  g.fillStyle = `rgba(255,255,255,${0.5 * al})`; g.fillRect(x - 400, y - 1.5, 800, 3);
+  k.brillo(g, x, y, 420, "blanca", 0.6 * al);
   g.restore();
 }
 

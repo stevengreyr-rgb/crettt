@@ -8,7 +8,7 @@
 //   aleja de golpe; reposa antes del corte en «Its».
 import * as k from "#kit";
 import { v } from "#voz";
-import { consola, fondoNeon, juego } from "../mundo.js";
+import { consola, fondoNeon, juego, suelo, bokeh, destello } from "../mundo.js";
 
 export const desde = 0;
 const { suave, tramo, entra, sale, mez, pulso } = k;
@@ -36,8 +36,9 @@ const GRIETAS = Array.from({ length: 9 }, (_, i) => {
 const CHISPAS = Array.from({ length: 70 }, () => ({ x: az() * 1080, v: 120 + az() * 260, f: az() * 10, r: 2 + az() * 4, c: az() < 0.5 ? "0,210,255" : "255,70,110" }));
 
 // La consola vieja: gris, más pequeña, pantalla apagada, con grietas que crecen (u 0..1).
-function vieja(g, x, y, esc, u) {
+function vieja(g, x, y, esc, u, yaw = 0) {
   consola(g, x, y, esc, 0.05, {
+    yaw, neon: 0.5, suelo: 1360,
     acentos: { L: "#5a5f69", R: "#5a5f69" },
     pantalla: (g, w, h) => {
       const gr = g.createLinearGradient(0, 0, w, h); gr.addColorStop(0, "#22252c"); gr.addColorStop(1, "#0d0f13");
@@ -76,6 +77,9 @@ function diezX(g, t) {
 
 export function dibuja(g, t) {
   fondoNeon(g, t, 0.6 + 0.4 * suave(tramo(t, TEXP, TEXP + 0.6)));
+  suelo(g, 1360, t);
+  const empuje = t * 14;                      // la cámara avanza: las luces de delante pasan más rápido
+  bokeh(g, t, 0, -empuje * 0.3, 0);
   // chispas que suben (después de la explosión)
   const ch = suave(tramo(t, TEXP, TEXP + 0.5));
   if (ch > 0) {
@@ -86,7 +90,7 @@ export function dibuja(g, t) {
   if (t < TEXP) {
     // se nos echa encima y se agrieta
     const u = tramo(t, 0, TEXP);
-    vieja(g, 540, 1050, mez(1.12, 1.5, sale(u) * 0.5 + u * 0.5), suave(tramo(t, 0.15, TEXP)));
+    vieja(g, 540, 1050, mez(1.12, 1.5, sale(u) * 0.5 + u * 0.5), suave(tramo(t, 0.15, TEXP)), mez(0.35, 0, suave(u)));
   } else {
     diezX(g, t);
     // la Switch 2 sale girando
@@ -100,7 +104,8 @@ export function dibuja(g, t) {
     // el juego avanza según su velocidad acumulada (sin guardar nada entre fotogramas)
     const fase = t + 3.5 * Math.max(0, Math.min(t, Tev) - Tand) * 0.5 * suave(tramo(t, Tand, Tev)) + Math.max(0, t - Tev) * 3.5;
     k.brillo(g, 540, y, 900 * esc, "blanca", 0.18 * u);
-    consola(g, 540, y, esc, giro, { pantalla: (g, w, h) => juego(g, w, h, fase, 1) });
+    const yaw = mez(1.25, 0, entra(tramo(t, TEXP, TEXP + 0.9))) + 0.14 * Math.sin((t - TEXP) * 1.1) * u;
+    consola(g, 540, y, esc, giro * 0.5, { yaw, suelo: 1360, pantalla: (g, w, h) => juego(g, w, h, fase, 1) });
     // «graphics»: un barrido de luz cruza la consola y el 10×
     const bar = tramo(t, Tgr - 0.05, Tgr + 0.6);
     if (bar > 0 && bar < 1) {
@@ -138,12 +143,17 @@ export function dibuja(g, t) {
         if (al <= 0) continue;
         g.save(); g.translate(x, yy); g.rotate(p.giro * d); g.scale(1 + d * 0.8, 1 + d * 0.8); g.globalAlpha *= al;
         g.beginPath(); g.moveTo(p.pts[0][0], p.pts[0][1]); for (const q of p.pts.slice(1)) g.lineTo(q[0], q[1]); g.closePath();
-        g.fillStyle = `rgb(${p.tono},${p.tono + 4},${p.tono + 12})`; g.fill();
-        g.strokeStyle = "rgba(160,235,255,0.8)"; g.lineWidth = 3; g.stroke();
+        const gg = g.createLinearGradient(-60, -60, 60, 60);
+        gg.addColorStop(0, `rgba(${p.tono + 90},${p.tono + 110},${p.tono + 140},0.55)`); gg.addColorStop(0.5, `rgba(${p.tono - 30},${p.tono - 26},${p.tono - 10},0.75)`); gg.addColorStop(1, `rgba(10,12,18,0.85)`);
+        g.fillStyle = gg; g.fill();
+        g.strokeStyle = "rgba(190,240,255,0.9)"; g.lineWidth = 2; g.stroke();
         g.restore();
       }
       g.restore();
       k.fogonazo(g, 540, 1050, d, 1500, "150,230,255");
+      destello(g, 540, 1050, Math.exp(-d * 3.2));
     }
   }
+  destello(g, 540, 700, 0.8 * pulso(t, Tten + 0.12, 0.16), "140,230,255");
+  bokeh(g, t, 1, -empuje, 0);
 }
