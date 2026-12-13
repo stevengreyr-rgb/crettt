@@ -1,0 +1,14 @@
+{
+  "titulo": "If you're thinking about buying a PS Portal, know this first",
+  "idioma": "en",
+  "subtitulos": "arriba",
+  "voz": { "id": "CwhRBWXzGAHq8TQ4Fs17", "velocidad": 1.05 },
+  "frases": [
+    { "texto": "If you're thinking about buying a PS Portal... know this first.", "clave": "first", "hook": true, "dicho": "If you're thinking about buying a P S Portal... know this first." },
+    { "texto": "With PlayStation Plus Premium, you get hundreds of games you can stream right on it.", "clave": "hundreds" },
+    { "texto": "Look, you can scroll and check every game the subscription gives you.", "clave": "every" },
+    { "texto": "A lot of you keep asking me: can you play Fortnite? Can you play Roblox?", "clave": "Fortnite" },
+    { "texto": "Yes. Yes, you can, straight from your PS5.", "clave": "Yes", "dicho": "Yes. Yes, you can, straight from your P S five." },
+    { "texto": "We've only got a few left. Link in bio.", "clave": "few" }
+  ]
+}

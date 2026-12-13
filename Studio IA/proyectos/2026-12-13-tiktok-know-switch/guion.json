@@ -1,0 +1,14 @@
+{
+  "titulo": "If you're thinking about buying a Switch 2, know this first",
+  "idioma": "en",
+  "subtitulos": "arriba",
+  "voz": { "id": "N2lVS1w4EtoT3dr4eOWO", "velocidad": 1.05 },
+  "frases": [
+    { "texto": "If you're thinking about buying a Switch 2... know this first.", "clave": "first", "hook": true, "dicho": "If you're thinking about buying a Switch two... know this first." },
+    { "texto": "With Nintendo Switch Online, you get a whole library of classic games included.", "clave": "classic" },
+    { "texto": "Look, you can scroll and check every game it gives you.", "clave": "every" },
+    { "texto": "A lot of you keep asking me: does it play my old Switch games? Can you play Fortnite?", "clave": "old" },
+    { "texto": "Yes. Yes, you can. Your games come with you.", "clave": "Yes" },
+    { "texto": "We've only got a few left. Link in bio.", "clave": "few" }
+  ]
+}

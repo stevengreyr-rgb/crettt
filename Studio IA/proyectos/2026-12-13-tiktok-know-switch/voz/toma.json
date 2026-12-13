@@ -1,0 +1,369 @@
+{
+  "firma": "b5a6d4d14f44",
+  "proveedor": "elevenlabs",
+  "ajustes": {
+    "id": "N2lVS1w4EtoT3dr4eOWO",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1.05
+  },
+  "palabras": [
+    {
+      "texto": "If",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "texto": "you're",
+      "inicio": 0.2,
+      "fin": 0.32
+    },
+    {
+      "texto": "thinking",
+      "inicio": 0.4,
+      "fin": 0.64
+    },
+    {
+      "texto": "about",
+      "inicio": 0.72,
+      "fin": 0.96
+    },
+    {
+      "texto": "buying",
+      "inicio": 1.04,
+      "fin": 1.28
+    },
+    {
+      "texto": "a",
+      "inicio": 1.36,
+      "fin": 1.4
+    },
+    {
+      "texto": "Switch",
+      "inicio": 1.44,
+      "fin": 1.76
+    },
+    {
+      "texto": "two...",
+      "inicio": 1.84,
+      "fin": 2.72
+    },
+    {
+      "texto": "know",
+      "inicio": 2.8,
+      "fin": 2.96
+    },
+    {
+      "texto": "this",
+      "inicio": 3.04,
+      "fin": 3.28
+    },
+    {
+      "texto": "first.",
+      "inicio": 3.36,
+      "fin": 4.08
+    },
+    {
+      "texto": "With",
+      "inicio": 4.32,
+      "fin": 4.48
+    },
+    {
+      "texto": "Nintendo",
+      "inicio": 4.56,
+      "fin": 5.04
+    },
+    {
+      "texto": "Switch",
+      "inicio": 5.12,
+      "fin": 5.36
+    },
+    {
+      "texto": "Online,",
+      "inicio": 5.44,
+      "fin": 6.08
+    },
+    {
+      "texto": "you",
+      "inicio": 6.16,
+      "fin": 6.24
+    },
+    {
+      "texto": "get",
+      "inicio": 6.32,
+      "fin": 6.4
+    },
+    {
+      "texto": "a",
+      "inicio": 6.48,
+      "fin": 6.56
+    },
+    {
+      "texto": "whole",
+      "inicio": 6.64,
+      "fin": 6.88
+    },
+    {
+      "texto": "library",
+      "inicio": 6.96,
+      "fin": 7.52
+    },
+    {
+      "texto": "of",
+      "inicio": 7.6,
+      "fin": 7.68
+    },
+    {
+      "texto": "classic",
+      "inicio": 7.76,
+      "fin": 8.16
+    },
+    {
+      "texto": "games",
+      "inicio": 8.24,
+      "fin": 8.48
+    },
+    {
+      "texto": "included.",
+      "inicio": 8.56,
+      "fin": 9.12
+    },
+    {
+      "texto": "Look,",
+      "inicio": 9.6,
+      "fin": 10.16
+    },
+    {
+      "texto": "you",
+      "inicio": 10.24,
+      "fin": 10.32
+    },
+    {
+      "texto": "can",
+      "inicio": 10.4,
+      "fin": 10.48
+    },
+    {
+      "texto": "scroll",
+      "inicio": 10.56,
+      "fin": 10.88
+    },
+    {
+      "texto": "and",
+      "inicio": 10.96,
+      "fin": 11.04
+    },
+    {
+      "texto": "check",
+      "inicio": 11.12,
+      "fin": 11.36
+    },
+    {
+      "texto": "every",
+      "inicio": 11.44,
+      "fin": 11.68
+    },
+    {
+      "texto": "game",
+      "inicio": 11.76,
+      "fin": 12
+    },
+    {
+      "texto": "it",
+      "inicio": 12.08,
+      "fin": 12.16
+    },
+    {
+      "texto": "gives",
+      "inicio": 12.2,
+      "fin": 12.4
+    },
+    {
+      "texto": "you.",
+      "inicio": 12.48,
+      "fin": 12.72
+    },
+    {
+      "texto": "A",
+      "inicio": 13.2,
+      "fin": 13.24
+    },
+    {
+      "texto": "lot",
+      "inicio": 13.28,
+      "fin": 13.44
+    },
+    {
+      "texto": "of",
+      "inicio": 13.48,
+      "fin": 13.52
+    },
+    {
+      "texto": "you",
+      "inicio": 13.6,
+      "fin": 13.68
+    },
+    {
+      "texto": "keep",
+      "inicio": 13.8,
+      "fin": 13.92
+    },
+    {
+      "texto": "asking",
+      "inicio": 14,
+      "fin": 14.32
+    },
+    {
+      "texto": "me:",
+      "inicio": 14.4,
+      "fin": 14.64
+    },
+    {
+      "texto": "does",
+      "inicio": 15.04,
+      "fin": 15.2
+    },
+    {
+      "texto": "it",
+      "inicio": 15.28,
+      "fin": 15.36
+    },
+    {
+      "texto": "play",
+      "inicio": 15.48,
+      "fin": 15.6
+    },
+    {
+      "texto": "my",
+      "inicio": 15.68,
+      "fin": 15.84
+    },
+    {
+      "texto": "old",
+      "inicio": 15.92,
+      "fin": 16.16
+    },
+    {
+      "texto": "Switch",
+      "inicio": 16.24,
+      "fin": 16.48
+    },
+    {
+      "texto": "games?",
+      "inicio": 16.56,
+      "fin": 17.28
+    },
+    {
+      "texto": "Can",
+      "inicio": 17.36,
+      "fin": 17.44
+    },
+    {
+      "texto": "you",
+      "inicio": 17.48,
+      "fin": 17.52
+    },
+    {
+      "texto": "play",
+      "inicio": 17.6,
+      "fin": 17.76
+    },
+    {
+      "texto": "Fortnite?",
+      "inicio": 17.84,
+      "fin": 18.8
+    },
+    {
+      "texto": "Yes.",
+      "inicio": 18.88,
+      "fin": 19.48
+    },
+    {
+      "texto": "Yes,",
+      "inicio": 19.68,
+      "fin": 19.88
+    },
+    {
+      "texto": "you",
+      "inicio": 19.92,
+      "fin": 20
+    },
+    {
+      "texto": "can.",
+      "inicio": 20.08,
+      "fin": 20.48
+    },
+    {
+      "texto": "Your",
+      "inicio": 20.88,
+      "fin": 21.04
+    },
+    {
+      "texto": "games",
+      "inicio": 21.12,
+      "fin": 21.44
+    },
+    {
+      "texto": "come",
+      "inicio": 21.52,
+      "fin": 21.76
+    },
+    {
+      "texto": "with",
+      "inicio": 21.84,
+      "fin": 22.08
+    },
+    {
+      "texto": "you.",
+      "inicio": 22.16,
+      "fin": 22.72
+    },
+    {
+      "texto": "We've",
+      "inicio": 22.76,
+      "fin": 22.88
+    },
+    {
+      "texto": "only",
+      "inicio": 23,
+      "fin": 23.12
+    },
+    {
+      "texto": "got",
+      "inicio": 23.2,
+      "fin": 23.28
+    },
+    {
+      "texto": "a",
+      "inicio": 23.32,
+      "fin": 23.36
+    },
+    {
+      "texto": "few",
+      "inicio": 23.44,
+      "fin": 23.6
+    },
+    {
+      "texto": "left.",
+      "inicio": 23.68,
+      "fin": 24.08
+    },
+    {
+      "texto": "Link",
+      "inicio": 24.4,
+      "fin": 24.56
+    },
+    {
+      "texto": "in",
+      "inicio": 24.64,
+      "fin": 24.72
+    },
+    {
+      "texto": "bio.",
+      "inicio": 24.92,
+      "fin": 25.44
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "firma": "fa1d0c0cebdc",
+  "proveedor": "elevenlabs",
+  "ajustes": {
+    "id": "CwhRBWXzGAHq8TQ4Fs17",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1.05
+  },
+  "palabras": [
+    {
+      "texto": "If",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "texto": "you're",
+      "inicio": 0.2,
+      "fin": 0.32
+    },
+    {
+      "texto": "thinking",
+      "inicio": 0.48,
+      "fin": 0.64
+    },
+    {
+      "texto": "about",
+      "inicio": 0.8,
+      "fin": 0.96
+    },
+    {
+      "texto": "buying",
+      "inicio": 1.04,
+      "fin": 1.2
+    },
+    {
+      "texto": "a",
+      "inicio": 1.28,
+      "fin": 1.36
+    },
+    {
+      "texto": "P",
+      "inicio": 1.44,
+      "fin": 1.52
+    },
+    {
+      "texto": "S",
+      "inicio": 1.6,
+      "fin": 1.76
+    },
+    {
+      "texto": "Portal...",
+      "inicio": 2,
+      "fin": 2.64
+    },
+    {
+      "texto": "know",
+      "inicio": 2.72,
+      "fin": 2.88
+    },
+    {
+      "texto": "this",
+      "inicio": 2.96,
+      "fin": 3.2
+    },
+    {
+      "texto": "first.",
+      "inicio": 3.4,
+      "fin": 4.08
+    },
+    {
+      "texto": "With",
+      "inicio": 4.16,
+      "fin": 4.24
+    },
+    {
+      "texto": "PlayStation",
+      "inicio": 4.32,
+      "fin": 4.88
+    },
+    {
+      "texto": "Plus",
+      "inicio": 4.96,
+      "fin": 5.12
+    },
+    {
+      "texto": "Premium,",
+      "inicio": 5.28,
+      "fin": 5.92
+    },
+    {
+      "texto": "you",
+      "inicio": 6,
+      "fin": 6.08
+    },
+    {
+      "texto": "get",
+      "inicio": 6.2,
+      "fin": 6.32
+    },
+    {
+      "texto": "hundreds",
+      "inicio": 6.4,
+      "fin": 6.72
+    },
+    {
+      "texto": "of",
+      "inicio": 6.8,
+      "fin": 6.88
+    },
+    {
+      "texto": "games",
+      "inicio": 6.96,
+      "fin": 7.2
+    },
+    {
+      "texto": "you",
+      "inicio": 7.28,
+      "fin": 7.36
+    },
+    {
+      "texto": "can",
+      "inicio": 7.44,
+      "fin": 7.52
+    },
+    {
+      "texto": "stream",
+      "inicio": 7.72,
+      "fin": 7.92
+    },
+    {
+      "texto": "right",
+      "inicio": 8.08,
+      "fin": 8.24
+    },
+    {
+      "texto": "on",
+      "inicio": 8.32,
+      "fin": 8.4
+    },
+    {
+      "texto": "it.",
+      "inicio": 8.48,
+      "fin": 9.04
+    },
+    {
+      "texto": "Look,",
+      "inicio": 9.12,
+      "fin": 9.6
+    },
+    {
+      "texto": "you",
+      "inicio": 9.64,
+      "fin": 9.68
+    },
+    {
+      "texto": "can",
+      "inicio": 9.76,
+      "fin": 9.92
+    },
+    {
+      "texto": "scroll",
+      "inicio": 10.12,
+      "fin": 10.32
+    },
+    {
+      "texto": "and",
+      "inicio": 10.4,
+      "fin": 10.48
+    },
+    {
+      "texto": "check",
+      "inicio": 10.64,
+      "fin": 10.8
+    },
+    {
+      "texto": "every",
+      "inicio": 10.88,
+      "fin": 11.2
+    },
+    {
+      "texto": "game",
+      "inicio": 11.32,
+      "fin": 11.44
+    },
+    {
+      "texto": "the",
+      "inicio": 11.52,
+      "fin": 11.6
+    },
+    {
+      "texto": "subscription",
+      "inicio": 11.88,
+      "fin": 12.16
+    },
+    {
+      "texto": "gives",
+      "inicio": 12.24,
+      "fin": 12.4
+    },
+    {
+      "texto": "you.",
+      "inicio": 12.48,
+      "fin": 13.04
+    },
+    {
+      "texto": "A",
+      "inicio": 13.12,
+      "fin": 13.2
+    },
+    {
+      "texto": "lot",
+      "inicio": 13.28,
+      "fin": 13.36
+    },
+    {
+      "texto": "of",
+      "inicio": 13.4,
+      "fin": 13.44
+    },
+    {
+      "texto": "you",
+      "inicio": 13.52,
+      "fin": 13.6
+    },
+    {
+      "texto": "keep",
+      "inicio": 13.68,
+      "fin": 13.76
+    },
+    {
+      "texto": "asking",
+      "inicio": 13.84,
+      "fin": 14.16
+    },
+    {
+      "texto": "me:",
+      "inicio": 14.24,
+      "fin": 14.72
+    },
+    {
+      "texto": "can",
+      "inicio": 14.8,
+      "fin": 14.88
+    },
+    {
+      "texto": "you",
+      "inicio": 14.92,
+      "fin": 14.96
+    },
+    {
+      "texto": "play",
+      "inicio": 15.04,
+      "fin": 15.12
+    },
+    {
+      "texto": "Fortnite?",
+      "inicio": 15.28,
+      "fin": 16
+    },
+    {
+      "texto": "Can",
+      "inicio": 16.08,
+      "fin": 16.16
+    },
+    {
+      "texto": "you",
+      "inicio": 16.2,
+      "fin": 16.24
+    },
+    {
+      "texto": "play",
+      "inicio": 16.32,
+      "fin": 16.4
+    },
+    {
+      "texto": "Roblox?",
+      "inicio": 16.56,
+      "fin": 17.52
+    },
+    {
+      "texto": "Yes.",
+      "inicio": 17.6,
+      "fin": 18.32
+    },
+    {
+      "texto": "Yes,",
+      "inicio": 18.44,
+      "fin": 18.6
+    },
+    {
+      "texto": "you",
+      "inicio": 18.64,
+      "fin": 18.72
+    },
+    {
+      "texto": "can,",
+      "inicio": 18.8,
+      "fin": 19.36
+    },
+    {
+      "texto": "straight",
+      "inicio": 19.44,
+      "fin": 19.76
+    },
+    {
+      "texto": "from",
+      "inicio": 19.84,
+      "fin": 19.92
+    },
+    {
+      "texto": "your",
+      "inicio": 20,
+      "fin": 20.08
+    },
+    {
+      "texto": "P",
+      "inicio": 20.16,
+      "fin": 20.24
+    },
+    {
+      "texto": "S",
+      "inicio": 20.32,
+      "fin": 20.4
+    },
+    {
+      "texto": "five.",
+      "inicio": 20.48,
+      "fin": 21.2
+    },
+    {
+      "texto": "We've",
+      "inicio": 21.24,
+      "fin": 21.36
+    },
+    {
+      "texto": "only",
+      "inicio": 21.48,
+      "fin": 21.6
+    },
+    {
+      "texto": "got",
+      "inicio": 21.64,
+      "fin": 21.68
+    },
+    {
+      "texto": "a",
+      "inicio": 21.84,
+      "fin": 21.893
+    },
+    {
+      "texto": "few",
+      "inicio": 21.947,
+      "fin": 22
+    },
+    {
+      "texto": "left.",
+      "inicio": 22.08,
+      "fin": 22.72
+    },
+    {
+      "texto": "Link",
+      "inicio": 22.8,
+      "fin": 22.96
+    },
+    {
+      "texto": "in",
+      "inicio": 23,
+      "fin": 23.04
+    },
+    {
+      "texto": "bio.",
+      "inicio": 23.12,
+      "fin": 23.84
+    }
+  ]
+}
