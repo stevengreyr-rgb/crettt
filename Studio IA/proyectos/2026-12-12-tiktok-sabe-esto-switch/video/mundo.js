@@ -284,25 +284,25 @@ export function cursor(g, x, y, s = 1, clic = 0) {
 
 // Un PS5 estilizado en 3D (alas blancas y núcleo negro), base en (x, ybase), alto H. tachado 0..1 lo cruza en rojo.
 export function ps5(g, x, ybase, H, op = {}) {
-  const W = H * 0.42, y0 = ybase - H;
+  const W = H * 0.62, y0 = ybase - H;
   g.save();
   g.shadowColor = "rgba(0,0,0,0.6)"; g.shadowBlur = 40; g.shadowOffsetY = 20;
   // el núcleo negro
   const ng = g.createLinearGradient(x - W * 0.2, 0, x + W * 0.2, 0); ng.addColorStop(0, "#08080c"); ng.addColorStop(0.5, "#2a2a34"); ng.addColorStop(1, "#08080c");
-  g.fillStyle = ng; k.redondo(g, x - W * 0.17, y0 + H * 0.04, W * 0.34, H * 0.94, 16); g.fill();
+  g.fillStyle = ng; k.redondo(g, x - W * 0.2, y0 + H * 0.03, W * 0.4, H * 0.95, 18); g.fill();
   g.shadowBlur = 0; g.shadowOffsetY = 0;
   // las dos alas curvas
   for (const s of [-1, 1]) {
     const wg = g.createLinearGradient(x + s * W * 0.15, 0, x + s * W * 0.5, 0);
     wg.addColorStop(0, s < 0 ? "#ffffff" : "#f0f0f6"); wg.addColorStop(1, s < 0 ? "#b8b8c8" : "#d0d0dc");
     g.fillStyle = wg; g.beginPath();
-    g.moveTo(x + s * W * 0.16, y0); g.bezierCurveTo(x + s * W * 0.62, y0 + H * 0.12, x + s * W * 0.42, y0 + H * 0.5, x + s * W * 0.52, ybase - H * 0.02);
-    g.lineTo(x + s * W * 0.16, ybase - H * 0.06); g.closePath(); g.fill();
+    g.moveTo(x + s * W * 0.2, y0); g.bezierCurveTo(x + s * W * 0.6, y0 + H * 0.1, x + s * W * 0.4, y0 + H * 0.5, x + s * W * 0.5, ybase - H * 0.02);
+    g.lineTo(x + s * W * 0.2, ybase - H * 0.07); g.bezierCurveTo(x + s * W * 0.26, y0 + H * 0.5, x + s * W * 0.3, y0 + H * 0.2, x + s * W * 0.2, y0); g.closePath(); g.fill();
     g.fillStyle = "rgba(255,255,255,0.6)"; g.beginPath(); g.moveTo(x + s * W * 0.2, y0 + H * 0.05); g.bezierCurveTo(x + s * W * 0.4, y0 + H * 0.12, x + s * W * 0.3, y0 + H * 0.4, x + s * W * 0.24, ybase - H * 0.1); g.lineTo(x + s * W * 0.2, ybase - H * 0.1); g.fill();
   }
   // la luz azul del canto
   g.save(); g.globalCompositeOperation = "lighter"; g.strokeStyle = "rgba(60,140,255,0.9)"; g.lineWidth = 5; g.shadowColor = "#3a8cff"; g.shadowBlur = 20;
-  for (const s of [-1, 1]) { g.beginPath(); g.moveTo(x + s * W * 0.16, y0 + H * 0.02); g.lineTo(x + s * W * 0.16, ybase - H * 0.06); g.stroke(); }
+  for (const s of [-1, 1]) { g.beginPath(); g.moveTo(x + s * W * 0.2, y0 + H * 0.02); g.bezierCurveTo(x + s * W * 0.3, y0 + H * 0.2, x + s * W * 0.26, y0 + H * 0.5, x + s * W * 0.2, ybase - H * 0.07); g.stroke(); }
   g.restore();
   if (op.tachado > 0) {
     const u = op.tachado; g.strokeStyle = "#ff2a3a"; g.lineWidth = 26; g.lineCap = "round"; g.shadowColor = "#ff2a3a"; g.shadowBlur = 30;
