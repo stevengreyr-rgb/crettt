@@ -125,12 +125,12 @@ CSS5 = '''
 .fine{position:absolute;left:70px;right:70px;top:1612px;text-align:center;font:600 21px/1.3 Rubik;opacity:.85}
 '''
 BODY5 = '''<div class="photo"></div><div class="dots" style="opacity:.5"></div>
-<div class="top"><span class="logo">sevencrush</span><span class="lvl">PLAYER 1: YOU</span></div>
+<div class="top" style="justify-content:flex-end"><span class="lvl">PLAYER 1: YOU</span></div>
 <div class="live"><i></i>PLAYING NOW</div>
 <div class="sticker"><span><small>SAVE</small><b>15%</b>NOW</span></div>
-<div class="eyebrow"><span>SOMEONE TOOK THE TV?</span></div>
-<h1>Keep playing.<br><span>From the couch.</span></h1>
-<div class="sub">Your PS5 games, in your hands. Any room in the house.</div>
+<div class="eyebrow"><span>THEY TOOK YOUR TV AGAIN?</span></div>
+<h1>Your game<br><span>doesn't stop.</span></h1>
+<div class="sub">Play your PS5 from the couch, your bed, anywhere at home.</div>
 <div class="card"><div><small>PS5 PORTAL</small><b>$169</b><s>$199</s></div><div class="r">15% off<br><em>right now</em></div></div>
 <div class="fine">Requires a PS5 console and a Wi-Fi connection.</div>'''
 

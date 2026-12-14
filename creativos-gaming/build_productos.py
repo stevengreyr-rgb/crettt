@@ -29,13 +29,13 @@ IMG = {k: trim(v) for k, v in {
 # Prices from the store (Shopify, Dec 2026): price / compare-at
 VARIANTS = [
     dict(id="01_budget", bg="#E4002B", deep="#8E0019", accent="#FFD400", fg="#fff", ink="#1E1E1E",
-         level="SAVE MODE: ON", eyebrow="TOO BROKE FOR A SWITCH 2?",
-         headline='Not at<br><span>$374.99.</span>',
-         sub="That's $125 off. Same console.",
+         level="SAVE MODE: ON", eyebrow="YOU SAID YOU COULDN'T AFFORD IT.",
+         headline='Now<br>you <span>can.</span>',
+         sub="Your Switch 2 for $374.99. You keep $125.",
          hero="angled", name="Nintendo Switch 2", now="$374.99", was="$499.99"),
     dict(id="02_always_wanted", bg="#00A6E8", deep="#00628C", accent="#FFE14D", fg="#fff", ink="#0F1E3A",
-         level="ACHIEVEMENT UNLOCKED", eyebrow="STILL WATCHING UNBOXING VIDEOS?",
-         headline='Unbox<br>your <span>own.</span>',
+         level="ACHIEVEMENT UNLOCKED", eyebrow="YOU'VE WATCHED EVERY UNBOXING.",
+         headline='Now unbox<br><span>yours.</span>',
          sub="You've waited long enough. 25% off.",
          hero="dock", name="Nintendo Switch 2", now="$374.99", was="$499.99"),
     dict(id="03_squad", bg="#FF5A47", deep="#A8291B", accent="#FFE14D", fg="#fff", ink="#1E1E1E",
