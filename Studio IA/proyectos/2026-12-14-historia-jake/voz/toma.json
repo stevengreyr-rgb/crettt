@@ -1,0 +1,659 @@
+{
+  "firma": "2a5a24bdbc8f",
+  "proveedor": "elevenlabs",
+  "ajustes": {
+    "id": "29vD33N1CtxCmqQRPOHJ",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.3,
+    "similitud": 0.7,
+    "estilo": 0.65,
+    "velocidad": 1.15
+  },
+  "palabras": [
+    {
+      "texto": "This",
+      "inicio": 0,
+      "fin": 0.24
+    },
+    {
+      "texto": "kid",
+      "inicio": 0.32,
+      "fin": 0.48
+    },
+    {
+      "texto": "saved",
+      "inicio": 0.56,
+      "fin": 0.88
+    },
+    {
+      "texto": "for",
+      "inicio": 0.96,
+      "fin": 1.28
+    },
+    {
+      "texto": "EIGHT",
+      "inicio": 1.32,
+      "fin": 1.52
+    },
+    {
+      "texto": "months...",
+      "inicio": 1.68,
+      "fin": 2.56
+    },
+    {
+      "texto": "and",
+      "inicio": 2.68,
+      "fin": 2.8
+    },
+    {
+      "texto": "almost",
+      "inicio": 2.88,
+      "fin": 3.28
+    },
+    {
+      "texto": "lost",
+      "inicio": 3.36,
+      "fin": 3.68
+    },
+    {
+      "texto": "everything.",
+      "inicio": 3.84,
+      "fin": 4.56
+    },
+    {
+      "texto": "Meet",
+      "inicio": 5.28,
+      "fin": 5.44
+    },
+    {
+      "texto": "Jake.",
+      "inicio": 5.52,
+      "fin": 5.92
+    },
+    {
+      "texto": "Twelve",
+      "inicio": 6.24,
+      "fin": 6.48
+    },
+    {
+      "texto": "years",
+      "inicio": 6.56,
+      "fin": 6.8
+    },
+    {
+      "texto": "old.",
+      "inicio": 6.88,
+      "fin": 7.32
+    },
+    {
+      "texto": "One",
+      "inicio": 7.52,
+      "fin": 7.68
+    },
+    {
+      "texto": "dream:",
+      "inicio": 7.76,
+      "fin": 8.48
+    },
+    {
+      "texto": "a",
+      "inicio": 8.52,
+      "fin": 8.56
+    },
+    {
+      "texto": "Switch",
+      "inicio": 8.72,
+      "fin": 9.04
+    },
+    {
+      "texto": "two.",
+      "inicio": 9.12,
+      "fin": 9.68
+    },
+    {
+      "texto": "He",
+      "inicio": 9.92,
+      "fin": 10
+    },
+    {
+      "texto": "mowed",
+      "inicio": 10.08,
+      "fin": 10.32
+    },
+    {
+      "texto": "lawns.",
+      "inicio": 10.44,
+      "fin": 10.96
+    },
+    {
+      "texto": "Every",
+      "inicio": 11.12,
+      "fin": 11.44
+    },
+    {
+      "texto": "weekend.",
+      "inicio": 11.52,
+      "fin": 12.12
+    },
+    {
+      "texto": "Rain",
+      "inicio": 12.24,
+      "fin": 12.56
+    },
+    {
+      "texto": "or",
+      "inicio": 12.64,
+      "fin": 12.8
+    },
+    {
+      "texto": "shine.",
+      "inicio": 12.88,
+      "fin": 13.48
+    },
+    {
+      "texto": "He",
+      "inicio": 13.68,
+      "fin": 13.76
+    },
+    {
+      "texto": "sold",
+      "inicio": 13.84,
+      "fin": 14
+    },
+    {
+      "texto": "his",
+      "inicio": 14.08,
+      "fin": 14.16
+    },
+    {
+      "texto": "old",
+      "inicio": 14.24,
+      "fin": 14.32
+    },
+    {
+      "texto": "games.",
+      "inicio": 14.4,
+      "fin": 15
+    },
+    {
+      "texto": "His",
+      "inicio": 15.12,
+      "fin": 15.28
+    },
+    {
+      "texto": "bike.",
+      "inicio": 15.36,
+      "fin": 15.76
+    },
+    {
+      "texto": "Even",
+      "inicio": 16,
+      "fin": 16.24
+    },
+    {
+      "texto": "his",
+      "inicio": 16.32,
+      "fin": 16.4
+    },
+    {
+      "texto": "birthday",
+      "inicio": 16.48,
+      "fin": 16.88
+    },
+    {
+      "texto": "money.",
+      "inicio": 16.96,
+      "fin": 17.28
+    },
+    {
+      "texto": "Month",
+      "inicio": 17.76,
+      "fin": 18
+    },
+    {
+      "texto": "one...",
+      "inicio": 18.16,
+      "fin": 18.8
+    },
+    {
+      "texto": "month",
+      "inicio": 18.92,
+      "fin": 19.04
+    },
+    {
+      "texto": "four...",
+      "inicio": 19.2,
+      "fin": 20
+    },
+    {
+      "texto": "month",
+      "inicio": 20.12,
+      "fin": 20.24
+    },
+    {
+      "texto": "EIGHT.",
+      "inicio": 20.4,
+      "fin": 20.8
+    },
+    {
+      "texto": "The",
+      "inicio": 21.12,
+      "fin": 21.2
+    },
+    {
+      "texto": "jar",
+      "inicio": 21.36,
+      "fin": 21.6
+    },
+    {
+      "texto": "was",
+      "inicio": 21.68,
+      "fin": 21.84
+    },
+    {
+      "texto": "finally",
+      "inicio": 22,
+      "fin": 22.4
+    },
+    {
+      "texto": "full!",
+      "inicio": 22.56,
+      "fin": 22.96
+    },
+    {
+      "texto": "He",
+      "inicio": 23.28,
+      "fin": 23.36
+    },
+    {
+      "texto": "ran",
+      "inicio": 23.52,
+      "fin": 23.68
+    },
+    {
+      "texto": "to",
+      "inicio": 23.76,
+      "fin": 23.8
+    },
+    {
+      "texto": "the",
+      "inicio": 23.84,
+      "fin": 23.92
+    },
+    {
+      "texto": "store...",
+      "inicio": 24,
+      "fin": 24.8
+    },
+    {
+      "texto": "SOLD",
+      "inicio": 24.84,
+      "fin": 25.12
+    },
+    {
+      "texto": "OUT.",
+      "inicio": 25.2,
+      "fin": 25.84
+    },
+    {
+      "texto": "And",
+      "inicio": 25.88,
+      "fin": 25.92
+    },
+    {
+      "texto": "when",
+      "inicio": 26,
+      "fin": 26.08
+    },
+    {
+      "texto": "they",
+      "inicio": 26.16,
+      "fin": 26.24
+    },
+    {
+      "texto": "came",
+      "inicio": 26.36,
+      "fin": 26.48
+    },
+    {
+      "texto": "back...",
+      "inicio": 26.64,
+      "fin": 27.12
+    },
+    {
+      "texto": "the",
+      "inicio": 27.2,
+      "fin": 27.28
+    },
+    {
+      "texto": "price",
+      "inicio": 27.44,
+      "fin": 27.6
+    },
+    {
+      "texto": "went",
+      "inicio": 27.68,
+      "fin": 27.92
+    },
+    {
+      "texto": "UP.",
+      "inicio": 28,
+      "fin": 28.4
+    },
+    {
+      "texto": "He",
+      "inicio": 28.64,
+      "fin": 28.8
+    },
+    {
+      "texto": "wasn't",
+      "inicio": 28.88,
+      "fin": 29.08
+    },
+    {
+      "texto": "even",
+      "inicio": 29.12,
+      "fin": 29.28
+    },
+    {
+      "texto": "close.",
+      "inicio": 29.44,
+      "fin": 30
+    },
+    {
+      "texto": "He",
+      "inicio": 30.4,
+      "fin": 30.48
+    },
+    {
+      "texto": "almost",
+      "inicio": 30.64,
+      "fin": 31.12
+    },
+    {
+      "texto": "gave",
+      "inicio": 31.2,
+      "fin": 31.36
+    },
+    {
+      "texto": "up.",
+      "inicio": 31.44,
+      "fin": 31.92
+    },
+    {
+      "texto": "Then",
+      "inicio": 32.16,
+      "fin": 32.4
+    },
+    {
+      "texto": "his",
+      "inicio": 32.56,
+      "fin": 32.72
+    },
+    {
+      "texto": "mom",
+      "inicio": 32.8,
+      "fin": 33.04
+    },
+    {
+      "texto": "showed",
+      "inicio": 33.12,
+      "fin": 33.24
+    },
+    {
+      "texto": "him",
+      "inicio": 33.28,
+      "fin": 33.44
+    },
+    {
+      "texto": "one",
+      "inicio": 33.52,
+      "fin": 33.68
+    },
+    {
+      "texto": "website.",
+      "inicio": 33.76,
+      "fin": 34.64
+    },
+    {
+      "texto": "Seven",
+      "inicio": 34.72,
+      "fin": 34.96
+    },
+    {
+      "texto": "Crush",
+      "inicio": 35.04,
+      "fin": 35.36
+    },
+    {
+      "texto": "dot",
+      "inicio": 35.44,
+      "fin": 35.52
+    },
+    {
+      "texto": "com.",
+      "inicio": 35.6,
+      "fin": 36.12
+    },
+    {
+      "texto": "Up",
+      "inicio": 36.24,
+      "fin": 36.32
+    },
+    {
+      "texto": "to",
+      "inicio": 36.4,
+      "fin": 36.56
+    },
+    {
+      "texto": "twenty-five",
+      "inicio": 36.64,
+      "fin": 37.12
+    },
+    {
+      "texto": "percent",
+      "inicio": 37.2,
+      "fin": 37.52
+    },
+    {
+      "texto": "off.",
+      "inicio": 37.6,
+      "fin": 38.08
+    },
+    {
+      "texto": "In",
+      "inicio": 38.16,
+      "fin": 38.24
+    },
+    {
+      "texto": "stock.",
+      "inicio": 38.32,
+      "fin": 38.96
+    },
+    {
+      "texto": "He",
+      "inicio": 39.12,
+      "fin": 39.28
+    },
+    {
+      "texto": "had",
+      "inicio": 39.36,
+      "fin": 39.44
+    },
+    {
+      "texto": "enough...",
+      "inicio": 39.52,
+      "fin": 40.16
+    },
+    {
+      "texto": "AND",
+      "inicio": 40.2,
+      "fin": 40.24
+    },
+    {
+      "texto": "got",
+      "inicio": 40.32,
+      "fin": 40.56
+    },
+    {
+      "texto": "fifteen",
+      "inicio": 40.64,
+      "fin": 41.04
+    },
+    {
+      "texto": "percent",
+      "inicio": 41.12,
+      "fin": 41.52
+    },
+    {
+      "texto": "more",
+      "inicio": 41.6,
+      "fin": 41.84
+    },
+    {
+      "texto": "off",
+      "inicio": 41.92,
+      "fin": 42.08
+    },
+    {
+      "texto": "with",
+      "inicio": 42.2,
+      "fin": 42.32
+    },
+    {
+      "texto": "two",
+      "inicio": 42.4,
+      "fin": 42.48
+    },
+    {
+      "texto": "accessories!",
+      "inicio": 42.56,
+      "fin": 43.36
+    },
+    {
+      "texto": "Jake",
+      "inicio": 43.76,
+      "fin": 43.92
+    },
+    {
+      "texto": "didn't",
+      "inicio": 44,
+      "fin": 44.24
+    },
+    {
+      "texto": "lose",
+      "inicio": 44.32,
+      "fin": 44.56
+    },
+    {
+      "texto": "eight",
+      "inicio": 44.72,
+      "fin": 44.88
+    },
+    {
+      "texto": "months.",
+      "inicio": 44.96,
+      "fin": 45.48
+    },
+    {
+      "texto": "He",
+      "inicio": 45.6,
+      "fin": 45.76
+    },
+    {
+      "texto": "won",
+      "inicio": 45.92,
+      "fin": 46.16
+    },
+    {
+      "texto": "them.",
+      "inicio": 46.28,
+      "fin": 46.6
+    },
+    {
+      "texto": "Saving",
+      "inicio": 46.8,
+      "fin": 47.12
+    },
+    {
+      "texto": "for",
+      "inicio": 47.2,
+      "fin": 47.28
+    },
+    {
+      "texto": "one",
+      "inicio": 47.36,
+      "fin": 47.44
+    },
+    {
+      "texto": "too?",
+      "inicio": 47.52,
+      "fin": 47.92
+    },
+    {
+      "texto": "It's",
+      "inicio": 48.08,
+      "fin": 48.2
+    },
+    {
+      "texto": "on",
+      "inicio": 48.24,
+      "fin": 48.32
+    },
+    {
+      "texto": "sale",
+      "inicio": 48.48,
+      "fin": 48.64
+    },
+    {
+      "texto": "right",
+      "inicio": 48.8,
+      "fin": 48.96
+    },
+    {
+      "texto": "now.",
+      "inicio": 49.04,
+      "fin": 49.6
+    },
+    {
+      "texto": "Seven",
+      "inicio": 49.68,
+      "fin": 49.84
+    },
+    {
+      "texto": "Crush",
+      "inicio": 50,
+      "fin": 50.24
+    },
+    {
+      "texto": "dot",
+      "inicio": 50.32,
+      "fin": 50.4
+    },
+    {
+      "texto": "com,",
+      "inicio": 50.56,
+      "fin": 51.04
+    },
+    {
+      "texto": "link",
+      "inicio": 51.12,
+      "fin": 51.28
+    },
+    {
+      "texto": "in",
+      "inicio": 51.36,
+      "fin": 51.44
+    },
+    {
+      "texto": "bio.",
+      "inicio": 51.6,
+      "fin": 52.08
+    },
+    {
+      "texto": "Hurry!",
+      "inicio": 52.187,
+      "fin": 52.72
+    }
+  ]
+}

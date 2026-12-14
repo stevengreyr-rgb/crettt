@@ -1,0 +1,953 @@
+{
+  "firma": "2a5a24bdbc8f",
+  "duracion": 53.52,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "This kid saved for EIGHT months... and almost lost everything.",
+      "clave": "EIGHT",
+      "inicio": 0,
+      "fin": 4.56
+    },
+    {
+      "n": 2,
+      "texto": "Meet Jake. Twelve years old. One dream: a Switch 2.",
+      "clave": "dream",
+      "inicio": 5.28,
+      "fin": 9.68
+    },
+    {
+      "n": 3,
+      "texto": "He mowed lawns. Every weekend. Rain or shine.",
+      "clave": "lawns",
+      "inicio": 9.92,
+      "fin": 13.48
+    },
+    {
+      "n": 4,
+      "texto": "He sold his old games. His bike. Even his birthday money.",
+      "clave": "bike",
+      "inicio": 13.68,
+      "fin": 17.28
+    },
+    {
+      "n": 5,
+      "texto": "Month one... month four... month EIGHT. The jar was finally full!",
+      "clave": "full",
+      "inicio": 17.76,
+      "fin": 22.96
+    },
+    {
+      "n": 6,
+      "texto": "He ran to the store...",
+      "clave": "store",
+      "inicio": 23.28,
+      "fin": 24.8
+    },
+    {
+      "n": 7,
+      "texto": "SOLD OUT.",
+      "clave": "SOLD",
+      "inicio": 24.84,
+      "fin": 25.84
+    },
+    {
+      "n": 8,
+      "texto": "And when they came back... the price went UP.",
+      "clave": "UP",
+      "inicio": 25.88,
+      "fin": 28.4
+    },
+    {
+      "n": 9,
+      "texto": "He wasn't even close. He almost gave up.",
+      "clave": "gave",
+      "inicio": 28.64,
+      "fin": 31.92
+    },
+    {
+      "n": 10,
+      "texto": "Then his mom showed him one website.",
+      "clave": "website",
+      "inicio": 32.16,
+      "fin": 34.64
+    },
+    {
+      "n": 11,
+      "texto": "SevenCrush.com. Up to 25% off. In stock.",
+      "clave": "25%",
+      "inicio": 34.72,
+      "fin": 38.96
+    },
+    {
+      "n": 12,
+      "texto": "He had enough... AND got 15% more off with 2 accessories!",
+      "clave": "15%",
+      "inicio": 39.12,
+      "fin": 43.36
+    },
+    {
+      "n": 13,
+      "texto": "Jake didn't lose eight months. He won them.",
+      "clave": "won",
+      "inicio": 43.76,
+      "fin": 46.6
+    },
+    {
+      "n": 14,
+      "texto": "Saving for one too? It's on sale right now. SevenCrush.com, link in bio. Hurry!",
+      "clave": "Hurry",
+      "inicio": 46.8,
+      "fin": 52.72
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "This",
+      "inicio": 0,
+      "fin": 0.24,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "kid",
+      "inicio": 0.32,
+      "fin": 0.48,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "saved",
+      "inicio": 0.56,
+      "fin": 0.88,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "for",
+      "inicio": 0.96,
+      "fin": 1.28,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "EIGHT",
+      "inicio": 1.32,
+      "fin": 1.52,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "months...",
+      "inicio": 1.68,
+      "fin": 2.56,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "and",
+      "inicio": 2.68,
+      "fin": 2.8,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "almost",
+      "inicio": 2.88,
+      "fin": 3.28,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "lost",
+      "inicio": 3.36,
+      "fin": 3.68,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "everything.",
+      "inicio": 3.84,
+      "fin": 4.56,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Meet",
+      "inicio": 5.28,
+      "fin": 5.44,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Jake.",
+      "inicio": 5.52,
+      "fin": 5.92,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Twelve",
+      "inicio": 6.24,
+      "fin": 6.48,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "years",
+      "inicio": 6.56,
+      "fin": 6.8,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "old.",
+      "inicio": 6.88,
+      "fin": 7.32,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "One",
+      "inicio": 7.52,
+      "fin": 7.68,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "dream:",
+      "inicio": 7.76,
+      "fin": 8.48,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "a",
+      "inicio": 8.52,
+      "fin": 8.56,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Switch",
+      "inicio": 8.72,
+      "fin": 9.04,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "2.",
+      "inicio": 9.12,
+      "fin": 9.68,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "He",
+      "inicio": 9.92,
+      "fin": 10,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "mowed",
+      "inicio": 10.08,
+      "fin": 10.32,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "lawns.",
+      "inicio": 10.44,
+      "fin": 10.96,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "Every",
+      "inicio": 11.12,
+      "fin": 11.44,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "weekend.",
+      "inicio": 11.52,
+      "fin": 12.12,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Rain",
+      "inicio": 12.24,
+      "fin": 12.56,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "or",
+      "inicio": 12.64,
+      "fin": 12.8,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "shine.",
+      "inicio": 12.88,
+      "fin": 13.48,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "He",
+      "inicio": 13.68,
+      "fin": 13.76,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "sold",
+      "inicio": 13.84,
+      "fin": 14,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "his",
+      "inicio": 14.08,
+      "fin": 14.16,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "old",
+      "inicio": 14.24,
+      "fin": 14.32,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "games.",
+      "inicio": 14.4,
+      "fin": 15,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "His",
+      "inicio": 15.12,
+      "fin": 15.28,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "bike.",
+      "inicio": 15.36,
+      "fin": 15.76,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "Even",
+      "inicio": 16,
+      "fin": 16.24,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "his",
+      "inicio": 16.32,
+      "fin": 16.4,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "birthday",
+      "inicio": 16.48,
+      "fin": 16.88,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "money.",
+      "inicio": 16.96,
+      "fin": 17.28,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Month",
+      "inicio": 17.76,
+      "fin": 18,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "one...",
+      "inicio": 18.16,
+      "fin": 18.8,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "month",
+      "inicio": 18.92,
+      "fin": 19.04,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "four...",
+      "inicio": 19.2,
+      "fin": 20,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "month",
+      "inicio": 20.12,
+      "fin": 20.24,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "EIGHT.",
+      "inicio": 20.4,
+      "fin": 20.8,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "The",
+      "inicio": 21.12,
+      "fin": 21.2,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "jar",
+      "inicio": 21.36,
+      "fin": 21.6,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "was",
+      "inicio": 21.68,
+      "fin": 21.84,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "finally",
+      "inicio": 22,
+      "fin": 22.4,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "full!",
+      "inicio": 22.56,
+      "fin": 22.96,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "He",
+      "inicio": 23.28,
+      "fin": 23.36,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "ran",
+      "inicio": 23.52,
+      "fin": 23.68,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "to",
+      "inicio": 23.76,
+      "fin": 23.8,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "the",
+      "inicio": 23.84,
+      "fin": 23.92,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "store...",
+      "inicio": 24,
+      "fin": 24.8,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "SOLD",
+      "inicio": 24.84,
+      "fin": 25.12,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "OUT.",
+      "inicio": 25.2,
+      "fin": 25.84,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "And",
+      "inicio": 25.88,
+      "fin": 25.92,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "when",
+      "inicio": 26,
+      "fin": 26.08,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "they",
+      "inicio": 26.16,
+      "fin": 26.24,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "came",
+      "inicio": 26.36,
+      "fin": 26.48,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "back...",
+      "inicio": 26.64,
+      "fin": 27.12,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "the",
+      "inicio": 27.2,
+      "fin": 27.28,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "price",
+      "inicio": 27.44,
+      "fin": 27.6,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "went",
+      "inicio": 27.68,
+      "fin": 27.92,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "UP.",
+      "inicio": 28,
+      "fin": 28.4,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "He",
+      "inicio": 28.64,
+      "fin": 28.8,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "wasn't",
+      "inicio": 28.88,
+      "fin": 29.08,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "even",
+      "inicio": 29.12,
+      "fin": 29.28,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "close.",
+      "inicio": 29.44,
+      "fin": 30,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "He",
+      "inicio": 30.4,
+      "fin": 30.48,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "almost",
+      "inicio": 30.64,
+      "fin": 31.12,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "gave",
+      "inicio": 31.2,
+      "fin": 31.36,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "up.",
+      "inicio": 31.44,
+      "fin": 31.92,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Then",
+      "inicio": 32.16,
+      "fin": 32.4,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "his",
+      "inicio": 32.56,
+      "fin": 32.72,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "mom",
+      "inicio": 32.8,
+      "fin": 33.04,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "showed",
+      "inicio": 33.12,
+      "fin": 33.24,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "him",
+      "inicio": 33.28,
+      "fin": 33.44,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "one",
+      "inicio": 33.52,
+      "fin": 33.68,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "website.",
+      "inicio": 33.76,
+      "fin": 34.64,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "SevenCrush.com.",
+      "inicio": 34.72,
+      "fin": 36.12,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "Up",
+      "inicio": 36.24,
+      "fin": 36.32,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "to",
+      "inicio": 36.4,
+      "fin": 36.56,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "25%",
+      "inicio": 36.64,
+      "fin": 37.52,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "off.",
+      "inicio": 37.6,
+      "fin": 38.08,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "In",
+      "inicio": 38.16,
+      "fin": 38.24,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "stock.",
+      "inicio": 38.32,
+      "fin": 38.96,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "He",
+      "inicio": 39.12,
+      "fin": 39.28,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "had",
+      "inicio": 39.36,
+      "fin": 39.44,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "enough...",
+      "inicio": 39.52,
+      "fin": 40.16,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "AND",
+      "inicio": 40.2,
+      "fin": 40.24,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "got",
+      "inicio": 40.32,
+      "fin": 40.56,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "15%",
+      "inicio": 40.64,
+      "fin": 41.52,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "more",
+      "inicio": 41.6,
+      "fin": 41.84,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "off",
+      "inicio": 41.92,
+      "fin": 42.08,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "with",
+      "inicio": 42.2,
+      "fin": 42.32,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "2",
+      "inicio": 42.4,
+      "fin": 42.48,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "accessories!",
+      "inicio": 42.56,
+      "fin": 43.36,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "Jake",
+      "inicio": 43.76,
+      "fin": 43.92,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "didn't",
+      "inicio": 44,
+      "fin": 44.24,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "lose",
+      "inicio": 44.32,
+      "fin": 44.56,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "eight",
+      "inicio": 44.72,
+      "fin": 44.88,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "months.",
+      "inicio": 44.96,
+      "fin": 45.48,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "He",
+      "inicio": 45.6,
+      "fin": 45.76,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "won",
+      "inicio": 45.92,
+      "fin": 46.16,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "them.",
+      "inicio": 46.28,
+      "fin": 46.6,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "Saving",
+      "inicio": 46.8,
+      "fin": 47.12,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "for",
+      "inicio": 47.2,
+      "fin": 47.28,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "one",
+      "inicio": 47.36,
+      "fin": 47.44,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "too?",
+      "inicio": 47.52,
+      "fin": 47.92,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "It's",
+      "inicio": 48.08,
+      "fin": 48.2,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "on",
+      "inicio": 48.24,
+      "fin": 48.32,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "sale",
+      "inicio": 48.48,
+      "fin": 48.64,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "right",
+      "inicio": 48.8,
+      "fin": 48.96,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "now.",
+      "inicio": 49.04,
+      "fin": 49.6,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "SevenCrush.com,",
+      "inicio": 49.68,
+      "fin": 51.04,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "link",
+      "inicio": 51.12,
+      "fin": 51.28,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "in",
+      "inicio": 51.36,
+      "fin": 51.44,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "bio.",
+      "inicio": 51.6,
+      "fin": 52.08,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "Hurry!",
+      "inicio": 52.187,
+      "fin": 52.72,
+      "frase": 14,
+      "clave": true
+    }
+  ]
+}

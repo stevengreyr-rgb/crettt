@@ -1,0 +1,22 @@
+{
+  "titulo": "He saved for 8 months",
+  "idioma": "en",
+  "subtitulos": "no",
+  "voz": { "id": "29vD33N1CtxCmqQRPOHJ", "velocidad": 1.15, "estabilidad": 0.3, "estilo": 0.65 },
+  "frases": [
+    { "texto": "This kid saved for EIGHT months... and almost lost everything.", "clave": "EIGHT", "hook": true },
+    { "texto": "Meet Jake. Twelve years old. One dream: a Switch 2.", "clave": "dream", "dicho": "Meet Jake. Twelve years old. One dream: a Switch two." },
+    { "texto": "He mowed lawns. Every weekend. Rain or shine.", "clave": "lawns" },
+    { "texto": "He sold his old games. His bike. Even his birthday money.", "clave": "bike" },
+    { "texto": "Month one... month four... month EIGHT. The jar was finally full!", "clave": "full" },
+    { "texto": "He ran to the store...", "clave": "store" },
+    { "texto": "SOLD OUT.", "clave": "SOLD" },
+    { "texto": "And when they came back... the price went UP.", "clave": "UP" },
+    { "texto": "He wasn't even close. He almost gave up.", "clave": "gave" },
+    { "texto": "Then his mom showed him one website.", "clave": "website" },
+    { "texto": "SevenCrush.com. Up to 25% off. In stock.", "clave": "25%", "dicho": "Seven Crush dot com. Up to twenty-five percent off. In stock." },
+    { "texto": "He had enough... AND got 15% more off with 2 accessories!", "clave": "15%", "dicho": "He had enough... AND got fifteen percent more off with two accessories!" },
+    { "texto": "Jake didn't lose eight months. He won them.", "clave": "won" },
+    { "texto": "Saving for one too? It's on sale right now. SevenCrush.com, link in bio. Hurry!", "clave": "Hurry", "dicho": "Saving for one too? It's on sale right now. Seven Crush dot com, link in bio. Hurry!" }
+  ]
+}
