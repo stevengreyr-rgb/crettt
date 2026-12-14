@@ -2,7 +2,7 @@
 import * as k from "#kit";
 import { v } from "#voz";
 import { fondo, vineta, pega, flash, chispas } from "../mundo.js";
-const f = v.frase(8);
+const f = v.frase(9);
 export const desde = f.t("up") - 0.12;
 export const entrada = "corte";
 const { tramo, entra, mez, suave } = k;

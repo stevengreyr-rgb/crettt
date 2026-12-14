@@ -1,55 +1,51 @@
 {
-  "titulo": "Pick yours. All on sale. (solo textos)",
+  "titulo": "You can only pick one (solo textos)",
   "idioma": "en",
   "subtitulos": "no",
   "frases": [
     {
-      "texto": "DON'T BUY A CONSOLE...",
-      "clave": "DON'T"
+      "texto": "YOU CAN ONLY PICK ONE.",
+      "clave": "YOU"
     },
     {
-      "texto": "UNTIL YOU SEE THIS",
-      "clave": "UNTIL"
+      "texto": "CHOOSE WISELY...",
+      "clave": "CHOOSE"
     },
     {
-      "texto": "SWITCH 2",
+      "texto": "SWITCH 2 PLAY ANYWHERE",
       "clave": "SWITCH"
     },
     {
-      "texto": "PS5 PORTAL",
+      "texto": "PS5 PORTAL YOUR PS5 IN BED",
       "clave": "PS5"
     },
     {
-      "texto": "ROG XBOX ALLY X",
+      "texto": "ROG XBOX ALLY X XBOX IN YOUR HANDS",
       "clave": "ROG"
     },
     {
-      "texto": "STEAM DECK",
+      "texto": "STEAM DECK YOUR PC GAMES ANYWHERE",
       "clave": "STEAM"
     },
     {
-      "texto": "PICK YOURS. ALL ON SALE.",
-      "clave": "PICK"
+      "texto": "PLOT TWIST...",
+      "clave": "PLOT"
+    },
+    {
+      "texto": "THEY'RE ALL ON SALE.",
+      "clave": "THEYRE"
     },
     {
       "texto": "UP TO 25% OFF",
       "clave": "UP"
     },
     {
-      "texto": "YOU SAID YOU COULDN'T AFFORD IT.",
-      "clave": "YOU"
-    },
-    {
-      "texto": "NOW YOU CAN.",
-      "clave": "NOW"
-    },
-    {
       "texto": "EXTRA 15% OFF WITH 2 ACCESSORIES",
       "clave": "EXTRA"
     },
     {
-      "texto": "LIMITED TIME ONLY",
-      "clave": "LIMITED"
+      "texto": "SO WHICH ONE? COMMENT 1 2 3 OR 4",
+      "clave": "SO"
     },
     {
       "texto": "SEVENCRUSH.COM LINK IN BIO",

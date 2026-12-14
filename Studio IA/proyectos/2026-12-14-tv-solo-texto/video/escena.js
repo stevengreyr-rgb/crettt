@@ -1,10 +1,10 @@
 // Plantilla de las escenas de producto: fondo de color, podio, la consola con su movimiento y su nombre.
 import * as k from "#kit";
-import { fondo, vineta, prod, podio, linea, latigo, sombra, flash, TEMAS } from "./mundo.js";
+import { fondo, vineta, prod, podio, linea, latigo, sombra, flash, numero, TEMAS } from "./mundo.js";
 const { tramo, entra, suave, mez } = k;
 
 // mov: "sube" (sale de abajo girando), "gira" (vuelta entera), "zoom" (de lejos a cerca), "lado" (entra de lado).
-export function escenaProducto(g, t, { n, tema, t0, desde, nombre, nombre2, mov, w = 900 }) {
+export function escenaProducto(g, t, { n, tema, t0, desde, nombre, nombre2, sub, num, mov, w = 900 }) {
   const T = TEMAS[tema];
   fondo(g, t, tema, 540, 900);
   const u = tramo(t, desde, desde + 0.55), e = entra(u);
@@ -20,9 +20,11 @@ export function escenaProducto(g, t, { n, tema, t0, desde, nombre, nombre2, mov,
   sombra(g, cx, ytop - 60, ww * 0.75, 0.6 * e);
   prod(g, n, cx, cy, ww, yaw, { brillo: tramo(t, t0 + 0.2, t0 + 0.9) });
   g.restore();
-  if (nombre2) { linea(g, nombre, 540, 500, 150, t, { borde: T.borde }); linea(g, nombre2, 540, 680, 150, t, { borde: T.borde }); }
-  else linea(g, nombre, 540, 600, 145, t, { borde: T.borde });
+  if (nombre2) { linea(g, nombre, 540, 420, 130, t, { borde: T.borde }); linea(g, nombre2, 540, 570, 130, t, { borde: T.borde }); }
+  else linea(g, nombre, 540, 500, 145, t, { borde: T.borde });
+  if (sub) linea(g, sub, 540, nombre2 ? 730 : 680, 68, t, { borde: T.borde, prof: 5 });
+  if (num) numero(g, 150, 300, 62, num, tramo(t, desde + 0.1, desde + 0.4));
   latigo(g, tramo(t, desde - 0.05, desde + 0.3));
-  flash(g, tramo(t, desde, desde + 0.18), "255,255,255", 0.4);
+  flash(g, tramo(t, desde, desde + 0.15), "255,255,255", 0.2);
   vineta(g, 0.8);
 }

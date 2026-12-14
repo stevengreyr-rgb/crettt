@@ -3,7 +3,7 @@
 import * as k from "#kit";
 import { v } from "#voz";
 import { fondo, vineta, prod, linea, foto3d, IMG, sombra, SUELO, latigo, flash } from "../mundo.js";
-const f = v.frase(11);
+const f = v.frase(10);
 export const desde = f.t("extra") - 0.12;
 export const entrada = "corte";
 const { tramo, entra, mez } = k;

@@ -225,3 +225,35 @@ export function chispas(g, x, y, r, u, col = "255,230,120") {
   }
   g.restore();
 }
+
+// ---------------------------------------------------------------- el juego de elegir
+// La insignia redonda con el número de cada consola. on: 0..1 encendida (amarilla).
+export function numero(g, x, y, r, n, u = 1, on = 0) {
+  if (u <= 0) return;
+  const s = Math.max(0.01, (() => { const c1 = 1.9, q = Math.min(1, u) - 1; return 1 + (c1 + 1) * q * q * q + c1 * q * q; })());
+  g.save(); g.translate(x, y); g.scale(s, s);
+  g.shadowColor = "rgba(20,0,60,0.4)"; g.shadowBlur = 20; g.shadowOffsetY = 8;
+  g.fillStyle = k.mezColor("#ffffff", "#ffd23f", on); g.beginPath(); g.arc(0, 0, r, 0, Math.PI * 2); g.fill();
+  g.shadowColor = "transparent"; g.lineWidth = r * 0.14; g.strokeStyle = "#24106e"; g.stroke();
+  g.fillStyle = "#24106e"; g.font = `800 ${r * 1.2}px Figtree`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(String(n), 0, r * 0.06);
+  g.restore();
+}
+// Las cuatro en cuadrícula 2×2, cada una con su número. llega(i) 0..1 cuándo cae cada una; luz(i) 0..1 resaltada;
+// apaga: 0..1 cuánto se oscurecen las no resaltadas.
+export const REJILLA = [["switch", 290, 930, 460], ["portal", 790, 930, 480], ["ally", 290, 1270, 450], ["deck", 790, 1270, 470]];
+export function rejilla(g, t, llega, luz = () => 0, apaga = 0) {
+  REJILLA.forEach(([n, x, y, w], i) => {
+    const u = llega(i); if (u <= 0) return;
+    const c1 = 1.7, q = Math.min(1, u) - 1, e = 1 + (c1 + 1) * q * q * q + c1 * q * q, L = luz(i);
+    const yy = mez(y - 700, y, e) - 6 * Math.sin(t * 2 + i), ww = w * (1 + 0.12 * L);
+    // marco de luz detrás
+    if (L > 0) {
+      g.save(); g.globalAlpha = L; g.shadowColor = "#ffd23f"; g.shadowBlur = 50; g.strokeStyle = "#ffd23f"; g.lineWidth = 10;
+      k.redondo(g, x - ww * 0.56, yy - ww * 0.33, ww * 1.12, ww * 0.66, 34); g.stroke(); g.restore();
+    }
+    g.save(); g.filter = `brightness(${1 - apaga * 0.6 * (1 - L)})`;
+    prod(g, n, x, yy, ww, 0.05 * Math.sin(t * 1.6 + i) + mez(0.9, 0, entra(Math.min(1, u))));
+    g.restore();
+    numero(g, x - ww * 0.48, yy - ww * 0.28, 44, i + 1, tramo(u, 0.6, 1), L);
+  });
+}
