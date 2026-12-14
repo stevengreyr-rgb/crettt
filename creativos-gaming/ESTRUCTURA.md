@@ -41,3 +41,13 @@ Antes de publicar, confirma que el descuento real en la tienda coincide con "up 
 - `story_01_budget.png`, `story_02_always_wanted.png`, `story_03_squad.png`: finales.
 - `build_stories.py`: cambia textos, colores u oferta en `VARIANTS` y ejecuta `python3 build_stories.py`.
 - Para foto real del producto: sustituir el `<div class="prod">` por un `<img>` con fondo transparente (PNG).
+
+## Ganchos v2 (creativos con productos reales, prod_01 a prod_03)
+
+| Creativo | Público | Eyebrow | Headline | Subtítulo | Por qué funciona |
+|---|---|---|---|---|---|
+| prod_01_budget | Sin dinero | TOO BROKE FOR A SWITCH 2? | Not at **$374.99.** | That's $125 off. Same console. | Dice en voz alta la objeción y la rompe con el precio |
+| prod_02_always_wanted | Siempre la ha querido | STILL WATCHING UNBOXING VIDEOS? | Unbox your **own.** | You've waited long enough. 25% off. | Nombra un hábito real de quien la desea |
+| prod_03_squad | Co-op / accesorios | PLAYER 2 IS ON THE COUCH | Don't make them **watch.** | Add 2 accessories. Extra 15% off. | Culpa amable: el segundo jugador sin mando |
+
+Sin botón de compra: el botón nativo de la plataforma hace de CTA.
