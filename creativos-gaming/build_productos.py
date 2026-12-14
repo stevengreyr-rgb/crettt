@@ -112,7 +112,6 @@ HTML = '''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Seve
  <div class="star" style="left:70px;top:612px"></div>
  <div class="star" style="left:40px;top:1300px;transform:scale(.7)"></div>
  {offer}
- <div class="cta"><span class="p"><i></i></span>Shop now</div>
 </div></body></html>'''
 
 for v in VARIANTS:
