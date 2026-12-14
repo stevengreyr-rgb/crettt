@@ -1,0 +1,442 @@
+{
+ "firma": "solo-texto",
+ "duracion": 20.0,
+ "frases": [
+  {
+   "n": 1,
+   "texto": "DON'T BUY A CONSOLE...",
+   "clave": "DON'T",
+   "inicio": 0.1,
+   "fin": 1.5
+  },
+  {
+   "n": 2,
+   "texto": "UNTIL YOU SEE THIS",
+   "clave": "UNTIL",
+   "inicio": 1.62,
+   "fin": 2.7
+  },
+  {
+   "n": 3,
+   "texto": "SWITCH 2",
+   "clave": "SWITCH",
+   "inicio": 2.85,
+   "fin": 3.9
+  },
+  {
+   "n": 4,
+   "texto": "PS5 PORTAL",
+   "clave": "PS5",
+   "inicio": 4.0,
+   "fin": 5.1
+  },
+  {
+   "n": 5,
+   "texto": "ROG XBOX ALLY X",
+   "clave": "ROG",
+   "inicio": 5.2,
+   "fin": 6.3
+  },
+  {
+   "n": 6,
+   "texto": "STEAM DECK",
+   "clave": "STEAM",
+   "inicio": 6.4,
+   "fin": 7.5
+  },
+  {
+   "n": 7,
+   "texto": "PICK YOURS. ALL ON SALE.",
+   "clave": "PICK",
+   "inicio": 7.6,
+   "fin": 9.3
+  },
+  {
+   "n": 8,
+   "texto": "UP TO 25% OFF",
+   "clave": "UP",
+   "inicio": 9.4,
+   "fin": 10.8
+  },
+  {
+   "n": 9,
+   "texto": "YOU SAID YOU COULDN'T AFFORD IT.",
+   "clave": "YOU",
+   "inicio": 10.95,
+   "fin": 12.2
+  },
+  {
+   "n": 10,
+   "texto": "NOW YOU CAN.",
+   "clave": "NOW",
+   "inicio": 12.35,
+   "fin": 13.8
+  },
+  {
+   "n": 11,
+   "texto": "EXTRA 15% OFF WITH 2 ACCESSORIES",
+   "clave": "EXTRA",
+   "inicio": 13.95,
+   "fin": 16.3
+  },
+  {
+   "n": 12,
+   "texto": "LIMITED TIME ONLY",
+   "clave": "LIMITED",
+   "inicio": 16.4,
+   "fin": 17.5
+  },
+  {
+   "n": 13,
+   "texto": "SEVENCRUSH.COM LINK IN BIO",
+   "clave": "SEVENCRUSHCOM",
+   "inicio": 17.65,
+   "fin": 19.4
+  }
+ ],
+ "palabras": [
+  {
+   "texto": "DON'T",
+   "inicio": 0.1,
+   "fin": 0.3,
+   "frase": 1,
+   "clave": true
+  },
+  {
+   "texto": "BUY",
+   "inicio": 0.3,
+   "fin": 0.62,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "A",
+   "inicio": 0.62,
+   "fin": 0.8,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "CONSOLE",
+   "inicio": 0.8,
+   "fin": 1.2,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "UNTIL",
+   "inicio": 1.62,
+   "fin": 1.85,
+   "frase": 2,
+   "clave": true
+  },
+  {
+   "texto": "YOU",
+   "inicio": 1.85,
+   "fin": 2.05,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "SEE",
+   "inicio": 2.05,
+   "fin": 2.3,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "THIS",
+   "inicio": 2.3,
+   "fin": 2.7,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "SWITCH",
+   "inicio": 2.85,
+   "fin": 3.15,
+   "frase": 3,
+   "clave": true
+  },
+  {
+   "texto": "2",
+   "inicio": 3.15,
+   "fin": 3.55,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "PS5",
+   "inicio": 4.0,
+   "fin": 4.3,
+   "frase": 4,
+   "clave": true
+  },
+  {
+   "texto": "PORTAL",
+   "inicio": 4.3,
+   "fin": 4.7,
+   "frase": 4,
+   "clave": false
+  },
+  {
+   "texto": "ROG",
+   "inicio": 5.2,
+   "fin": 5.4,
+   "frase": 5,
+   "clave": true
+  },
+  {
+   "texto": "XBOX",
+   "inicio": 5.4,
+   "fin": 5.65,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "ALLY",
+   "inicio": 5.65,
+   "fin": 5.85,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "X",
+   "inicio": 5.85,
+   "fin": 6.25,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "STEAM",
+   "inicio": 6.4,
+   "fin": 6.7,
+   "frase": 6,
+   "clave": true
+  },
+  {
+   "texto": "DECK",
+   "inicio": 6.7,
+   "fin": 7.1,
+   "frase": 6,
+   "clave": false
+  },
+  {
+   "texto": "PICK",
+   "inicio": 7.6,
+   "fin": 7.85,
+   "frase": 7,
+   "clave": true
+  },
+  {
+   "texto": "YOURS",
+   "inicio": 7.85,
+   "fin": 8.25,
+   "frase": 7,
+   "clave": false
+  },
+  {
+   "texto": "ALL",
+   "inicio": 8.35,
+   "fin": 8.55,
+   "frase": 7,
+   "clave": false
+  },
+  {
+   "texto": "ON",
+   "inicio": 8.55,
+   "fin": 8.75,
+   "frase": 7,
+   "clave": false
+  },
+  {
+   "texto": "SALE",
+   "inicio": 8.75,
+   "fin": 9.15,
+   "frase": 7,
+   "clave": false
+  },
+  {
+   "texto": "UP",
+   "inicio": 9.4,
+   "fin": 9.55,
+   "frase": 8,
+   "clave": true
+  },
+  {
+   "texto": "TO",
+   "inicio": 9.55,
+   "fin": 9.75,
+   "frase": 8,
+   "clave": false
+  },
+  {
+   "texto": "25",
+   "inicio": 9.75,
+   "fin": 10.15,
+   "frase": 8,
+   "clave": false
+  },
+  {
+   "texto": "OFF",
+   "inicio": 10.3,
+   "fin": 10.7,
+   "frase": 8,
+   "clave": false
+  },
+  {
+   "texto": "YOU",
+   "inicio": 10.95,
+   "fin": 11.12,
+   "frase": 9,
+   "clave": true
+  },
+  {
+   "texto": "SAID",
+   "inicio": 11.12,
+   "fin": 11.29,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "YOU",
+   "inicio": 11.29,
+   "fin": 11.46,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "COULDN'T",
+   "inicio": 11.46,
+   "fin": 11.7,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "AFFORD",
+   "inicio": 11.7,
+   "fin": 11.92,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "IT",
+   "inicio": 11.92,
+   "fin": 12.2,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "NOW",
+   "inicio": 12.35,
+   "fin": 12.6,
+   "frase": 10,
+   "clave": true
+  },
+  {
+   "texto": "YOU",
+   "inicio": 12.6,
+   "fin": 12.9,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "CAN",
+   "inicio": 12.9,
+   "fin": 13.3,
+   "frase": 10,
+   "clave": false
+  },
+  {
+   "texto": "EXTRA",
+   "inicio": 13.95,
+   "fin": 14.25,
+   "frase": 11,
+   "clave": true
+  },
+  {
+   "texto": "15",
+   "inicio": 14.25,
+   "fin": 14.5,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "OFF",
+   "inicio": 14.5,
+   "fin": 14.9,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "WITH",
+   "inicio": 14.95,
+   "fin": 15.25,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "2",
+   "inicio": 15.25,
+   "fin": 15.5,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "ACCESSORIES",
+   "inicio": 15.5,
+   "fin": 15.9,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "LIMITED",
+   "inicio": 16.4,
+   "fin": 16.65,
+   "frase": 12,
+   "clave": true
+  },
+  {
+   "texto": "TIME",
+   "inicio": 16.65,
+   "fin": 16.9,
+   "frase": 12,
+   "clave": false
+  },
+  {
+   "texto": "ONLY",
+   "inicio": 16.9,
+   "fin": 17.3,
+   "frase": 12,
+   "clave": false
+  },
+  {
+   "texto": "SEVENCRUSHCOM",
+   "inicio": 17.65,
+   "fin": 18.05,
+   "frase": 13,
+   "clave": true
+  },
+  {
+   "texto": "LINK",
+   "inicio": 18.6,
+   "fin": 18.75,
+   "frase": 13,
+   "clave": false
+  },
+  {
+   "texto": "IN",
+   "inicio": 18.75,
+   "fin": 18.9,
+   "frase": 13,
+   "clave": false
+  },
+  {
+   "texto": "BIO",
+   "inicio": 18.9,
+   "fin": 19.3,
+   "frase": 13,
+   "clave": false
+  }
+ ]
+}
