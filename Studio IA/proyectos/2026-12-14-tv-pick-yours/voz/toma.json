@@ -1,0 +1,264 @@
+{
+  "firma": "a07b6bfeabc9",
+  "proveedor": "elevenlabs",
+  "ajustes": {
+    "id": "29vD33N1CtxCmqQRPOHJ",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0.35,
+    "velocidad": 1.17
+  },
+  "palabras": [
+    {
+      "texto": "Can't",
+      "inicio": 0,
+      "fin": 0.2
+    },
+    {
+      "texto": "decide",
+      "inicio": 0.24,
+      "fin": 0.56
+    },
+    {
+      "texto": "which",
+      "inicio": 0.64,
+      "fin": 0.8
+    },
+    {
+      "texto": "one",
+      "inicio": 0.88,
+      "fin": 0.96
+    },
+    {
+      "texto": "you",
+      "inicio": 1,
+      "fin": 1.04
+    },
+    {
+      "texto": "want?",
+      "inicio": 1.12,
+      "fin": 1.44
+    },
+    {
+      "texto": "Switch",
+      "inicio": 1.84,
+      "fin": 2.08
+    },
+    {
+      "texto": "two.",
+      "inicio": 2.16,
+      "fin": 2.48
+    },
+    {
+      "texto": "P",
+      "inicio": 2.88,
+      "fin": 2.96
+    },
+    {
+      "texto": "S",
+      "inicio": 3.04,
+      "fin": 3.2
+    },
+    {
+      "texto": "five",
+      "inicio": 3.28,
+      "fin": 3.52
+    },
+    {
+      "texto": "Portal.",
+      "inicio": 3.68,
+      "fin": 4.08
+    },
+    {
+      "texto": "Rog",
+      "inicio": 4.48,
+      "fin": 4.8
+    },
+    {
+      "texto": "Xbox",
+      "inicio": 4.96,
+      "fin": 5.36
+    },
+    {
+      "texto": "Ally",
+      "inicio": 5.52,
+      "fin": 5.76
+    },
+    {
+      "texto": "X.",
+      "inicio": 5.92,
+      "fin": 6.44
+    },
+    {
+      "texto": "Steam",
+      "inicio": 6.64,
+      "fin": 6.96
+    },
+    {
+      "texto": "Deck.",
+      "inicio": 7.04,
+      "fin": 7.36
+    },
+    {
+      "texto": "Pick",
+      "inicio": 7.68,
+      "fin": 7.84
+    },
+    {
+      "texto": "yours.",
+      "inicio": 7.92,
+      "fin": 8.48
+    },
+    {
+      "texto": "All",
+      "inicio": 8.64,
+      "fin": 8.88
+    },
+    {
+      "texto": "on",
+      "inicio": 8.96,
+      "fin": 9.04
+    },
+    {
+      "texto": "sale.",
+      "inicio": 9.2,
+      "fin": 9.6
+    },
+    {
+      "texto": "You",
+      "inicio": 10,
+      "fin": 10.08
+    },
+    {
+      "texto": "said",
+      "inicio": 10.16,
+      "fin": 10.24
+    },
+    {
+      "texto": "you",
+      "inicio": 10.28,
+      "fin": 10.32
+    },
+    {
+      "texto": "couldn't",
+      "inicio": 10.4,
+      "fin": 10.56
+    },
+    {
+      "texto": "afford",
+      "inicio": 10.64,
+      "fin": 10.88
+    },
+    {
+      "texto": "it?",
+      "inicio": 10.96,
+      "fin": 11.24
+    },
+    {
+      "texto": "Now",
+      "inicio": 11.44,
+      "fin": 11.6
+    },
+    {
+      "texto": "you",
+      "inicio": 11.68,
+      "fin": 11.76
+    },
+    {
+      "texto": "can.",
+      "inicio": 11.92,
+      "fin": 12.24
+    },
+    {
+      "texto": "Up",
+      "inicio": 12.4,
+      "fin": 12.48
+    },
+    {
+      "texto": "to",
+      "inicio": 12.56,
+      "fin": 12.72
+    },
+    {
+      "texto": "twenty-five",
+      "inicio": 12.8,
+      "fin": 13.36
+    },
+    {
+      "texto": "percent",
+      "inicio": 13.44,
+      "fin": 13.76
+    },
+    {
+      "texto": "off.",
+      "inicio": 13.84,
+      "fin": 14.32
+    },
+    {
+      "texto": "Plus",
+      "inicio": 14.48,
+      "fin": 14.72
+    },
+    {
+      "texto": "fifteen",
+      "inicio": 14.88,
+      "fin": 15.2
+    },
+    {
+      "texto": "percent",
+      "inicio": 15.28,
+      "fin": 15.6
+    },
+    {
+      "texto": "off",
+      "inicio": 15.68,
+      "fin": 15.84
+    },
+    {
+      "texto": "when",
+      "inicio": 15.92,
+      "fin": 16
+    },
+    {
+      "texto": "you",
+      "inicio": 16.04,
+      "fin": 16.08
+    },
+    {
+      "texto": "add",
+      "inicio": 16.16,
+      "fin": 16.32
+    },
+    {
+      "texto": "two",
+      "inicio": 16.4,
+      "fin": 16.48
+    },
+    {
+      "texto": "accessories.",
+      "inicio": 16.56,
+      "fin": 17.68
+    },
+    {
+      "texto": "Seven",
+      "inicio": 17.76,
+      "fin": 18
+    },
+    {
+      "texto": "Crush",
+      "inicio": 18.08,
+      "fin": 18.4
+    },
+    {
+      "texto": "dot",
+      "inicio": 18.48,
+      "fin": 18.56
+    },
+    {
+      "texto": "com.",
+      "inicio": 18.64,
+      "fin": 19.28
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "firma": "a07b6bfeabc9",
+  "duracion": 20.08,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Can't decide which one you want?",
+      "clave": "decide",
+      "inicio": 0,
+      "fin": 1.44
+    },
+    {
+      "n": 2,
+      "texto": "Switch 2. PS5 Portal. ROG Xbox Ally X. Steam Deck.",
+      "clave": "Switch",
+      "inicio": 1.84,
+      "fin": 7.36
+    },
+    {
+      "n": 3,
+      "texto": "Pick yours. All on sale.",
+      "clave": "sale",
+      "inicio": 7.68,
+      "fin": 9.6
+    },
+    {
+      "n": 4,
+      "texto": "You said you couldn't afford it?",
+      "clave": "afford",
+      "inicio": 10,
+      "fin": 11.24
+    },
+    {
+      "n": 5,
+      "texto": "Now you can. Up to 25% off.",
+      "clave": "can",
+      "inicio": 11.44,
+      "fin": 14.32
+    },
+    {
+      "n": 6,
+      "texto": "Plus 15% off when you add two accessories.",
+      "clave": "15%",
+      "inicio": 14.48,
+      "fin": 17.68
+    },
+    {
+      "n": 7,
+      "texto": "SevenCrush.com",
+      "clave": "SevenCrush",
+      "inicio": 17.76,
+      "fin": 19.28
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Can't",
+      "inicio": 0,
+      "fin": 0.2,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "decide",
+      "inicio": 0.24,
+      "fin": 0.56,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "which",
+      "inicio": 0.64,
+      "fin": 0.8,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "one",
+      "inicio": 0.88,
+      "fin": 0.96,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "you",
+      "inicio": 1,
+      "fin": 1.04,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "want?",
+      "inicio": 1.12,
+      "fin": 1.44,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Switch",
+      "inicio": 1.84,
+      "fin": 2.08,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "2.",
+      "inicio": 2.16,
+      "fin": 2.743,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "PS5",
+      "inicio": 2.743,
+      "fin": 3.52,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Portal.",
+      "inicio": 3.68,
+      "fin": 4.08,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "ROG",
+      "inicio": 4.48,
+      "fin": 4.8,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Xbox",
+      "inicio": 4.96,
+      "fin": 5.36,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Ally",
+      "inicio": 5.52,
+      "fin": 5.76,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "X.",
+      "inicio": 5.92,
+      "fin": 6.44,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Steam",
+      "inicio": 6.64,
+      "fin": 6.96,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Deck.",
+      "inicio": 7.04,
+      "fin": 7.36,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Pick",
+      "inicio": 7.68,
+      "fin": 7.84,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "yours.",
+      "inicio": 7.92,
+      "fin": 8.48,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "All",
+      "inicio": 8.64,
+      "fin": 8.88,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "on",
+      "inicio": 8.96,
+      "fin": 9.04,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "sale.",
+      "inicio": 9.2,
+      "fin": 9.6,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "You",
+      "inicio": 10,
+      "fin": 10.08,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "said",
+      "inicio": 10.16,
+      "fin": 10.24,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "you",
+      "inicio": 10.28,
+      "fin": 10.32,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "couldn't",
+      "inicio": 10.4,
+      "fin": 10.56,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "afford",
+      "inicio": 10.64,
+      "fin": 10.88,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "it?",
+      "inicio": 10.96,
+      "fin": 11.24,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Now",
+      "inicio": 11.44,
+      "fin": 11.6,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "you",
+      "inicio": 11.68,
+      "fin": 11.76,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "can.",
+      "inicio": 11.92,
+      "fin": 12.24,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "Up",
+      "inicio": 12.4,
+      "fin": 12.48,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "to",
+      "inicio": 12.56,
+      "fin": 12.72,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "25%",
+      "inicio": 12.8,
+      "fin": 13.76,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "off.",
+      "inicio": 13.84,
+      "fin": 14.32,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Plus",
+      "inicio": 14.48,
+      "fin": 14.72,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "15%",
+      "inicio": 14.88,
+      "fin": 15.6,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "off",
+      "inicio": 15.68,
+      "fin": 15.84,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "when",
+      "inicio": 15.92,
+      "fin": 16,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "you",
+      "inicio": 16.04,
+      "fin": 16.08,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "add",
+      "inicio": 16.16,
+      "fin": 16.32,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "two",
+      "inicio": 16.4,
+      "fin": 16.48,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "accessories.",
+      "inicio": 16.56,
+      "fin": 17.68,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "SevenCrush.com",
+      "inicio": 17.76,
+      "fin": 19.28,
+      "frase": 7,
+      "clave": false
+    }
+  ]
+}

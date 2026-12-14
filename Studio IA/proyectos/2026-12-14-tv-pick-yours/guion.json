@@ -1,0 +1,45 @@
+{
+  "titulo": "Pick yours. All on sale.",
+  "idioma": "en",
+  "subtitulos": "no",
+  "voz": {
+    "id": "29vD33N1CtxCmqQRPOHJ",
+    "velocidad": 1.17,
+    "estilo": 0.35
+  },
+  "frases": [
+    {
+      "texto": "Can't decide which one you want?",
+      "clave": "decide",
+      "hook": true
+    },
+    {
+      "texto": "Switch 2. PS5 Portal. ROG Xbox Ally X. Steam Deck.",
+      "clave": "Switch",
+      "dicho": "Switch two. P S five Portal. Rog Xbox Ally X. Steam Deck."
+    },
+    {
+      "texto": "Pick yours. All on sale.",
+      "clave": "sale"
+    },
+    {
+      "texto": "You said you couldn't afford it?",
+      "clave": "afford"
+    },
+    {
+      "texto": "Now you can. Up to 25% off.",
+      "clave": "can",
+      "dicho": "Now you can. Up to twenty-five percent off."
+    },
+    {
+      "texto": "Plus 15% off when you add two accessories.",
+      "clave": "15%",
+      "dicho": "Plus fifteen percent off when you add two accessories."
+    },
+    {
+      "texto": "SevenCrush.com",
+      "clave": "SevenCrush",
+      "dicho": "Seven Crush dot com."
+    }
+  ]
+}
