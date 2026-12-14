@@ -1,55 +1,68 @@
 {
-  "titulo": "You can only pick one (solo textos)",
+  "titulo": "You can only pick one",
   "idioma": "en",
   "subtitulos": "no",
+  "voz": {
+    "id": "29vD33N1CtxCmqQRPOHJ",
+    "velocidad": 1.2,
+    "estabilidad": 0.3,
+    "estilo": 0.65
+  },
   "frases": [
     {
-      "texto": "YOU CAN ONLY PICK ONE.",
-      "clave": "YOU"
+      "texto": "You can only pick ONE!",
+      "clave": "ONE",
+      "hook": true
     },
     {
-      "texto": "CHOOSE WISELY...",
-      "clave": "CHOOSE"
+      "texto": "Choose fast, this won't last!",
+      "clave": "fast"
     },
     {
-      "texto": "SWITCH 2 PLAY ANYWHERE",
-      "clave": "SWITCH"
+      "texto": "One, Switch 2!",
+      "clave": "Switch",
+      "dicho": "One, Switch two!"
     },
     {
-      "texto": "PS5 PORTAL YOUR PS5 IN BED",
-      "clave": "PS5"
+      "texto": "Two, PS5 Portal!",
+      "clave": "Portal",
+      "dicho": "Two, P S five Portal!"
     },
     {
-      "texto": "ROG XBOX ALLY X XBOX IN YOUR HANDS",
-      "clave": "ROG"
+      "texto": "Three, ROG Xbox Ally X!",
+      "clave": "Ally",
+      "dicho": "Three, Rog Xbox Ally X!"
     },
     {
-      "texto": "STEAM DECK YOUR PC GAMES ANYWHERE",
-      "clave": "STEAM"
+      "texto": "Four, Steam Deck!",
+      "clave": "Deck"
     },
     {
-      "texto": "PLOT TWIST...",
-      "clave": "PLOT"
+      "texto": "Plot twist:",
+      "clave": "twist"
     },
     {
-      "texto": "THEY'RE ALL ON SALE.",
-      "clave": "THEYRE"
+      "texto": "they're ALL on sale!",
+      "clave": "sale"
     },
     {
-      "texto": "UP TO 25% OFF",
-      "clave": "UP"
+      "texto": "Up to 25% off!",
+      "clave": "25%",
+      "dicho": "Up to twenty-five percent off!"
     },
     {
-      "texto": "EXTRA 15% OFF WITH 2 ACCESSORIES",
-      "clave": "EXTRA"
+      "texto": "Plus 15% more with 2 accessories!",
+      "clave": "15%",
+      "dicho": "Plus fifteen percent more with two accessories!"
     },
     {
-      "texto": "SO WHICH ONE? COMMENT 1 2 3 OR 4",
-      "clave": "SO"
+      "texto": "Which one? Comment your number!",
+      "clave": "number"
     },
     {
-      "texto": "SEVENCRUSH.COM LINK IN BIO",
-      "clave": "SEVENCRUSHCOM"
+      "texto": "SevenCrush.com, hurry!",
+      "clave": "hurry",
+      "dicho": "Seven Crush dot com, hurry!"
     }
   ]
 }

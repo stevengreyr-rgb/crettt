@@ -1,512 +1,421 @@
 {
- "firma": "solo-texto",
- "duracion": 20.5,
+ "firma": "a36c6b4e1ad8",
+ "duracion": 21.38,
  "frases": [
   {
    "n": 1,
-   "texto": "YOU CAN ONLY PICK ONE.",
-   "clave": "YOU",
-   "inicio": 0,
-   "fin": 1.7
+   "texto": "You can only pick ONE!",
+   "clave": "ONE",
+   "inicio": 0.0,
+   "fin": 1.475
   },
   {
    "n": 2,
-   "texto": "CHOOSE WISELY...",
-   "clave": "CHOOSE",
-   "inicio": 1.95,
-   "fin": 3.3
+   "texto": "Choose fast, this won't last!",
+   "clave": "fast",
+   "inicio": 1.639,
+   "fin": 3.213
   },
   {
    "n": 3,
-   "texto": "SWITCH 2 PLAY ANYWHERE",
-   "clave": "SWITCH",
-   "inicio": 3.5,
-   "fin": 4.8
+   "texto": "One, Switch 2!",
+   "clave": "Switch",
+   "inicio": 3.607,
+   "fin": 5.049
   },
   {
    "n": 4,
-   "texto": "PS5 PORTAL YOUR PS5 IN BED",
-   "clave": "PS5",
-   "inicio": 4.95,
-   "fin": 6.3
+   "texto": "Two, PS5 Portal!",
+   "clave": "Portal",
+   "inicio": 5.18,
+   "fin": 6.951
   },
   {
    "n": 5,
-   "texto": "ROG XBOX ALLY X XBOX IN YOUR HANDS",
-   "clave": "ROG",
-   "inicio": 6.45,
-   "fin": 7.8
+   "texto": "Three, ROG Xbox Ally X!",
+   "clave": "Ally",
+   "inicio": 7.016,
+   "fin": 9.508
   },
   {
    "n": 6,
-   "texto": "STEAM DECK YOUR PC GAMES ANYWHERE",
-   "clave": "STEAM",
-   "inicio": 7.95,
-   "fin": 9.3
+   "texto": "Four, Steam Deck!",
+   "clave": "Deck",
+   "inicio": 9.672,
+   "fin": 10.885
   },
   {
    "n": 7,
-   "texto": "PLOT TWIST...",
-   "clave": "PLOT",
-   "inicio": 9.45,
-   "fin": 10.6
+   "texto": "Plot twist:",
+   "clave": "twist",
+   "inicio": 11.082,
+   "fin": 11.803
   },
   {
    "n": 8,
-   "texto": "THEY'RE ALL ON SALE.",
-   "clave": "THEYRE",
-   "inicio": 10.75,
-   "fin": 12.2
+   "texto": "they're ALL on sale!",
+   "clave": "sale",
+   "inicio": 11.836,
+   "fin": 13.115
   },
   {
    "n": 9,
-   "texto": "UP TO 25% OFF",
-   "clave": "UP",
-   "inicio": 12.3,
-   "fin": 13.8
+   "texto": "Up to 25% off!",
+   "clave": "25%",
+   "inicio": 13.18,
+   "fin": 14.689
   },
   {
    "n": 10,
-   "texto": "EXTRA 15% OFF WITH 2 ACCESSORIES",
-   "clave": "EXTRA",
-   "inicio": 13.95,
-   "fin": 16.0
+   "texto": "Plus 15% more with 2 accessories!",
+   "clave": "15%",
+   "inicio": 14.787,
+   "fin": 17.115
   },
   {
    "n": 11,
-   "texto": "SO WHICH ONE? COMMENT 1 2 3 OR 4",
-   "clave": "SO",
-   "inicio": 16.15,
-   "fin": 18.1
+   "texto": "Which one? Comment your number!",
+   "clave": "number",
+   "inicio": 17.213,
+   "fin": 18.885
   },
   {
    "n": 12,
-   "texto": "SEVENCRUSH.COM LINK IN BIO",
-   "clave": "SEVENCRUSHCOM",
-   "inicio": 18.25,
-   "fin": 19.6
+   "texto": "SevenCrush.com, hurry!",
+   "clave": "hurry",
+   "inicio": 19.016,
+   "fin": 20.721
   }
  ],
  "palabras": [
   {
-   "texto": "YOU",
-   "inicio": -0.12,
-   "fin": 0.22,
+   "texto": "You",
+   "inicio": 0.0,
+   "fin": 0.131,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "can",
+   "inicio": 0.23,
+   "fin": 0.328,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "only",
+   "inicio": 0.393,
+   "fin": 0.656,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "pick",
+   "inicio": 0.721,
+   "fin": 0.918,
+   "frase": 1,
+   "clave": false
+  },
+  {
+   "texto": "ONE!",
+   "inicio": 1.049,
+   "fin": 1.475,
    "frase": 1,
    "clave": true
   },
   {
-   "texto": "CAN",
-   "inicio": 0.22,
-   "fin": 0.42,
-   "frase": 1,
-   "clave": false
-  },
-  {
-   "texto": "ONLY",
-   "inicio": 0.42,
-   "fin": 0.8,
-   "frase": 1,
-   "clave": false
-  },
-  {
-   "texto": "PICK",
-   "inicio": 0.8,
-   "fin": 1.05,
-   "frase": 1,
-   "clave": false
-  },
-  {
-   "texto": "ONE",
-   "inicio": 1.05,
-   "fin": 1.45,
-   "frase": 1,
-   "clave": false
-  },
-  {
-   "texto": "CHOOSE",
-   "inicio": 1.95,
-   "fin": 2.35,
-   "frase": 2,
-   "clave": true
-  },
-  {
-   "texto": "WISELY",
-   "inicio": 2.35,
-   "fin": 2.75,
+   "texto": "Choose",
+   "inicio": 1.639,
+   "fin": 1.836,
    "frase": 2,
    "clave": false
   },
   {
-   "texto": "SWITCH",
-   "inicio": 3.5,
-   "fin": 3.72,
+   "texto": "fast,",
+   "inicio": 1.902,
+   "fin": 2.361,
+   "frase": 2,
+   "clave": true
+  },
+  {
+   "texto": "this",
+   "inicio": 2.459,
+   "fin": 2.557,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "won't",
+   "inicio": 2.623,
+   "fin": 2.754,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "last!",
+   "inicio": 2.82,
+   "fin": 3.213,
+   "frase": 2,
+   "clave": false
+  },
+  {
+   "texto": "One,",
+   "inicio": 3.607,
+   "fin": 4.0,
+   "frase": 3,
+   "clave": false
+  },
+  {
+   "texto": "Switch",
+   "inicio": 4.066,
+   "fin": 4.328,
    "frase": 3,
    "clave": true
   },
   {
-   "texto": "2",
-   "inicio": 3.72,
-   "fin": 4.05,
+   "texto": "2!",
+   "inicio": 4.393,
+   "fin": 5.049,
    "frase": 3,
    "clave": false
   },
   {
-   "texto": "PLAY",
-   "inicio": 4.05,
-   "fin": 4.25,
-   "frase": 3,
-   "clave": false
-  },
-  {
-   "texto": "ANYWHERE",
-   "inicio": 4.25,
-   "fin": 4.65,
-   "frase": 3,
+   "texto": "Two,",
+   "inicio": 5.18,
+   "fin": 5.574,
+   "frase": 4,
    "clave": false
   },
   {
    "texto": "PS5",
-   "inicio": 4.95,
-   "fin": 5.17,
+   "inicio": 5.639,
+   "fin": 6.164,
+   "frase": 4,
+   "clave": false
+  },
+  {
+   "texto": "Portal!",
+   "inicio": 6.295,
+   "fin": 6.951,
    "frase": 4,
    "clave": true
   },
   {
-   "texto": "PORTAL",
-   "inicio": 5.17,
-   "fin": 5.5,
-   "frase": 4,
-   "clave": false
-  },
-  {
-   "texto": "YOUR",
-   "inicio": 5.5,
-   "fin": 5.65,
-   "frase": 4,
-   "clave": false
-  },
-  {
-   "texto": "PS5",
-   "inicio": 5.65,
-   "fin": 5.85,
-   "frase": 4,
-   "clave": false
-  },
-  {
-   "texto": "IN",
-   "inicio": 5.85,
-   "fin": 5.98,
-   "frase": 4,
-   "clave": false
-  },
-  {
-   "texto": "BED",
-   "inicio": 5.98,
-   "fin": 6.3,
-   "frase": 4,
+   "texto": "Three,",
+   "inicio": 7.016,
+   "fin": 7.541,
+   "frase": 5,
    "clave": false
   },
   {
    "texto": "ROG",
-   "inicio": 6.45,
-   "fin": 6.6,
+   "inicio": 7.607,
+   "fin": 7.869,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "Xbox",
+   "inicio": 8.0,
+   "fin": 8.393,
+   "frase": 5,
+   "clave": false
+  },
+  {
+   "texto": "Ally",
+   "inicio": 8.525,
+   "fin": 8.787,
    "frase": 5,
    "clave": true
   },
   {
-   "texto": "XBOX",
-   "inicio": 6.6,
-   "fin": 6.78,
+   "texto": "X!",
+   "inicio": 8.918,
+   "fin": 9.508,
    "frase": 5,
    "clave": false
   },
   {
-   "texto": "ALLY",
-   "inicio": 6.78,
-   "fin": 6.92,
-   "frase": 5,
+   "texto": "Four,",
+   "inicio": 9.672,
+   "fin": 10.098,
+   "frase": 6,
    "clave": false
   },
   {
-   "texto": "X",
-   "inicio": 6.92,
-   "fin": 7.15,
-   "frase": 5,
+   "texto": "Steam",
+   "inicio": 10.23,
+   "fin": 10.361,
+   "frase": 6,
    "clave": false
   },
   {
-   "texto": "XBOX",
-   "inicio": 7.15,
-   "fin": 7.32,
-   "frase": 5,
-   "clave": false
-  },
-  {
-   "texto": "IN",
-   "inicio": 7.32,
-   "fin": 7.42,
-   "frase": 5,
-   "clave": false
-  },
-  {
-   "texto": "YOUR",
-   "inicio": 7.42,
-   "fin": 7.55,
-   "frase": 5,
-   "clave": false
-  },
-  {
-   "texto": "HANDS",
-   "inicio": 7.55,
-   "fin": 7.8,
-   "frase": 5,
-   "clave": false
-  },
-  {
-   "texto": "STEAM",
-   "inicio": 7.95,
-   "fin": 8.17,
+   "texto": "Deck!",
+   "inicio": 10.426,
+   "fin": 10.885,
    "frase": 6,
    "clave": true
   },
   {
-   "texto": "DECK",
-   "inicio": 8.17,
-   "fin": 8.5,
-   "frase": 6,
-   "clave": false
-  },
-  {
-   "texto": "YOUR",
-   "inicio": 8.5,
-   "fin": 8.62,
-   "frase": 6,
-   "clave": false
-  },
-  {
-   "texto": "PC",
-   "inicio": 8.62,
-   "fin": 8.75,
-   "frase": 6,
-   "clave": false
-  },
-  {
-   "texto": "GAMES",
-   "inicio": 8.75,
-   "fin": 8.92,
-   "frase": 6,
-   "clave": false
-  },
-  {
-   "texto": "ANYWHERE",
-   "inicio": 8.92,
-   "fin": 9.3,
-   "frase": 6,
-   "clave": false
-  },
-  {
-   "texto": "PLOT",
-   "inicio": 9.45,
-   "fin": 9.8,
-   "frase": 7,
-   "clave": true
-  },
-  {
-   "texto": "TWIST",
-   "inicio": 9.8,
-   "fin": 10.2,
+   "texto": "Plot",
+   "inicio": 11.082,
+   "fin": 11.213,
    "frase": 7,
    "clave": false
   },
   {
-   "texto": "THEYRE",
-   "inicio": 10.75,
-   "fin": 10.98,
+   "texto": "twist:",
+   "inicio": 11.279,
+   "fin": 11.803,
+   "frase": 7,
+   "clave": true
+  },
+  {
+   "texto": "they're",
+   "inicio": 11.836,
+   "fin": 12.066,
    "frase": 8,
-   "clave": true
+   "clave": false
   },
   {
    "texto": "ALL",
-   "inicio": 10.98,
-   "fin": 11.3,
+   "inicio": 12.131,
+   "fin": 12.328,
    "frase": 8,
    "clave": false
   },
   {
-   "texto": "ON",
-   "inicio": 11.3,
-   "fin": 11.5,
+   "texto": "on",
+   "inicio": 12.393,
+   "fin": 12.459,
    "frase": 8,
    "clave": false
   },
   {
-   "texto": "SALE",
-   "inicio": 11.5,
-   "fin": 11.9,
+   "texto": "sale!",
+   "inicio": 12.59,
+   "fin": 13.115,
    "frase": 8,
+   "clave": true
+  },
+  {
+   "texto": "Up",
+   "inicio": 13.18,
+   "fin": 13.246,
+   "frase": 9,
    "clave": false
   },
   {
-   "texto": "UP",
-   "inicio": 12.3,
-   "fin": 12.45,
+   "texto": "to",
+   "inicio": 13.311,
+   "fin": 13.377,
+   "frase": 9,
+   "clave": false
+  },
+  {
+   "texto": "25%",
+   "inicio": 13.508,
+   "fin": 14.164,
    "frase": 9,
    "clave": true
   },
   {
-   "texto": "TO",
-   "inicio": 12.45,
-   "fin": 12.65,
+   "texto": "off!",
+   "inicio": 14.23,
+   "fin": 14.689,
    "frase": 9,
    "clave": false
   },
   {
-   "texto": "25",
-   "inicio": 12.65,
-   "fin": 13.05,
-   "frase": 9,
+   "texto": "Plus",
+   "inicio": 14.787,
+   "fin": 14.885,
+   "frase": 10,
    "clave": false
   },
   {
-   "texto": "OFF",
-   "inicio": 13.2,
-   "fin": 13.6,
-   "frase": 9,
-   "clave": false
-  },
-  {
-   "texto": "EXTRA",
-   "inicio": 13.95,
-   "fin": 14.25,
+   "texto": "15%",
+   "inicio": 15.016,
+   "fin": 15.607,
    "frase": 10,
    "clave": true
   },
   {
-   "texto": "15",
-   "inicio": 14.25,
-   "fin": 14.5,
+   "texto": "more",
+   "inicio": 15.738,
+   "fin": 15.934,
    "frase": 10,
    "clave": false
   },
   {
-   "texto": "OFF",
-   "inicio": 14.5,
-   "fin": 14.9,
-   "frase": 10,
-   "clave": false
-  },
-  {
-   "texto": "WITH",
-   "inicio": 14.95,
-   "fin": 15.2,
+   "texto": "with",
+   "inicio": 16.033,
+   "fin": 16.131,
    "frase": 10,
    "clave": false
   },
   {
    "texto": "2",
-   "inicio": 15.2,
-   "fin": 15.45,
+   "inicio": 16.197,
+   "fin": 16.262,
    "frase": 10,
    "clave": false
   },
   {
-   "texto": "ACCESSORIES",
-   "inicio": 15.45,
-   "fin": 15.85,
+   "texto": "accessories!",
+   "inicio": 16.426,
+   "fin": 17.115,
    "frase": 10,
    "clave": false
   },
   {
-   "texto": "SO",
-   "inicio": 16.15,
-   "fin": 16.45,
+   "texto": "Which",
+   "inicio": 17.213,
+   "fin": 17.311,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "one?",
+   "inicio": 17.377,
+   "fin": 17.77,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "Comment",
+   "inicio": 17.836,
+   "fin": 18.098,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "your",
+   "inicio": 18.164,
+   "fin": 18.23,
+   "frase": 11,
+   "clave": false
+  },
+  {
+   "texto": "number!",
+   "inicio": 18.361,
+   "fin": 18.885,
    "frase": 11,
    "clave": true
   },
   {
-   "texto": "WHICH",
-   "inicio": 16.45,
-   "fin": 16.65,
-   "frase": 11,
+   "texto": "SevenCrush.com,",
+   "inicio": 19.016,
+   "fin": 20.131,
+   "frase": 12,
    "clave": false
   },
   {
-   "texto": "ONE",
-   "inicio": 16.65,
-   "fin": 17.0,
-   "frase": 11,
-   "clave": false
-  },
-  {
-   "texto": "COMMENT",
-   "inicio": 17.0,
-   "fin": 17.25,
-   "frase": 11,
-   "clave": false
-  },
-  {
-   "texto": "1",
-   "inicio": 17.25,
-   "fin": 17.37,
-   "frase": 11,
-   "clave": false
-  },
-  {
-   "texto": "2",
-   "inicio": 17.37,
-   "fin": 17.49,
-   "frase": 11,
-   "clave": false
-  },
-  {
-   "texto": "3",
-   "inicio": 17.49,
-   "fin": 17.6,
-   "frase": 11,
-   "clave": false
-  },
-  {
-   "texto": "OR",
-   "inicio": 17.6,
-   "fin": 17.72,
-   "frase": 11,
-   "clave": false
-  },
-  {
-   "texto": "4",
-   "inicio": 17.72,
-   "fin": 18.1,
-   "frase": 11,
-   "clave": false
-  },
-  {
-   "texto": "SEVENCRUSHCOM",
-   "inicio": 18.25,
-   "fin": 18.65,
+   "texto": "hurry!",
+   "inicio": 20.197,
+   "fin": 20.721,
    "frase": 12,
    "clave": true
-  },
-  {
-   "texto": "LINK",
-   "inicio": 18.95,
-   "fin": 19.08,
-   "frase": 12,
-   "clave": false
-  },
-  {
-   "texto": "IN",
-   "inicio": 19.08,
-   "fin": 19.2,
-   "frase": 12,
-   "clave": false
-  },
-  {
-   "texto": "BIO",
-   "inicio": 19.2,
-   "fin": 19.6,
-   "frase": 12,
-   "clave": false
   }
  ]
 }

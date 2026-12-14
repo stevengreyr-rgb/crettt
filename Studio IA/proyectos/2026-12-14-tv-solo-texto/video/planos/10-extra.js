@@ -4,7 +4,7 @@ import * as k from "#kit";
 import { v } from "#voz";
 import { fondo, vineta, prod, linea, foto3d, IMG, sombra, SUELO, latigo, flash } from "../mundo.js";
 const f = v.frase(10);
-export const desde = f.t("extra") - 0.12;
+export const desde = f.t("plus") - 0.12;
 export const entrada = "corte";
 const { tramo, entra, mez } = k;
 const T15 = f.t("15"), Twith = f.t("with"), T2 = f.t("2"), Tacc = f.t("accessories");
@@ -21,8 +21,8 @@ export function dibuja(g, t) {
     foto3d(g, IMG[n], mez(x0, x, e), mez(y0, y, e) - 8 * Math.sin(t * 2.5 + x), aw, mez(1.4, 0, entra(u)) + 0.08 * Math.sin(t * 2 + x), giro * mez(2.5, 1, entra(u)));
   }
   const B = { borde: "#0a1f6e" };
-  linea(g, [["+EXTRA", f.t("extra")], ["15%", T15, "#ffd23f"], ["OFF", f.t("off"), "#ffd23f"]], 540, 420, 112, t, B);
-  linea(g, [["WITH", Twith], ["2", T2, "#ffd23f"]], 540, 580, 96, t, B);
+  linea(g, [["+", f.t("plus")], ["15%", T15, "#ffd23f"], ["MORE", f.t("more"), "#ffd23f"]], 540, 420, 130, t, B);
+  linea(g, [["WITH", Twith], ["2", T2, "#ffd23f"]], 540, 590, 96, t, B);
   linea(g, [["ACCESSORIES", Tacc]], 540, 700, 96, t, B);
   latigo(g, tramo(t, desde - 0.05, desde + 0.3));
   flash(g, tramo(t, T15, T15 + 0.2), "255,255,255", 0.3);

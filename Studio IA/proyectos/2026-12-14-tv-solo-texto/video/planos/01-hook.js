@@ -14,7 +14,7 @@ export function dibuja(g, t) {
   g.save(); g.translate(sh, sh * 0.5);
   fondo(g, t, "morado", 540, 1100);
   rejilla(g, t, (i) => tramo(t, -0.3 + i * 0.13, 0.1 + i * 0.13));
-  linea(g, [["YOU", f.t("you")], ["CAN", f.t("can")], ["ONLY", f.t("only")]], 540, 380, 120, t);
+  linea(g, [["YOU", -0.15], ["CAN", f.t("can")], ["ONLY", f.t("only")]], 540, 380, 120, t);
   linea(g, [["PICK", f.t("pick"), "#ffd23f"], ["ONE.", Tone, "#ffd23f"]], 540, 560, 190, t);
   g.restore();
   flash(g, tramo(t, Tone, Tone + 0.2), "255,255,255", 0.45);
