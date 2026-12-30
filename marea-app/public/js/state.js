@@ -2,7 +2,7 @@
 import { today, toKey, toDay } from './cycle.js';
 import { byId } from './catalog.js';
 const KEY = 'marea.v1';
-const blank = () => ({ ready: false, sample: false, settings: { name: '', cycle: 28, period: 5, sync: true, cadence: 1 }, logs: {}, cart: { box: {}, once: {} }, sub: null, orders: [], token: null });
+const blank = () => ({ ready: false, sample: false, settings: { name: '', cycle: 28, period: 5, sync: true, cadence: 1 }, logs: {}, cart: { box: {}, once: {} }, sub: null, orders: [], token: null, ai: null });
 
 // Datos ajenos o antiguos: se queda solo lo que tiene la forma esperada.
 export function sanitize(raw) {
@@ -11,6 +11,7 @@ export function sanitize(raw) {
   const num = (v, a, b, d) => Number.isInteger(v) && v >= a && v <= b ? v : d;
   s.ready = raw.ready === true; s.sample = raw.sample === true;
   s.token = typeof raw.token === 'string' ? raw.token : null;
+  s.ai = raw.ai === 'yes' ? 'yes' : null;
   const o = raw.settings || {};
   s.settings = { name: String(o.name || '').slice(0, 40), cycle: num(o.cycle, 18, 60, 28), period: num(o.period, 1, 12, 5), sync: o.sync !== false, cadence: num(o.cadence, 1, 3, 1) };
   for (const [k, l] of Object.entries(raw.logs || {})) {

@@ -70,5 +70,5 @@ export const FAQ = [
   ['¿Cuándo se cobra?', 'La primera caja se cobra al suscribirte. Las siguientes, de forma automática en la fecha de renovación que ves en «Mi caja».'],
   ['¿Puedo cancelar cuando quiera?', 'Sí. Se cancela desde «Mi caja», sin llamadas ni permanencia. También puedes saltarte un envío o ponerla en pausa.'],
   ['¿Qué significa ajustarla a mi ciclo?', 'La renovación se fija unos 7 días antes de tu periodo previsto, para que la caja tenga tiempo de llegar. Si tu previsión cambia, te proponemos una fecha nueva y tú decides.'],
-  ['¿Quién ve los datos de mi ciclo?', 'Nadie. Se guardan solo en este dispositivo. A la tienda le llega la fecha de renovación, nunca tu calendario.'],
+  ['¿Quién ve los datos de mi ciclo?', 'Se guardan solo en este dispositivo. A la tienda le llega la fecha de renovación. Si hablas con Ola usando la IA, se envían tu mensaje y un resumen de tu ciclo, sin tu nombre ni tus notas.'],
 ];

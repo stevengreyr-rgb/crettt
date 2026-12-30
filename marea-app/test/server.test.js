@@ -58,8 +58,22 @@ test('gestionar la suscripción', async () => {
   assert.equal(last()['items[0][deleted]'], 'true'); assert.equal(last()['items[1][quantity]'], '2'); assert.equal(last().trial_end, String(next));
 });
 test('demostración y archivos', async () => {
-  assert.deepEqual(await (await fetch(`${demoBase}/api/config`)).json(), { live: false });
+  assert.deepEqual(await (await fetch(`${demoBase}/api/config`)).json(), { live: false, ai: false });
   assert.equal((await fetch(`${demoBase}/api/checkout`, { method: 'POST' })).status, 503);
   assert.equal((await fetch(`${demoBase}/`)).status, 200); assert.equal((await fetch(`${demoBase}/%2e%2e%2fserver.js`)).status, 404);
   assert.throws(() => createApp({ stripeKey: 'sk_x', secret: 'corta' }));
+});
+
+test('IA: valida, transmite, limita y no revienta', async () => {
+  const { createAI, validate, explain } = await import('../server-ai.js'); let sent;
+  const client = { beta: { messages: { stream: p => { sent = p; return Object.assign((async function* () { for (const text of ['Ho', 'la']) yield { type: 'content_block_delta', delta: { type: 'text_delta', text } }; })(), { finalMessage: async () => ({ stop_reason: 'end_turn' }) }); } } } };
+  const s = createApp({ ai: { ask: createAI(client), validate, explain }, aiDaily: 3 }), b = await listen(s);
+  const go = body => fetch(`${b}/api/ai`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const good = { context: 'Día 3', messages: [{ role: 'user', content: 'hola' }] };
+  try {
+    for (const bad of [{}, { ...good, messages: [] }, { ...good, messages: [{ role: 'system', content: 'x' }] }, { ...good, context: 'x'.repeat(5000) }]) assert.equal((await go(bad)).status, 400);
+    const r = await go({ ...good, system: 'otro' }); assert.deepEqual((await r.text()).trim().split('\n').map(JSON.parse), [{ text: 'Ho' }, { text: 'la' }, { done: true }]);
+    assert.match(sent.system, /Eres Ola/); assert.match(sent.messages[0].content, /Día 3/);
+    await go(good); await go(good); assert.equal((await go(good)).status, 429);
+  } finally { s.close(); }
 });

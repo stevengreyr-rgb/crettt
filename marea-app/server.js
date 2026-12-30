@@ -1,6 +1,6 @@
-// Servidor de Marea: sirve la app y habla con Stripe. Sin dependencias.
+// Servidor de Marea: sirve la app, habla con Stripe y da voz a Ola con Claude.
 // Stripe es la única fuente de verdad de clientas, suscripciones y cobros.
-// Los datos del ciclo no llegan nunca aquí.
+// El ciclo solo pasa por aquí, resumido y sin guardarse, cuando la usuaria consulta a la IA.
 import http from 'node:http';
 import crypto from 'node:crypto';
 import { readFile } from 'node:fs/promises';
@@ -14,7 +14,7 @@ const DAY = 86400;
 
 class Fail extends Error { constructor(status, message) { super(message); this.status = status; } }
 
-export function createApp({ stripeKey = '', secret = '', publicUrl = 'http://localhost:3000', countries = ['US'], stripeBase = 'https://api.stripe.com' } = {}) {
+export function createApp({ stripeKey = '', secret = '', publicUrl = 'http://localhost:3000', countries = ['US'], stripeBase = 'https://api.stripe.com', ai = null, aiDaily = 500 } = {}) {
   if (stripeKey && secret.length < 32) throw new Error('APP_SECRET debe tener al menos 32 caracteres cuando hay STRIPE_SECRET_KEY.');
 
   // ---------- Stripe ----------
@@ -146,17 +146,40 @@ export function createApp({ stripeKey = '', secret = '', publicUrl = 'http://loc
     }
   }
 
+  // ---------- IA: límites para que nadie dispare el gasto ----------
+  const uses = new Map(); let day = '', total = 0;
+  function meter(ip) {
+    const now = Date.now(), d = new Date().toISOString().slice(0, 10);
+    if (d !== day) { day = d; total = 0; uses.clear(); }
+    const list = (uses.get(ip) || []).filter(t => now - t < 60000);
+    if (total >= aiDaily) throw new Fail(429, 'Ola ha llegado a su límite de hoy. Vuelve mañana.');
+    if (list.length >= 12) throw new Fail(429, 'Vas muy rápido. Espera un minuto.');
+    uses.set(ip, [...list, now]); total++;
+  }
+  async function chat(req, res) {
+    if (!ai) throw new Fail(503, 'La IA no está activada.');
+    const input = ai.validate(await readBody(req));
+    if (!input) throw new Fail(400, 'Mensaje no válido.');
+    meter(req.socket.remoteAddress);
+    const stop = new AbortController(); res.on('close', () => stop.abort());
+    res.writeHead(200, { 'Content-Type': 'application/x-ndjson; charset=utf-8', 'Cache-Control': 'no-store', 'X-Accel-Buffering': 'no' });
+    const send = o => res.write(JSON.stringify(o) + '\n');
+    try { for await (const part of ai.ask(input, stop.signal)) send(part); send({ done: true }); }
+    catch (e) { if (!stop.signal.aborted) { console.error('IA:', e.status || '', e.name); send({ error: ai.explain(e) }); } }
+    res.end();
+  }
+
   // ---------- Rutas ----------
   async function readBody(req) {
     if (!/^application\/json/.test(req.headers['content-type'] || '')) throw new Fail(415, 'Formato no admitido.');
     let raw = '';
-    for await (const c of req) { raw += c; if (raw.length > 20000) throw new Fail(413, 'Petición demasiado grande.'); }
+    for await (const c of req) { raw += c; if (raw.length > 80000) throw new Fail(413, 'Petición demasiado grande.'); }
     try { const v = JSON.parse(raw); if (v && typeof v === 'object') return v; } catch {}
     throw new Fail(400, 'Petición no válida.');
   }
   async function api(req, url) {
     const route = `${req.method} ${url.pathname}`;
-    if (route === 'GET /api/config') return { live: Boolean(stripeKey) };
+    if (route === 'GET /api/config') return { live: Boolean(stripeKey), ai: Boolean(ai) };
     if (!stripeKey) throw new Fail(503, 'La tienda está en modo demostración.');
     switch (route) {
       case 'POST /api/checkout': return checkout(await readBody(req));
@@ -193,7 +216,7 @@ export function createApp({ stripeKey = '', secret = '', publicUrl = 'http://loc
     res.setHeader('Content-Security-Policy', "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'");
     if (!url.pathname.startsWith('/api/')) return serve(url, res);
     let status = 200, out;
-    try { out = await api(req, url); }
+    try { if (req.method === 'POST' && url.pathname === '/api/ai') return await chat(req, res); out = await api(req, url); }
     catch (e) {
       status = e.status || 500;
       if (status >= 500 && status !== 503) console.error(e.stripe || e);
@@ -206,9 +229,12 @@ export function createApp({ stripeKey = '', secret = '', publicUrl = 'http://loc
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   try { process.loadEnvFile(path.join(ROOT, '..', '.env')); } catch {}
   const env = process.env, port = Number(env.PORT) || 3000;
+  let ai = null;
+  if (env.ANTHROPIC_API_KEY) { const { createAI, validate, explain } = await import('./server-ai.js'); ai = { ask: createAI(), validate, explain }; }
   createApp({
+    ai, aiDaily: Number(env.AI_DAILY_LIMIT) || 500,
     stripeKey: env.STRIPE_SECRET_KEY, secret: env.APP_SECRET, stripeBase: env.STRIPE_API_BASE,
     publicUrl: (env.PUBLIC_URL || `http://localhost:${port}`).replace(/\/$/, ''),
     countries: (env.SHIP_COUNTRIES || 'US').split(',').map(s => s.trim()).filter(Boolean),
-  }).listen(port, () => console.log(`Marea en http://localhost:${port} · ${env.STRIPE_SECRET_KEY ? 'pagos con Stripe' : 'modo demostración'}`));
+  }).listen(port, () => console.log(`Marea en http://localhost:${port} · ${env.STRIPE_SECRET_KEY ? 'pagos con Stripe' : 'modo demostración'} · ${ai ? 'IA activada' : 'IA en respuestas guiadas'}`));
 }
